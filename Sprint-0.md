@@ -1,4 +1,4 @@
-## 📌 Generalidades del Proyecto
+[text](url)## 📌 Generalidades del Proyecto
 
 ### Descripción del problema y su solución software
 _(Aquí va la descripción del problema y el resumen de la solución propuesta)_
@@ -17,7 +17,7 @@ _(Listado de términos clave y sus definiciones)_
 
 ---
 
-## 📊 Determinación de Necesidades
+## 📊 Determinación de N[text](url)ecesidades
 
 ### Requisitos funcionales
 _(Listado de requisitos funcionales y descripción del proceso de elicitación)_
@@ -36,7 +36,7 @@ _(Comparación con al menos 3 soluciones existentes)_
 Link Miro: https://miro.com/welcomeonboard/cHhSTDE3WXM4RGxEMi9wUTZ4dDV0R1FFWFRDdFQ2TlFySmo0c3NNNFl1QStVWGJsVTNldWVGNlJLSmpMc3R5RzJBL0poRWFYZ0JrcTlzRVVCVGo4dHlTanhma0FGT21uRTMyc2hIMUtOV1VCbGhZTENtMTBzZFoyaTlySitvMHJzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=165522117764
 
 ### Backlog del producto
-
+https://github.com/juansimonEAFIT/Proyecto2_EAFIT/projects?query=is%3Aopen
 
 ### Sprint 1 Planning
 _(Listado de historias de usuario asignadas al Sprint 1 con su detalle)_
