@@ -1,18 +1,18 @@
 ## Generalidades del Proyecto
 
-Descripción del problema y su solución software
+### Descripción del problema y su solución software
 _(Aquí va la descripción del problema y el resumen de la solución propuesta)_
 
-Personas y roles del proyecto
+### Personas y roles del proyecto
 _(Tabla con integrantes, correo institucional, foto y rol)_
 
-Público objetivo y contexto
+### Público objetivo y contexto
 _(Descripción de los usuarios del sistema y del contexto tecnológico)_
 
-Descripción del proceso de interacción
+### Descripción del proceso de interacción
 _(Descripción textual o diagrama de flujo de la interacción de cada tipo de usuario)_
 
-Glosario de términos
+### Glosario de términos
 _(Listado de términos clave y sus definiciones)_
 
 ---
@@ -27,23 +27,66 @@ _(Comparación con al menos 3 soluciones existentes)_
 
 ---
 
-## 🧩 User Story Mapping y Backlog del Producto
+## User Story Mapping y Backlog del Producto
 
 ### Story Mapping
 
 [![imagen-2026-02-08-172930428.png](https://i.postimg.cc/t4tfNkjX/imagen-2026-02-08-172930428.png)](https://postimg.cc/jD2Zsz29)
 
-[Link Miro](https://miro.com/welcomeonboard/cHhSTDE3WXM4RGxEMi9wUTZ4dDV0R1FFWFRDdFQ2TlFySmo0c3NNNFl1QStVWGJsVTNldWVGNlJLSmpMc3R5RzJBL0poRWFYZ0JrcTlzRVVCVGo4dHlTanhma0FGT21uRTMyc2hIMUtOV1VCbGhZTENtMTBzZFoyaTlySitvMHJzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=165522117764)
+[Link para ir a Miro](https://miro.com/welcomeonboard/cHhSTDE3WXM4RGxEMi9wUTZ4dDV0R1FFWFRDdFQ2TlFySmo0c3NNNFl1QStVWGJsVTNldWVGNlJLSmpMc3R5RzJBL0poRWFYZ0JrcTlzRVVCVGo4dHlTanhma0FGT21uRTMyc2hIMUtOV1VCbGhZTENtMTBzZFoyaTlySitvMHJzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=165522117764)
 
 ### Backlog del producto
 [Link](https://github.com/users/juansimonEAFIT/projects/4)
 
 ### Sprint 1 Planning
-_(Listado de historias de usuario asignadas al Sprint 1 con su detalle)_
+
+#### Objetivo del Sprint 1
+El objetivo del Sprint 1 es implementar las funcionalidades básicas que permitan la gestión inicial de usuarios, autenticación y consumo de almuerzos, sentando las bases técnicas y funcionales del sistema.
 
 ---
 
-## 🏗️ Diseño de la Arquitectura
+#### Alcance del Sprint 1
+Durante este sprint se abordarán funcionalidades relacionadas con:
+- Gestión de usuarios y roles
+- Autenticación de empleados
+- Identificación mediante código QR
+- Registro y control del consumo de almuerzos
+- Actualización automática de saldos
+
+---
+
+#### Historias de Usuario Seleccionadas
+El Sprint 1 incluye historias de usuario de prioridad alta (P0 y P1), enfocadas en el núcleo funcional del sistema:
+
+- Creación de empleados en el sistema  
+- Asignación de roles a los usuarios  
+- Inicio de sesión de empleados  
+- Generación de código QR único por empleado  
+- Escaneo de código QR por parte del restaurante  
+- Validación de estado activo del empleado  
+- Registro del consumo de almuerzos  
+- Actualización automática del saldo del empleado  
+- Consulta del estado de cuenta del empleado  
+
+---
+
+#### Responsables del Sprint 1
+
+Cada integrante es responsable de aproximadamente dos historias de usuario, incluyendo su análisis, implementación y validación según los criterios de aceptación definidos.
+
+---
+
+#### Resultados Esperados
+Al finalizar el Sprint 1 se espera contar con:
+- Un sistema funcional a nivel básico
+- Flujo completo de identificación y consumo de almuerzos
+- Persistencia de usuarios, consumos y saldos
+- Evidencias de planificación y ejecución del sprint en GitHub
+
+
+---
+
+## Diseño de la Arquitectura
 
 ### Alcance del MVP
 _(Descripción del alcance del producto mínimo viable)_
@@ -62,7 +105,7 @@ _(Imagen del diagrama de arquitectura y justificación)_
 
 ---
 
-## 🎨 Diseño de Interfaces
+## Diseño de Interfaces
 
 ### Prototipo
 _(Enlace o imágenes del mockup interactivo)_
