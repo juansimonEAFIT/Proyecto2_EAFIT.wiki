@@ -1,5 +1,3 @@
-# 🏠 Home – Proyecto Integrador 2
-
 ## Sistema de Gestión de Almuerzos Corporativos
 
 ### 📌 Descripción general
