@@ -27,10 +27,10 @@ Proyecto desarrollado por un equipo de **5 estudiantes**, organizados en los sig
 ### Documentación por Sprints
 Accede a la documentación detallada de cada sprint del proyecto:
 
-- 🔹 [Sprint 0 – Definición del Producto](./Sprint-0)
-- 🔹 [Sprint 1 – Desarrollo Inicial](./Sprint-1)
-- 🔹 [Sprint 2 – Funcionalidades Avanzadas](./Sprint-2)
-- 🔹 [Sprint 3 – Cierre y Validación](./Sprint-3)
+- [Sprint 0 – Definición del Producto](./Sprint-0)
+- [Sprint 1 – Desarrollo Inicial](./Sprint-1)
+- [Sprint 2 – Funcionalidades Avanzadas](./Sprint-2)
+- [Sprint 3 – Cierre y Validación](./Sprint-3)
 
 ---
 
