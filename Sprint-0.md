@@ -33,10 +33,10 @@ _(Comparación con al menos 3 soluciones existentes)_
 
 [![imagen-2026-02-08-172930428.png](https://i.postimg.cc/t4tfNkjX/imagen-2026-02-08-172930428.png)](https://postimg.cc/jD2Zsz29)
 
-[Link para ir a Miro](https://miro.com/welcomeonboard/cHhSTDE3WXM4RGxEMi9wUTZ4dDV0R1FFWFRDdFQ2TlFySmo0c3NNNFl1QStVWGJsVTNldWVGNlJLSmpMc3R5RzJBL0poRWFYZ0JrcTlzRVVCVGo4dHlTanhma0FGT21uRTMyc2hIMUtOV1VCbGhZTENtMTBzZFoyaTlySitvMHJzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=165522117764)
+[Accede al tablero para ver y organizar las tareas del proyecto.](https://miro.com/welcomeonboard/cHhSTDE3WXM4RGxEMi9wUTZ4dDV0R1FFWFRDdFQ2TlFySmo0c3NNNFl1QStVWGJsVTNldWVGNlJLSmpMc3R5RzJBL0poRWFYZ0JrcTlzRVVCVGo4dHlTanhma0FGT21uRTMyc2hIMUtOV1VCbGhZTENtMTBzZFoyaTlySitvMHJzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=165522117764)
 
 ### Backlog del producto
-[Link](https://github.com/users/juansimonEAFIT/projects/4)
+[Consulta las historias de usuario y el progreso del desarrollo.](https://github.com/users/juansimonEAFIT/projects/4)
 
 ### Sprint 1 Planning
 
