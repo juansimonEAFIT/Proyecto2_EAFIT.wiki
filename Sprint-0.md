@@ -1,23 +1,23 @@
-[text](url)## 📌 Generalidades del Proyecto
+## Generalidades del Proyecto
 
-### Descripción del problema y su solución software
+Descripción del problema y su solución software
 _(Aquí va la descripción del problema y el resumen de la solución propuesta)_
 
-### Personas y roles del proyecto
+Personas y roles del proyecto
 _(Tabla con integrantes, correo institucional, foto y rol)_
 
-### Público objetivo y contexto
+Público objetivo y contexto
 _(Descripción de los usuarios del sistema y del contexto tecnológico)_
 
-### Descripción del proceso de interacción
+Descripción del proceso de interacción
 _(Descripción textual o diagrama de flujo de la interacción de cada tipo de usuario)_
 
-### Glosario de términos
+Glosario de términos
 _(Listado de términos clave y sus definiciones)_
 
 ---
 
-## 📊 Determinación de N[text](url)ecesidades
+## Determinación de Necesidades
 
 ### Requisitos funcionales
 _(Listado de requisitos funcionales y descripción del proceso de elicitación)_
