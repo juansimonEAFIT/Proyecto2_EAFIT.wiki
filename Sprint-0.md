@@ -80,7 +80,20 @@ Para determinar estos requerimientos funcionales se utilizaron los siguientes me
 * **Identificacion de Participantes Claves:** En base a la definicion de nuestro proyecto, identificamos a los principales actores en el funcionamiento de nuestro sistema: Empleado, Administrador, Restaurante y el Sistema.
 
 ### Análisis de la competencia
-_(Comparación con al menos 3 soluciones existentes)_
+
+A continuacion, se definen 3 aplicaciones ya existentes que tienen funcionalidades similares a la de nuestro sistema propuesto.
+
+1. **HungerBox, Corporate Cafeteria Management**
+
+HungerBox es una empresa enfocada en ofrecer una plataforma integral para resolver los problemas del ecosistema de las cafeterias integradas en corporaciones, instituciones educacionales y centros medicos. El costo para la implementacion de su servicio no se detalla publicamente en su sitio, algo que se podria dar debido a que este seguramente depende del tamaño de la compañia cliente y aspectos sujetos al funcionamiento de sus cafeterias. El mayor aspecto diferenciador entre nuestro sistema y HungerBox, es el aspecto predictivo sobre la demanda futura y el control del consumo individual por usuario, lo cual no es el enfoque de Hungerbox, el cual busca digitalizar toda la cafeteria para su gestion, incluyendo aspectos como distribuidores de alimentos.
+
+2. **1OfficeView, Cafeteria Management Module**
+
+1OfficeView busca digitalizar los aspectos sujetos a la operacion de una oficina, incluyendo cafeterias, aunque este no sea su enfoque principal. Este sistema incluye un sistema general de gestion de la cafeteria, dashboards de uso y gestion de usuarios. Este sistema tampoco viene con un costo definido publico de manera oficial, pues este tambien parece ajustarse segun los modulos a implementar a la empresa cliente. La principal diferencia con nuestro proyecto es el enfoque, mientras que 1OfficeView puede implementar un sistema que incluye parqueaderos, gestion de visitantes, cafeteria, entre otros, nuesto sistema se especializa en la gestion de los almuerzos de esta empresa.
+
+3. **Zomato for Work**
+
+Esta es una plataforma de pedidos y entrega de comida que tambien cuenta con soluciones corporativas del nombre "Zomato for Enterprize", la cual maneja la gestion de comidas y gastos de empresa. Como las dos empresas anteriores, no cuenta con un consto publico fijo, ya que este se adapta a tarifas de incorporacion de cliente y por usuario, y planes de comidas presonalizados. La mayor diferencia es que la gestion del consumo por parte de los empleados en nuestro proyecto se da por el uso de codigos QR en tiempo real, y nuestra plataforma calcula automaticamente el saldo endeudado de cada empleado.
 
 ---
 
