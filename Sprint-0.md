@@ -16,7 +16,13 @@ Para dar solución a esta problemática, se propone el desarrollo de una aplicac
 
 
 ### Público objetivo y contexto
-_(Descripción de los usuarios del sistema y del contexto tecnológico)_
+####Público objetivo
+El sistema está dirigido a los empleados de la empresa UDP, conformada por aproximadamente 20 colaboradores, quienes utilizan los tiquetes de almuerzo como un beneficio para acceder a un restaurante externo aliado. La aplicación les permitirá solicitar tiquetes, consultar su consumo y saldo, y definir la fecha de reclamo y pago.
+Adicionalmente, el sistema contará con un usuario administrador del área de Gestión Humana, encargado de la entrega de tiquetes y del control del inventario, el consumo por empleado y los pagos, realizando automáticamente el cálculo de saldos y facilitando la gestión administrativa.
+
+####Contexto tecnológico
+Actualmente, en UDP la gestión de los tiquetes de almuerzo se realiza de forma manual mediante hojas de Excel y atención presencial, lo que genera dependencia de registros locales, reprocesos y dificultades para el seguimiento y control de la información. Este enfoque limita la trazabilidad de los datos y la eficiencia del proceso.
+La solución propuesta consiste en una aplicación web, accesible desde navegadores, que centralice y automatice la gestión de los tiquetes de almuerzo. El sistema permitirá administrar usuarios, solicitudes y pagos de forma digital, garantizando disponibilidad de la información en tiempo real, mayor control operativo y una mejor experiencia tanto para los empleados como para el área de Gestión Humana de UDP.
 
 ### Descripción del proceso de interacción
 _(Descripción textual o diagrama de flujo de la interacción de cada tipo de usuario)_
