@@ -12,7 +12,7 @@ Para dar solución a esta problemática, se propone el desarrollo de una aplicac
 | ![Foto](URL_FOTO_2) | Nombre Apellido 2 | correo2@eafit.edu.co | Analista funcional |
 | ![Foto](URL_FOTO_3) | Nombre Apellido 3 | correo3@eafit.edu.co | Diseño de Interfaces |
 | ![Foto](URL_FOTO_4) | Nombre Apellido 4 | correo4@eafit.edu.co | Arquitecto de software |
-| ![Foto](URL_FOTO_5) | Juan Simón Ospina | jsospina@eafit.edu.co | Scrum Master |
+| ![Foto](URL_FOTO_5) | Juan Simón Ospina | jsospinam@eafit.edu.co | Scrum Master |
 
 
 ### Público objetivo y contexto
