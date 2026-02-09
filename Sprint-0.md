@@ -20,7 +20,64 @@ _(Listado de términos clave y sus definiciones)_
 ## Determinación de Necesidades
 
 ### Requisitos funcionales
-_(Listado de requisitos funcionales y descripción del proceso de elicitación)_
+
+**RF1 - Gestion de Usuarios**
+* **Descripcion:** El sistema debe permitir que los administradores puedan crear, editar, habilitar y deshabilitar perfiles de empleados para el uso del servicio de almuerzos.
+* **Actores:** Administradores.
+* **Prioridad:** Alta
+
+**RF2 - Autenticacion para el Acceso al Sistema**
+* **Descripcion:** El sistema debe permitir el inicio de sesion tanto para administradores como empleados, otorgandole acceso a las funciones de su respectivo rol.
+* **Actores:** Empleados y Administradores
+* **Prioridad:** Alta
+
+**RF3 - Generacion del Codigo QR de Empleado**
+* **Descripcion:** El sistema debe generar un codigo QR para cada empleado asociado.
+* **Actores:** Sistema
+* **Prioridad:** Alta
+
+**RF4 - Registro de Alimentos Consumidos**
+* **Descripcion:** El sistema debe registrar automaticamente los alimentos consumidos por los empleados al escanear su codigo QR.
+* **Actores:** Restaurante, Sistema
+* **Prioridad:** Alta
+
+**RF5 - Control de Saldos**
+* **Descripcion:** El sistema debe mantener control al dia del valor del saldo adeudado de cada empleado segun su consumo.
+* **Actores:** Sistema
+* **Prioridad:** Alta
+
+**RF6 - Validacion de Pagos**
+* **Descripcion:** El sistema debe actualizar el saldo adeudado segun el empleado pague este.
+* **Actores:** Empleado, Aministrador, Sistema
+* **Prioridad:** Alta
+
+**RF7 - Consulta de Historial de Alimentos**
+* **Descripcion:** El sistema debe permitir que cada empleado pueda revisar su historial personal de alimentos adquiridos  y pagos realizados.
+* **Actores:** Empleado
+* **Prioridad:** Media
+
+**RF8 - Monitoreo del Inventario**
+* **Descripcion:** El sistema debe permitir que los administradores puedan ver y monitorear el inventario de los almuerzos en el restaurante.
+* **Actores:** Administrador
+* **Prioridad:** Media
+
+**RF9 - Analitica de consumo**
+* **Descripcion:** El sistema debe mostrar dashboards interactivos con las metricas de consumo y tendencias.
+* **Actores:** Sistema, Administrador
+* **Prioridad:** Media
+
+**RF10 - Analisis Predictivo**
+* **Descripcion:** El sistema debe generar analisis predictivos sobre la demanda futura de almuerzos en base al historial general de consumo.
+* **Actores:** Sistema
+* **Prioridad:** Media
+
+**Proceso de Elicitacion de los Requisitos Funcionales**
+
+Para determinar estos requerimientos funcionales se utilizaron los siguientes metodos:
+
+* **Story Mapping:** Se utilizo el Story Mapping desarrollado durante este Sprint para determinar las principales funcionalidades del sistema, y asi definir mas facilmente la prioridad necesaria para cada requisito segun lo esencial que es para el uso del sistema desde la perspectiva de cada usuario.
+* **Historias de Usuario:** A partir de las historias de usuario plasmadas en el Story Mapping, se crearon requisitos funcionales que siguieran el formato de escritura de un requisito funcional y que agruparan a la mayor cantidad de estar historias de usuario posible.
+* **Identificacion de Participantes Claves:** En base a la definicion de nuestro proyecto, identificamos a los principales actores en el funcionamiento de nuestro sistema: Empleado, Administrador, Restaurante y el Sistema.
 
 ### Análisis de la competencia
 _(Comparación con al menos 3 soluciones existentes)_
