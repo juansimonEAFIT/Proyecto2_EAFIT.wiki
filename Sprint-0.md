@@ -6,7 +6,14 @@ Actualmente, la gestión de los tiquetes de almuerzo en la empresa se realiza de
 Para dar solución a esta problemática, se propone el desarrollo de una aplicación web que digitalice y automatice el proceso. El software permitirá a los empleados solicitar tiquetes de almuerzo, consultar el valor adeudado, programar la fecha de reclamo y registrar sus pagos. A su vez, el sistema contará con un perfil administrador para Gestión Humana, desde el cual se podrá llevar el control del inventario de tiquetes, el historial de solicitudes por empleado y la gestión de pagos, realizando automáticamente los cálculos de saldos. De esta manera, la aplicación mejora la eficiencia operativa, reduce errores y centraliza la información del proceso.
 
 ### Personas y roles del proyecto
-_(Tabla con integrantes, correo institucional, foto y rol)_
+| Foto | Nombre | Correo institucional | Rol |
+|------|--------|----------------------|-----|
+| ![Foto](URL_FOTO_1) | Nombre Apellido 1 | correo1@eafit.edu.co | Rol en el proyecto |
+| ![Foto](URL_FOTO_2) | Nombre Apellido 2 | correo2@eafit.edu.co | Rol en el proyecto |
+| ![Foto](URL_FOTO_3) | Nombre Apellido 3 | correo3@eafit.edu.co | Rol en el proyecto |
+| ![Foto](URL_FOTO_4) | Nombre Apellido 4 | correo4@eafit.edu.co | Rol en el proyecto |
+| ![Foto](URL_FOTO_5) | Nombre Apellido 5 | correo5@eafit.edu.co | Rol en el proyecto |
+
 
 ### Público objetivo y contexto
 _(Descripción de los usuarios del sistema y del contexto tecnológico)_
