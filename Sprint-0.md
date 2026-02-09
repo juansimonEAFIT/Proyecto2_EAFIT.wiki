@@ -193,6 +193,8 @@ Al finalizar el Sprint 1 se espera contar con:
 - Persistencia de usuarios, consumos y saldos
 - Evidencias de planificación y ejecución del sprint en GitHub
 
+[Aquí puedes encontrar el backlog programado para el sprint 1](https://github.com/users/juansimonEAFIT/projects/4/views/1)
+
 
 ---
 
