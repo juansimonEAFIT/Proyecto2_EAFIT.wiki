@@ -1,9 +1,9 @@
 ## Generalidades del Proyecto
 
 ### Descripción del problema y su solución software
-_Actualmente, la gestión de los tiquetes de almuerzo en la empresa se realiza de forma manual mediante archivos de Excel y atención presencial en el área de Gestión Humana, lo que genera dependencia de una sola persona, pérdida de tiempo para los empleados, riesgo de errores en los registros y poca visibilidad sobre los consumos y saldos pendientes.
+Actualmente, la gestión de los tiquetes de almuerzo en la empresa se realiza de forma manual mediante archivos de Excel y atención presencial en el área de Gestión Humana, lo que genera dependencia de una sola persona, pérdida de tiempo para los empleados, riesgo de errores en los registros y poca visibilidad sobre los consumos y saldos pendientes.
 
-Para dar solución a esta problemática, se propone el desarrollo de una aplicación web que digitalice y automatice el proceso. El software permitirá a los empleados solicitar tiquetes de almuerzo, consultar el valor adeudado, programar la fecha de reclamo y registrar sus pagos. A su vez, el sistema contará con un perfil administrador para Gestión Humana, desde el cual se podrá llevar el control del inventario de tiquetes, el historial de solicitudes por empleado y la gestión de pagos, realizando automáticamente los cálculos de saldos. De esta manera, la aplicación mejora la eficiencia operativa, reduce errores y centraliza la información del proceso._
+Para dar solución a esta problemática, se propone el desarrollo de una aplicación web que digitalice y automatice el proceso. El software permitirá a los empleados solicitar tiquetes de almuerzo, consultar el valor adeudado, programar la fecha de reclamo y registrar sus pagos. A su vez, el sistema contará con un perfil administrador para Gestión Humana, desde el cual se podrá llevar el control del inventario de tiquetes, el historial de solicitudes por empleado y la gestión de pagos, realizando automáticamente los cálculos de saldos. De esta manera, la aplicación mejora la eficiencia operativa, reduce errores y centraliza la información del proceso.
 
 ### Personas y roles del proyecto
 _(Tabla con integrantes, correo institucional, foto y rol)_
