@@ -1,11 +1,11 @@
-# Generalidades del Proyecto
+## Generalidades del Proyecto
 
-## Descripción del problema y su solución software
+### Descripción del problema y su solución software
 Actualmente, la gestión de los tiquetes de almuerzo en la empresa se realiza de forma manual mediante archivos de Excel y atención presencial en el área de Gestión Humana, lo que genera dependencia de una sola persona, pérdida de tiempo para los empleados, riesgo de errores en los registros y poca visibilidad sobre los consumos y saldos pendientes.
 
 Para dar solución a esta problemática, se propone el desarrollo de una aplicación web que digitalice y automatice el proceso. El software permitirá a los empleados solicitar tiquetes de almuerzo, consultar el valor adeudado, programar la fecha de reclamo y registrar sus pagos. A su vez, el sistema contará con un perfil administrador para Gestión Humana, desde el cual se podrá llevar el control del inventario de tiquetes, el historial de solicitudes por empleado y la gestión de pagos, realizando automáticamente los cálculos de saldos. De esta manera, la aplicación mejora la eficiencia operativa, reduce errores y centraliza la información del proceso.
 
-## Personas y roles del proyecto
+### Personas y roles del proyecto
 | Foto | Nombre | Correo institucional | Rol |
 |------|--------|----------------------|-----|
 | ![Foto](URL_FOTO_1) | Valentina Aguilar | vaguilarc@eafit.edu.co | Líder de producto|
@@ -15,19 +15,19 @@ Para dar solución a esta problemática, se propone el desarrollo de una aplicac
 | ![Foto](URL_FOTO_5) | Juan Simón Ospina | jsospinam@eafit.edu.co | Scrum Master |
 
 
-## Público objetivo y contexto
-###Público objetivo
+### Público objetivo y contexto
+####Público objetivo
 El sistema está dirigido a los empleados de la empresa UDP, conformada por aproximadamente 20 colaboradores, quienes utilizan los tiquetes de almuerzo como un beneficio para acceder a un restaurante externo aliado. La aplicación les permitirá solicitar tiquetes, consultar su consumo y saldo, y definir la fecha de reclamo y pago.
 Adicionalmente, el sistema contará con un usuario administrador del área de Gestión Humana, encargado de la entrega de tiquetes y del control del inventario, el consumo por empleado y los pagos, realizando automáticamente el cálculo de saldos y facilitando la gestión administrativa.
 
-###Contexto tecnológico
+####Contexto tecnológico
 Actualmente, en UDP la gestión de los tiquetes de almuerzo se realiza de forma manual mediante hojas de Excel y atención presencial, lo que genera dependencia de registros locales, reprocesos y dificultades para el seguimiento y control de la información. Este enfoque limita la trazabilidad de los datos y la eficiencia del proceso.
 La solución propuesta consiste en una aplicación web, accesible desde navegadores, que centralice y automatice la gestión de los tiquetes de almuerzo. El sistema permitirá administrar usuarios, solicitudes y pagos de forma digital, garantizando disponibilidad de la información en tiempo real, mayor control operativo y una mejor experiencia tanto para los empleados como para el área de Gestión Humana de UDP.
 
-## Descripción del proceso de interacción
+### Descripción del proceso de interacción
 _(Descripción textual o diagrama de flujo de la interacción de cada tipo de usuario)_
 
-## Glosario de términos
+### Glosario de términos
 
 * **Administrador (Gestión Humana):** Usuario con permisos avanzados para gestionar empleados, consumos, pagos, inventario y reportes del sistema.
 * **Almuerzo Corporativo:** Servicio de alimentación ofrecido por la empresa a sus empleados y gestionado por el sistema.
@@ -53,9 +53,9 @@ _(Descripción textual o diagrama de flujo de la interacción de cada tipo de us
 
 ---
 
-# Determinación de Necesidades
+## Determinación de Necesidades
 
-## Requisitos funcionales
+### Requisitos funcionales
 
 **RF1 - Gestion de Usuarios**
 * **Descripcion:** El sistema debe permitir que los administradores puedan crear, editar, habilitar y deshabilitar perfiles de empleados para el uso del servicio de almuerzos.
@@ -133,20 +133,20 @@ Esta es una plataforma de pedidos y entrega de comida que tambien cuenta con sol
 
 ---
 
-# User Story Mapping y Backlog del Producto
+## User Story Mapping y Backlog del Producto
 
-## Story Mapping
+### Story Mapping
 
 [![imagen-2026-02-08-172930428.png](https://i.postimg.cc/t4tfNkjX/imagen-2026-02-08-172930428.png)](https://postimg.cc/jD2Zsz29)
 
 [Accede al tablero para ver y organizar las tareas del proyecto.](https://miro.com/welcomeonboard/cHhSTDE3WXM4RGxEMi9wUTZ4dDV0R1FFWFRDdFQ2TlFySmo0c3NNNFl1QStVWGJsVTNldWVGNlJLSmpMc3R5RzJBL0poRWFYZ0JrcTlzRVVCVGo4dHlTanhma0FGT21uRTMyc2hIMUtOV1VCbGhZTENtMTBzZFoyaTlySitvMHJzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=165522117764)
 
-## Backlog del producto
+### Backlog del producto
 [Consulta las historias de usuario y el progreso del desarrollo.](https://github.com/users/juansimonEAFIT/projects/4)
 
-## Sprint 1 Planning
+### Sprint 1 Planning
 
-### Objetivo del Sprint 1
+#### Objetivo del Sprint 1
 El objetivo del Sprint 1 es implementar las funcionalidades básicas que permitan la gestión inicial de usuarios, autenticación y consumo de almuerzos, sentando las bases técnicas y funcionales del sistema.
 
 ---
