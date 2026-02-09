@@ -205,16 +205,100 @@ El alcance que se espera para el MVP es lograr los módulos de administrador, us
 
 A pesar que estos elementos pueden ser vistos como vitales o que facilitan muchas funciones para ciertos entes en si los usuarios unicamente necesitan el conteo de almuerzos y una forma de tomar en calendario estos, por ende se son designadas estas dos para ser hechas en la realización completa del producto.
 
-### Dimensiones del sistema y requisitos no funcionales
-Se esperan las siguientes especificaciones:
 
-- Tiempo de espera de carga pagina a pagina maximo: 3s
-- Tiempo de espera de edicion usuario maximo: 3s
-- Tiempo de espera carga peticion a restaurante maximo: 7s
-- Tiempo de espera carga creacion de usuario maximo: 5s
-- Tiempo de lectura codigo QR maximo: 2s
-- Tiempo de creacion graficas modulo analitico: 5s
-- Usuarios esperados para la aplicacion: 100-500
+### Dimensiones del sistema y requisitos no funcionales
+
+#### Dimensiones del sistema
+
+El sistema de gestión de almuerzos corporativos está diseñado para operar en un entorno empresarial de tamaño pequeño a mediano, como el de la empresa UDP, donde el uso del servicio de almuerzos se concentra en franjas horarias específicas y presenta picos de concurrencia durante el horario de almuerzo.
+
+Desde el punto de vista de usuarios y uso esperado, se consideran las siguientes dimensiones:
+
+- Cantidad aproximada de empleados: **20 usuarios**
+- Porcentaje de empleados que utilizan el servicio de almuerzos: **60% – 80%**
+- Días hábiles por mes: **22**
+- Usuarios administradores (Gestión Humana): **1 – 2**
+- Puntos de registro de consumo (restaurante): **1 estación**
+
+Con base en estas cifras, se estima un volumen aproximado de:
+
+- **260 – 350 consumos mensuales**
+- **3.000 – 4.200 consumos anuales**
+- Pagos registrados de forma periódica por cada empleado (1 por periodo de pago)
+
+El sistema debe ser capaz de manejar estas cargas de manera eficiente, considerando que el registro de consumos se realiza principalmente en lapsos cortos de tiempo.
+
+---
+
+#### Carga esperada y peticiones al sistema
+
+El escenario más crítico para el sistema corresponde al **registro de consumos de almuerzos**, el cual se realiza mediante el escaneo del código QR del empleado en el restaurante.
+
+- Registro promedio esperado: **1 consumo cada 10–15 segundos**
+- Carga sostenida esperada: **≤ 1 petición por segundo**
+- Capacidad objetivo del sistema: soportar **hasta 5 peticiones por segundo** sin degradación del servicio
+
+Las operaciones de consulta realizadas por los empleados (historiales, saldo, pagos) y por el administrador (reportes, inventario) se consideran de baja concurrencia y distribuidas a lo largo del día.
+
+---
+
+#### Requisitos no funcionales
+
+##### Rendimiento
+- El tiempo de respuesta para el registro de un consumo debe ser **menor a 2 segundos** en condiciones normales.
+- La consulta de información del empleado (QR, saldo, historial) debe responder en **menos de 2 segundos**.
+- La generación de reportes administrativos debe completarse en **menos de 10 segundos**.
+
+---
+
+##### Disponibilidad
+- El sistema debe estar disponible durante la jornada laboral de la empresa.
+- Disponibilidad objetivo: **≥ 99% mensual**.
+- En caso de fallos parciales, el sistema debe mostrar mensajes de error claros sin comprometer la integridad de los datos.
+
+---
+
+##### Integridad y consistencia de la información
+- El registro de consumos debe ser transaccional, evitando registros duplicados o inconsistentes.
+- El sistema debe prevenir el registro múltiple de un consumo para un mismo empleado en un mismo período.
+- Los cambios administrativos (correcciones, eliminaciones) deben quedar registrados para trazabilidad.
+
+---
+
+##### Seguridad
+- El acceso al sistema debe realizarse mediante autenticación con usuario y contraseña.
+- El sistema debe implementar control de acceso basado en roles (Empleado y Administrador).
+- El código QR actúa únicamente como un identificador del empleado, no como mecanismo de autenticación.
+- Las credenciales deben almacenarse de forma segura mediante técnicas de cifrado o hash.
+- El sistema debe protegerse contra accesos no autorizados y validaciones incorrectas de entrada.
+
+---
+
+##### Usabilidad
+- La interfaz debe ser clara e intuitiva, permitiendo que los empleados consulten su información sin necesidad de capacitación.
+- El flujo del restaurante debe ser simple y rápido: **Escanear → Validar → Registrar**.
+- Los mensajes del sistema deben ser claros y comprensibles para el usuario.
+
+---
+
+##### Accesibilidad
+- El sistema debe ser accesible desde navegadores web modernos.
+- La interfaz debe ser responsiva y funcional en dispositivos móviles y tablets.
+- Se debe garantizar un contraste adecuado y etiquetas claras en los formularios.
+
+---
+
+##### Escalabilidad y mantenibilidad
+- La arquitectura del sistema debe permitir la incorporación futura de nuevos módulos, como analítica avanzada o integraciones externas.
+- El diseño debe facilitar el mantenimiento y la evolución del sistema sin afectar su operación principal.
+- El código y la base de datos deben permitir el crecimiento moderado del volumen de información sin afectar el rendimiento.
+
+---
+
+##### Compatibilidad y operación
+- El sistema debe ser compatible con los navegadores web más utilizados.
+- Se deben realizar copias de seguridad periódicas de la información almacenada.
+- El sistema debe permitir la recuperación de la información ante fallos operativos básicos.
 
 ### Modelado del dominio
 _(Descripción de entidades y diagrama del dominio)_
