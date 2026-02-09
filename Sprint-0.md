@@ -8,11 +8,11 @@ Para dar solución a esta problemática, se propone el desarrollo de una aplicac
 ### Personas y roles del proyecto
 | Foto | Nombre | Correo institucional | Rol |
 |------|--------|----------------------|-----|
-| ![Foto](URL_FOTO_1) | Nombre Apellido 1 | correo1@eafit.edu.co | Rol en el proyecto |
-| ![Foto](URL_FOTO_2) | Nombre Apellido 2 | correo2@eafit.edu.co | Rol en el proyecto |
-| ![Foto](URL_FOTO_3) | Nombre Apellido 3 | correo3@eafit.edu.co | Rol en el proyecto |
-| ![Foto](URL_FOTO_4) | Nombre Apellido 4 | correo4@eafit.edu.co | Rol en el proyecto |
-| ![Foto](URL_FOTO_5) | Nombre Apellido 5 | correo5@eafit.edu.co | Rol en el proyecto |
+| ![Foto](URL_FOTO_1) | Valentina Aguilar | vaguilarc@eafit.edu.co | Líder de producto|
+| ![Foto](URL_FOTO_2) | Nombre Apellido 2 | correo2@eafit.edu.co | Analista funcional |
+| ![Foto](URL_FOTO_3) | Nombre Apellido 3 | correo3@eafit.edu.co | Diseño de Interfaces |
+| ![Foto](URL_FOTO_4) | Nombre Apellido 4 | correo4@eafit.edu.co | Arquitecto de software |
+| ![Foto](URL_FOTO_5) | Nombre Apellido 5 | correo5@eafit.edu.co | Scrum Master |
 
 
 ### Público objetivo y contexto
