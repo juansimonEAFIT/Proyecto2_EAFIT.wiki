@@ -13,7 +13,28 @@ _(Descripción de los usuarios del sistema y del contexto tecnológico)_
 _(Descripción textual o diagrama de flujo de la interacción de cada tipo de usuario)_
 
 ### Glosario de términos
-_(Listado de términos clave y sus definiciones)_
+
+* **Administrador (Gestión Humana):** Usuario con permisos avanzados para gestionar empleados, consumos, pagos, inventario y reportes del sistema.
+* **Almuerzo Corporativo:** Servicio de alimentación ofrecido por la empresa a sus empleados y gestionado por el sistema.
+* **Análisis Predictivo:** Uso de datos históricos para estimar la demanda futura de almuerzos.
+* **Backlog:** Lista priorizada de funcionalidades y tareas del sistema.
+* **Código QR:** Identificador único generado por el sistema para registrar el consumo de un empleado.
+* **Consumo de Almuerzo:** Registro de un almuerzo utilizado por un empleado en una fecha y hora determinadas.
+* **Dashboard:** Panel visual que muestra métricas e indicadores clave del sistema.
+* **Demanda de Almuerzos:** Cantidad estimada de almuerzos a consumir en un período específico.
+* **Empleado:** Usuario del sistema que consume almuerzos y consulta su información.
+* **Elicitación de Requerimientos:** Proceso de identificación y análisis de las necesidades del sistema.
+* **Historial de Consumos:** Registro cronológico de los almuerzos consumidos por un empleado.
+* **Historial de Pagos:** Registro de los pagos realizados por un empleado.
+* **Inventario de Almuerzos:** Cantidad de almuerzos disponibles para un período determinado.
+* **Perfil Digital del Empleado:** Información asociada a un empleado, incluyendo QR, consumos y pagos.
+* **Pago:** Transacción registrada para abonar el valor de almuerzos consumidos.
+* **Saldo Adeudado:** Valor acumulado pendiente de pago por parte del empleado.
+* **Sistema de Gestión de Almuerzos:** Aplicación web que automatiza el control del servicio de almuerzos corporativos.
+* **Stakeholder:** Persona o área interesada en el funcionamiento del sistema.
+* **Story Mapping:** Técnica visual para organizar y priorizar funcionalidades del sistema.
+* **Usuario:** Persona que interactúa con el sistema según su rol.
+* **Visualización de Datos:** Representación gráfica de información para facilitar su análisis.
 
 ---
 
