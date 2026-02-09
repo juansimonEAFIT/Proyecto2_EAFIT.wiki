@@ -12,7 +12,7 @@ Para dar solución a esta problemática, se propone el desarrollo de una aplicac
 | ![Foto](URL_FOTO_2) | Juan Jose Gómez | jjgomezr1@eafit.edu.co | Analista funcional |
 | ![Foto](URL_FOTO_3) | Sebastián Durán | sduranf@eafit.edu.co | Diseño de Interfaces |
 | ![Foto](URL_FOTO_4) | David Ballesteros | daballestj@eafit.edu.co | Arquitecto de software |
-| ![Foto](URL_FOTO_5) | Juan Simón Ospina | jsospinam@eafit.edu.co | Scrum Master |
+| [![Whats-App-Image-2025-12-01-at-6-18-13-PM.jpg](https://i.postimg.cc/wMpg9FHm/Whats-App-Image-2025-12-01-at-6-18-13-PM.jpg)](https://postimg.cc/R6XjR7WS)| Juan Simón Ospina | jsospinam@eafit.edu.co | Scrum Master |
 
 
 ### Público objetivo y contexto
