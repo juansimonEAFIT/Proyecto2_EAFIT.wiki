@@ -10,7 +10,7 @@ Para dar solución a esta problemática, se propone el desarrollo de una aplicac
 |------|--------|----------------------|-----|
 | ![Foto](URL_FOTO_1) | Valentina Aguilar | vaguilarc@eafit.edu.co | Líder de producto|
 | ![Foto](URL_FOTO_2) | Juan Jose Gómez | jjgomezr1@eafit.edu.co | Analista funcional |
-| ![Foto](URL_FOTO_3) | Nombre Apellido 3 | correo3@eafit.edu.co | Diseño de Interfaces |
+| ![Foto](URL_FOTO_3) | Sebastián Durán | sduranf@eafit.edu.co | Diseño de Interfaces |
 | ![Foto](URL_FOTO_4) | David Ballesteros | daballestj@eafit.edu.co | Arquitecto de software |
 | ![Foto](URL_FOTO_5) | Juan Simón Ospina | jsospinam@eafit.edu.co | Scrum Master |
 
