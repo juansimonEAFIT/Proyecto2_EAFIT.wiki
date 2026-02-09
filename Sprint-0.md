@@ -16,7 +16,7 @@ Para dar solución a esta problemática, se propone el desarrollo de una aplicac
 
 
 ### Público objetivo y contexto
-####Público objetivo
+####Público objetivo#####
 El sistema está dirigido a los empleados de la empresa UDP, conformada por aproximadamente 20 colaboradores, quienes utilizan los tiquetes de almuerzo como un beneficio para acceder a un restaurante externo aliado. La aplicación les permitirá solicitar tiquetes, consultar su consumo y saldo, y definir la fecha de reclamo y pago.
 Adicionalmente, el sistema contará con un usuario administrador del área de Gestión Humana, encargado de la entrega de tiquetes y del control del inventario, el consumo por empleado y los pagos, realizando automáticamente el cálculo de saldos y facilitando la gestión administrativa.
 
