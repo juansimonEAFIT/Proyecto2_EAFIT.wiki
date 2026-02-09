@@ -89,10 +89,20 @@ Al finalizar el Sprint 1 se espera contar con:
 ## Diseño de la Arquitectura
 
 ### Alcance del MVP
-_(Descripción del alcance del producto mínimo viable)_
+El alcance que se espera para el MVP es lograr los módulos de administrador, usuario y calendario. Básicamente se usaran todas las funciones con las unicas exceptciones siendo el modulo completo de analitica, el uso de codigo QR ni partes de llamados externos a APIs y sin notificaciones automaticas.
+
+A pesar que estos elementos pueden ser vistos como vitales o que facilitan muchas funciones para ciertos entes en si los usuarios unicamente necesitan el conteo de almuerzos y una forma de tomar en calendario estos, por ende se son designadas estas dos para ser hechas en la realización completa del producto.
 
 ### Dimensiones del sistema y requisitos no funcionales
-_(Escalabilidad, rendimiento, seguridad, usabilidad, etc.)_
+Se esperan las siguientes especificaciones:
+
+- Tiempo de espera de carga pagina a pagina maximo: 3s
+- Tiempo de espera de edicion usuario maximo: 3s
+- Tiempo de espera carga peticion a restaurante maximo: 7s
+- Tiempo de espera carga creacion de usuario maximo: 5s
+- Tiempo de lectura codigo QR maximo: 2s
+- Tiempo de creacion graficas modulo analitico: 5s
+- Usuarios esperados para la aplicacion: 100-500
 
 ### Modelado del dominio
 _(Descripción de entidades y diagrama del dominio)_
