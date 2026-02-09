@@ -25,7 +25,11 @@ Actualmente, en UDP la gestión de los tiquetes de almuerzo se realiza de forma 
 La solución propuesta consiste en una aplicación web, accesible desde navegadores, que centralice y automatice la gestión de los tiquetes de almuerzo. El sistema permitirá administrar usuarios, solicitudes y pagos de forma digital, garantizando disponibilidad de la información en tiempo real, mayor control operativo y una mejor experiencia tanto para los empleados como para el área de Gestión Humana de UDP.
 
 ### Descripción del proceso de interacción
-_(Descripción textual o diagrama de flujo de la interacción de cada tipo de usuario)_
+#### Interacción del empleado
+El empleado accede a la aplicación web mediante su usuario y contraseña. Desde el sistema, puede solicitar los tiquetes de almuerzo indicando la cantidad requerida y la fecha en la que realizará el reclamo. La aplicación permite consultar el historial de solicitudes, el número de tiquetes consumidos y el valor acumulado pendiente de pago. Una vez realizado el pago, el empleado registra la información correspondiente y queda a la espera de la validación por parte del área de Gestión Humana.
+
+#### Interacción del administrador (Gestión Humana)
+El administrador accede al sistema con un perfil de gestión. Al inicio de cada mes, registra el inventario inicial de tiquetes disponibles. Durante el periodo, puede visualizar las solicitudes realizadas por los empleados, consultar el consumo individual y el saldo pendiente de cada uno. Cuando un empleado realiza un pago, el administrador registra el valor recibido, y el sistema actualiza automáticamente el saldo correspondiente. Adicionalmente, el administrador puede consultar reportes de consumo y pagos para facilitar el control del proceso.
 
 ### Glosario de términos
 
