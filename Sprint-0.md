@@ -205,7 +205,6 @@ El alcance que se espera para el MVP es lograr los módulos de administrador, us
 
 A pesar que estos elementos pueden ser vistos como vitales o que facilitan muchas funciones para ciertos entes en si los usuarios unicamente necesitan el conteo de almuerzos y una forma de tomar en calendario estos, por ende se son designadas estas dos para ser hechas en la realización completa del producto.
 
-
 ### Dimensiones del sistema y requisitos no funcionales
 
 #### Dimensiones del sistema
@@ -304,7 +303,29 @@ Las operaciones de consulta realizadas por los empleados (historiales, saldo, pa
 _(Descripción de entidades y diagrama del dominio)_
 
 ### Descripción de los componentes
-_(Listado y descripción de componentes y tecnologías)_
+Los componentes esperados para el sistema son los siguientes:
+
+- Interfaz grafica de administrador: Una interfaz de usuario que permita al administrador poder irónicamente, administrar recursos como lo son los calendarios, comidas, usuarios y graficas.
+
+- Interfaz grafica de usuario: Una interfaz de usuario la cual permite observar los componentes principales del sistema como el calendario, comidas y permitir hacer los cambios en si de la aplicación
+
+- Interfaz grafica de empleado: Una interfaz grafica hecha para la visualización de componentes relacionados a los empleados como por ejemplo el de verificación de qr, revisión de ventas y acceso a la interfaz de analítica.
+
+- Sistema de calendario: Un componente dedicado a el procesamiento de todo lo relacionado a el calendario propuesto por la empresa y el restaurante para el usuario con una conexión a las comidas.
+
+- Sistema de verificación: Un componente dado para la verificación de obtención de alimentos por parte de un usuario ya sea por medio de QR o por medio de un código único dado por el vendedor
+
+- Componente de usuario: El componente que maneja la lógica de usuarios dependiendo de sus roles
+
+- Componente de Menu: Un componente aparte el cual hace parte del calendario representando las comidas y sus partes como su precio.
+
+- Servicios externos(APIs externas): Apis las cuales se lleguen a usar el sistema de forma externa
+
+- Servicio de analitica: hecho para las analiticas y reportes para administradores y empleados
+
+- Sistema de seguridad: Un sistema para la revisión de los datos necesitados por los otros componentes del sistema
+
+- Base de datos: La base de datos dentro del sistema
 
 ### Diagrama de componentes del sistema
 _(Imagen del diagrama de arquitectura y justificación)_
