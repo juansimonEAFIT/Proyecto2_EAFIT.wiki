@@ -352,7 +352,17 @@ Por ultimo tenemos las APIs externas las cuales se explican solas, aqui estaran 
 ## Diseño de Interfaces
 
 ### Prototipo
-_(Enlace o imágenes del mockup interactivo)_
+vista login
+<img width="1914" height="828" alt="Screenshot 2026-02-11 130236" src="https://github.com/user-attachments/assets/2b32a9c0-e0d2-4ae9-9368-96ffe81e9a46" />
+
+vista empleado
+<img width="1895" height="814" alt="Screenshot 2026-02-11 130247" src="https://github.com/user-attachments/assets/b30b42da-2f1b-4369-b863-b4c9a8de002e" />
+<img width="1912" height="939" alt="Screenshot 2026-02-11 130220" src="https://github.com/user-attachments/assets/a123b291-7981-40eb-b2fd-6cc607eebf3d" />
+<img width="1901" height="807" alt="Screenshot 2026-02-11 130319" src="https://github.com/user-attachments/assets/bff37741-e5eb-4fc3-8f34-f5bfb8486188" />
+<img width="1901" height="832" alt="Screenshot 2026-02-11 130327" src="https://github.com/user-attachments/assets/9c549668-7ff8-40b2-901e-da0b38f75b85" />
+<img width="1866" height="809" alt="Screenshot 2026-02-11 130307" src="https://github.com/user-attachments/assets/e64c2348-a109-460b-b8b0-95a2a7cb89de" />
+
+
 
 ### Prueba de prototipo
 _(Resultados de pruebas iniciales y retroalimentación del usuario)_
