@@ -8,8 +8,7 @@ Para dar solución a esta problemática, se propone el desarrollo de una aplicac
 ### Personas y roles del proyecto
 | Foto | Nombre | Correo institucional | Rol |
 |------|--------|----------------------|-----|
-| <img src="https://github.com/user-attachments/assets/4a5cfb01-1f97-4c90-b53e-4a8992040f3f" width="300">
- | Valentina Aguilar | vaguilarc@eafit.edu.co | Líder de producto|
+|<img src="https://github.com/user-attachments/assets/4a5cfb01-1f97-4c90-b53e-4a8992040f3f" width="100">| Valentina Aguilar | vaguilarc@eafit.edu.co | Líder de producto|
 | ![Foto](URL_FOTO_2) | Juan Jose Gómez | jjgomezr1@eafit.edu.co | Analista funcional |
 | ![Foto](URL_FOTO_3) | Sebastián Durán | sduranf@eafit.edu.co | Diseño de Interfaces |
 | ![Foto](URL_FOTO_4) | David Ballesteros | daballestj@eafit.edu.co | Arquitecto de software |
