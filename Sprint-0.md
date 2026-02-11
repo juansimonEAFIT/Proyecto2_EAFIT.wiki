@@ -487,6 +487,7 @@ Lugar: Virtual (Microsoft Teams)
 #### 1. Asistentes
 Empresa:
 • Juan Diego Restrepo – Gerente UDP S.A.S
+
 Equipo de Trabajo (Universidad):
 • Valentina Aguilar Correa
 • Juan Simón Ospina Martínez
@@ -533,6 +534,7 @@ Plataforma: Microsoft Teams
 #### 1. Asistentes
 Empresa:
 • Juan Diego Restrepo – Gerente
+
 Equipo de Trabajo (Universidad):
 • Valentina Aguilar Correa
 • Juan Simón Ospina Martínez
