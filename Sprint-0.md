@@ -358,3 +358,88 @@ _(Enlace o imágenes del mockup interactivo)_
 _(Resultados de pruebas iniciales y retroalimentación del usuario)_
 
 ---
+
+## Evidencias 
+
+### Acta de reunion 1
+Fecha: 30/01/2026
+Hora: 9:00 a.m.
+Modalidad: Reunión virtual con acompañamiento presencial
+Lugar: Virtual (Microsoft Teams)
+
+#### 1. Asistentes
+Empresa:
+• Juan Diego Restrepo – Gerente UDP S.A.S
+Equipo de Trabajo (Universidad):
+• Valentina Aguilar Correa
+• Juan Simón Ospina Martínez
+• Juan José Gómez Ramírez
+• Sebastián Durán
+• David Alejandro Ballesteros Jaimes
+Nota: La integrante Valentina Aguilar Correa se encontraba de manera presencial con el gerente durante la reunión, y el integrante Sebastián Durán se encontraba de manera presencial con Juan Simón durante la reunión.
+
+#### 2. Objetivo de la Reunión
+Realizar la primera toma de contacto entre el equipo de estudiantes y la empresa, con el fin de:
+• Presentar al equipo de trabajo y el contexto académico del curso Proyecto 2.
+• Exponer la idea general del proyecto (desarrollo de una aplicación web o móvil).
+• Identificar posibles problemáticas, necesidades o retos de la empresa que puedan ser abordados mediante una solución de software.
+
+#### 3. Desarrollo de la Reunión
+• El equipo de trabajo realizó una presentación inicial, explicando quiénes son, el propósito de la reunión y el alcance general del curso Proyecto 2.
+• Se explicó que el proyecto del curso consiste en el desarrollo de una aplicación de software, ya sea web o móvil, orientada a resolver una necesidad real de una empresa.
+• Se mencionaron las instrucciones iniciales dadas por los docentes, las cuales indican que en esta primera fase se debe establecer contacto con la empresa y explorar posibles problemáticas o retos a resolver.
+• Posteriormente, el gerente realizó una presentación general de la empresa, la cual se dedica a ofrecer servicios a otras empresas mediante soluciones de software que facilitan la comunicación con clientes y empleados.
+• Uno de los integrantes del equipo presentó una idea preliminar de proyecto, consistente en el desarrollo de una aplicación basada en un sistema de puntos o recompensas para empleados (inicialmente pensada para programadores, pero adaptada a vendedores).
+– La idea contempla el registro de evidencias de ventas realizadas.
+– Estas evidencias serían validadas por un responsable.
+– Al validarse, se asignarían puntos que podrían ser canjeados por incentivos o comisiones.
+• El gerente explicó que actualmente la empresa maneja las comisiones a través de un sistema básico tipo CRM, donde se administra el pipeline de ventas y el cierre de oportunidades, lo cual dispara el proceso de comisión desde el área administrativa.
+• Finalmente, el gerente propuso evaluar internamente si existe un proyecto o necesidad concreta que pueda ser desarrollada por el equipo, comprometiéndose a dar una respuesta posterior.
+– En caso de no encontrar una necesidad clara, se planteó la posibilidad de continuar con la idea propuesta por el equipo como proyecto académico, con acompañamiento por parte de la empresa.
+
+#### 4. Acuerdos y Compromisos
+• El gerente de la empresa revisará internamente posibles proyectos o necesidades y dará respuesta al equipo.
+• El equipo de trabajo avanzará en la definición del anteproyecto (Sprint 0), considerando tanto la idea propuesta como posibles requerimientos de la empresa.
+• Se mantendrá comunicación para definir el proyecto final a desarrollar durante el curso.
+
+#### 5. Observaciones
+• La reunión cumplió su objetivo de primer acercamiento entre la empresa y el equipo.
+• Se evidenció apertura por parte de la empresa para apoyar el desarrollo del proyecto académico.
+• Esta acta se registra como primera evidencia formal del inicio del proyecto.
+
+### Acta de reunion 2 
+Fecha: 06/02/2026
+Hora: 9:00 a.m.
+Modalidad: Reunión virtual
+Plataforma: Microsoft Teams
+
+#### 1. Asistentes
+Empresa:
+• Juan Diego Restrepo – Gerente
+Equipo de Trabajo (Universidad):
+• Valentina Aguilar Correa
+• Juan Simón Ospina Martínez
+• Juan José Gómez Ramírez
+• Sebastián Durán
+• David Alejandro Ballesteros Jaimes
+
+#### 2. Objetivo de la Reunión
+Definir y validar de manera conjunta la problemática específica que será abordada durante el curso Proyecto 2 y acordar la solución de software a desarrollar, estableciendo el alcance general de la aplicación.
+
+#### 3. Desarrollo de la Reunión
+• Se dio continuidad a los temas tratados en la primera reunión, enfocándose en la identificación de un proceso interno susceptible de mejora mediante software.
+• El gerente expuso la situación actual de la gestión de tiquetes de almuerzo, la cual se realiza de forma manual mediante archivos de Excel y atención presencial en el área de Gestión Humana.
+• Se identificaron problemáticas como dependencia de una sola persona, pérdida de tiempo para los empleados, riesgo de errores en los registros y poca visibilidad sobre consumos y saldos pendientes.
+• Como solución, se propuso el desarrollo de una aplicación web que digitalice y automatice el proceso.
+• El sistema permitirá a los empleados solicitar tiquetes, consultar valores adeudados, programar fechas de reclamo y registrar pagos.
+• Adicionalmente, el sistema contará con un perfil administrador para Gestión Humana, desde el cual se gestionará el inventario de tiquetes, el historial de solicitudes por empleado y los pagos, realizando automáticamente los cálculos de saldos.
+
+#### 4. Acuerdos y Compromisos
+• Se aprueba como proyecto oficial el desarrollo de una aplicación web para la gestión de tiquetes de
+almuerzo.
+• El equipo iniciará la fase de Sprint 0 con la definición de requerimientos y alcance funcional.
+• El gerente brindará acompañamiento y retroalimentación durante el desarrollo del proyecto.
+
+#### 5. Observaciones
+Esta acta deja constancia de la definición formal del proyecto a desarrollar durante el curso y se
+registra como la segunda evidencia oficial del avance del proyecto.
