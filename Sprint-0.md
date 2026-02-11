@@ -201,7 +201,7 @@ Al finalizar el Sprint 1 se espera contar con:
 ## Diseño de la Arquitectura
 
 ### Alcance del MVP
-El alcance que se espera para el MVP es lograr los módulos de administrador, usuario y calendario. Básicamente se usaran todas las funciones con las unicas exceptciones siendo el modulo completo de analitica, el uso de codigo QR ni partes de llamados externos a APIs y sin notificaciones automaticas.
+El alcance que se espera para el MVP es lograr los módulos de administrador, usuario y calendario. Básicamente se usaran todas las funciones con las unicas exceptciones siendo el modulo completo de analitica, el uso de codigo QR y sin notificaciones automaticas.
 
 A pesar que estos elementos pueden ser vistos como vitales o que facilitan muchas funciones para ciertos entes en si los usuarios unicamente necesitan el conteo de almuerzos y una forma de tomar en calendario estos, por ende se son designadas estas dos para ser hechas en la realización completa del producto.
 
@@ -300,7 +300,10 @@ Las operaciones de consulta realizadas por los empleados (historiales, saldo, pa
 - El sistema debe permitir la recuperación de la información ante fallos operativos básicos.
 
 ### Modelado del dominio
-_(Descripción de entidades y diagrama del dominio)_
+
+Las entidades son el usuario el cual constituye a todos los tipos de usuarios que pueden haber en el sistema siendo o clientes, administradores o los vendedores los cuales tendran un acceso a ciertas caracteristicas del sistema dependiendo del rol, esto se hizo de esta forma debido a que el framework de Django ya permite la creacion de varios roles dentro de su modulo de usuarios predeterminado.
+
+![Diagrama de clases](https://github.com/user-attachments/assets/ae9a7845-666e-4091-ad1b-4a841ee878d4)
 
 ### Descripción de los componentes
 Los componentes esperados para el sistema son los siguientes:
@@ -328,7 +331,21 @@ Los componentes esperados para el sistema son los siguientes:
 - Base de datos: La base de datos dentro del sistema
 
 ### Diagrama de componentes del sistema
-_(Imagen del diagrama de arquitectura y justificación)_
+![Diagrama de componentes](https://github.com/user-attachments/assets/90f67bcd-d3cc-4ec0-99ac-9b5474bff969)
+
+Primero estan las interfaces las cuales son las partes las cuales podra ver el usuario, sus diseños no son algo que entremos a ver en detalle en esta seccion pero si es necesario explicar que son exactamente, luego vienen los modulos como lo son el modulo de usuario, de calendario y comida.
+
+Estos modulos son los principales dentro de la aplicacion, y se encargan del 90% de la logica a manejar. El modulo de usuario maneja todo lo relacionado a los usuarios que usen la aplicacion, desde el empleado que busca su comdia, el empleado del restaurante y el administrador.
+
+Luego viene el modulo del calendario encargado de encapsular toda la logica relacionada a el calendario de comidas y como se dividiran dependiendo del usuario, este modulo es diferenciado del de comida porque este es un modulo acerca de la organizacion de las comidas de un empleado.
+
+El modulo de comidas encargado de tener la logica y obtener la informacion por parte del server sobre las comidas que ofrece la empresa y sus diferentes opciones.
+
+El componente de seguridad esta dado para evitar ataques a la base de datos y saber si los pedidos de informacion por parte de los modulos es valida.
+
+El modulo de analitica esta conectada a usuarios unicamente ya que los usuarios son el modulo que manejaran la mayor cantidad de informacion y de esa forma se evitan llamados directos a la base de datos(aunque no son directos por el componente de seguridad pero bueno) al igual que perimte el paso de informacion de mejor manera ya que el modulo de usuarios tambien tendra la informacion mas valiosa para el de analitica.
+
+Por ultimo tenemos las APIs externas las cuales se explican solas, aqui estaran todos los llamados a APIs que no pertenezcan al sistema y se conectaran solamente al modulo de calendario y al de analitica, estos no le daran mucha informacion y obtendran cosas como lo son interfaces para el manejo del calendario o metodos graficos para el modulo de analitica.
 
 ---
 
