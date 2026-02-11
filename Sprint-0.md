@@ -380,8 +380,100 @@ vista admin
 
 
 ### Prueba de prototipo
-_(Resultados de pruebas iniciales y retroalimentación del usuario)_
+Para validar el prototipo interactivo del sistema de gestión de almuerzos, se realizó una prueba exploratoria con usuarios que representan los perfiles principales del sistema: empleado y administrador.
 
+La prueba se enfocó en evaluar:
+
+- Facilidad de uso.
+- Claridad de la interfaz.
+- Comprensión del flujo de consumo.
+- Tiempo estimado para completar tareas básicas.
+- Dudas o confusiones durante la navegación.
+
+---
+
+#### Escenario de prueba
+
+Se solicitó a los participantes realizar las siguientes tareas:
+
+1. Iniciar sesión como empleado.
+2. Consultar su código QR.
+3. Revisar su historial de consumos.
+4. Consultar su saldo pendiente.
+5. Simular el registro de un consumo desde el rol de restaurante.
+6. Iniciar sesión como administrador y revisar el inventario mensual.
+
+---
+
+#### Resultados de la prueba inicial
+
+**1. Interacción del empleado**
+
+Los participantes indicaron que el proceso de inicio de sesión fue claro y directo.  
+La visualización del código QR fue intuitiva y fácil de ubicar dentro del menú.
+
+Uno de los comentarios fue:
+
+> “Me gustó que el QR esté visible y no tenga que buscarlo mucho. Está claro para qué sirve.”
+
+En cuanto al historial de consumos y saldo:
+
+> “Es útil poder ver exactamente cuánto debo sin tener que preguntarle a alguien de Gestión Humana.”
+
+No se reportaron dificultades para navegar entre las secciones principales.
+
+---
+
+**2. Interacción del restaurante**
+
+El flujo de escaneo fue considerado simple:
+
+> “Es práctico que solo sea escanear y confirmar. No tiene pasos innecesarios.”
+
+Se sugirió que el mensaje de confirmación podría ser un poco más visible o llamativo para evitar dudas al momento del registro en horas de mayor flujo.
+
+---
+
+**3. Interacción del administrador**
+
+El administrador pudo:
+
+- Visualizar el inventario mensual.
+- Revisar los consumos por empleado.
+- Consultar pagos registrados.
+
+Comentario recibido:
+
+> “Me parece útil que el sistema calcule automáticamente el saldo. Eso evita errores que normalmente se cometen en Excel.”
+
+Se destacó positivamente la organización del dashboard y la separación clara entre módulos.
+
+---
+
+### Retroalimentación general
+
+Los usuarios consideraron que:
+
+- La interfaz es limpia y fácil de entender.
+- El sistema reduce significativamente la dependencia del registro manual en Excel.
+- La visualización de saldos mejora la transparencia del proceso.
+
+Sugerencias de mejora recibidas:
+
+- Agregar notificaciones visuales más fuertes al registrar un consumo.
+- Incluir un pequeño tutorial inicial para usuarios nuevos.
+- Incorporar filtros más visibles en las tablas de consumo.
+
+---
+
+### Conclusiones de la validación
+
+La prueba inicial permitió confirmar que el flujo principal del sistema (autenticación → identificación → registro de consumo → actualización de saldo) es comprensible y funcional.
+
+No se identificaron errores críticos de usabilidad.  
+Las mejoras sugeridas corresponden principalmente a ajustes visuales y de experiencia de usuario.
+
+En general, la retroalimentación fue positiva y valida la viabilidad del diseño propuesto para su implementación.
 ---
 
 ## Evidencias 
