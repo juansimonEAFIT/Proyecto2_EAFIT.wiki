@@ -525,6 +525,10 @@ Realizar la primera toma de contacto entre el equipo de estudiantes y la empresa
 • Se evidenció apertura por parte de la empresa para apoyar el desarrollo del proyecto académico.
 • Esta acta se registra como primera evidencia formal del inicio del proyecto.
 
+[![Whats-App-Image-2026-01-30-at-9-37-46-AM.jpg](https://i.postimg.cc/5yf11DCM/Whats-App-Image-2026-01-30-at-9-37-46-AM.jpg)](https://postimg.cc/8JXxmK4y)
+
+[![Whats-App-Image-2026-01-30-at-9-37-54-AM.jpg](https://i.postimg.cc/FHYv9y7j/Whats-App-Image-2026-01-30-at-9-37-54-AM.jpg)](https://postimg.cc/pmM4CnQT)
+
 ### Acta de reunion 2 
 Fecha: 06/02/2026
 Hora: 9:00 a.m.
@@ -562,3 +566,5 @@ almuerzo.
 #### 5. Observaciones
 Esta acta deja constancia de la definición formal del proyecto a desarrollar durante el curso y se
 registra como la segunda evidencia oficial del avance del proyecto.
+
+[![Whats-App-Image-2026-02-09-at-3-36-53-PM.jpg](https://i.postimg.cc/Nj2hhQzp/Whats-App-Image-2026-02-09-at-3-36-53-PM.jpg)](https://postimg.cc/Sn41CbqM)
