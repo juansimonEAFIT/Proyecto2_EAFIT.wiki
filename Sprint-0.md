@@ -353,14 +353,29 @@ Por ultimo tenemos las APIs externas las cuales se explican solas, aqui estaran 
 
 ### Prototipo
 vista login
-<img width="1914" height="828" alt="Screenshot 2026-02-11 130236" src="https://github.com/user-attachments/assets/2b32a9c0-e0d2-4ae9-9368-96ffe81e9a46" />
+<img width="1912" height="939" alt="Screenshot 2026-02-11 130220" src="https://github.com/user-attachments/assets/a123b291-7981-40eb-b2fd-6cc607eebf3d" />
 
 vista empleado
 <img width="1895" height="814" alt="Screenshot 2026-02-11 130247" src="https://github.com/user-attachments/assets/b30b42da-2f1b-4369-b863-b4c9a8de002e" />
-<img width="1912" height="939" alt="Screenshot 2026-02-11 130220" src="https://github.com/user-attachments/assets/a123b291-7981-40eb-b2fd-6cc607eebf3d" />
+<img width="1914" height="828" alt="Screenshot 2026-02-11 130236" src="https://github.com/user-attachments/assets/2b32a9c0-e0d2-4ae9-9368-96ffe81e9a46" />
 <img width="1901" height="807" alt="Screenshot 2026-02-11 130319" src="https://github.com/user-attachments/assets/bff37741-e5eb-4fc3-8f34-f5bfb8486188" />
 <img width="1901" height="832" alt="Screenshot 2026-02-11 130327" src="https://github.com/user-attachments/assets/9c549668-7ff8-40b2-901e-da0b38f75b85" />
 <img width="1866" height="809" alt="Screenshot 2026-02-11 130307" src="https://github.com/user-attachments/assets/e64c2348-a109-460b-b8b0-95a2a7cb89de" />
+
+vista restaurante
+<img width="1762" height="781" alt="Screenshot 2026-02-11 131612" src="https://github.com/user-attachments/assets/f52d6f20-6236-48c3-8e7d-6a40f133a61e" />
+<img width="1779" height="767" alt="Screenshot 2026-02-11 131626" src="https://github.com/user-attachments/assets/26dd1c22-fc62-40bd-8635-7ce9c4f5c3b3" />
+<img width="1839" height="823" alt="Screenshot 2026-02-11 131638" src="https://github.com/user-attachments/assets/9677b084-502e-4f77-948b-742327ce2e53" />
+
+
+vista admin
+<img width="1681" height="802" alt="Screenshot 2026-02-11 131758" src="https://github.com/user-attachments/assets/6fe17f07-7068-4fb2-b55b-7949f120d5d4" />
+<img width="1706" height="776" alt="Screenshot 2026-02-11 131809" src="https://github.com/user-attachments/assets/3ea28e32-d080-4e78-9391-55389e378d73" />
+<img width="1674" height="743" alt="Screenshot 2026-02-11 131826" src="https://github.com/user-attachments/assets/63b8e906-8b57-4a6b-a10e-b4f28a7e2d67" />
+<img width="1702" height="760" alt="Screenshot 2026-02-11 131749" src="https://github.com/user-attachments/assets/371d6f2f-cfe4-4477-af78-40e23235eff1" />
+<img width="1751" height="770" alt="Screenshot 2026-02-11 131834" src="https://github.com/user-attachments/assets/613aff60-2bac-425e-aed3-4071e7262a80" />
+<img width="1690" height="744" alt="Screenshot 2026-02-11 131843" src="https://github.com/user-attachments/assets/860df76a-8fd6-4478-8f92-a9109f9821aa" />
+<img width="1765" height="809" alt="Screenshot 2026-02-11 131852" src="https://github.com/user-attachments/assets/a87e5805-d4ca-4494-9c2b-5643e1cc230e" />
 
 
 
