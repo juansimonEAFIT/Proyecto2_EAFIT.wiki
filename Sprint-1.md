@@ -19,8 +19,8 @@ Para el trabajo del Caso de Negocio, deben subir en la Wiki un documento con la 
 | | |
 |---|---|
 |**Investigación de mercado**| • Profundidad y amplitud de la investigación. <br> • ¿Se muestran fuentes fiables y actualizadas?|
-|Segmentación del Mercado|•Claridad en la segmentación del mercado. <br>•¿Se identifican segmentos específicos y sus necesidades?|
-|Clientes Objetivo|•Comprensión profunda de los clientes objetivo. <br>•¿Se muestran insights relevantes sobre sus comportamientos y preferencias?|
+|**Segmentación del Mercado**|•Claridad en la segmentación del mercado. <br>•¿Se identifican segmentos específicos y sus necesidades?|
+|**Clientes Objetivo**|•Comprensión profunda de los clientes objetivo. <br>•¿Se muestran insights relevantes sobre sus comportamientos y preferencias?|
 
 ### Sección 3.  Producto o Servicio
 | | |
