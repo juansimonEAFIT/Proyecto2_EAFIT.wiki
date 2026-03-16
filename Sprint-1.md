@@ -47,11 +47,20 @@ Este debe de estar documentado en la Wiki, al igual que una justificación del m
  
 
 ###Análisis estático de código
-El proyecto debe de usar al menos una herramienta de análisis estático de código.
-Se deberá configurar la herramienta al gusto del equipo de trabajo; se recomienda iniciar con un modo estricto o un modo recomendado por la comunidad.
-La(s) herramienta(s) a utilizar deberá ser documentada(s) en la Wiki, al igual que una justificación de su elección y configuración.
-Puntos adicionales si los estándares de nombramiento son enforzados por la(s) herramienta(s) de análisis estático de código.
-Puntos adicionales si la herramienta soporta corrección automática de errores estéticos, también conocidos como formateadores de código.
+El proyecto debe de usar al menos una herramienta de análisis estático de código. Se deberá configurar la herramienta al gusto del equipo de trabajo; se recomienda iniciar con un modo estricto o un modo recomendado por la comunidad. La(s) herramienta(s) a utilizar deberá ser documentada(s) en la Wiki, al igual que una justificación de su elección y configuración. Puntos adicionales si los estándares de nombramiento son enforzados por la(s) herramienta(s) de análisis estático de código. Puntos adicionales si la herramienta soporta corrección automática de errores estéticos, también conocidos como formateadores de código.
+
+###Extras
+- Seguir un branching stategy para Git, como: GitFlow, Github Flow, Trunk Based Development, etc. Documentar en la Wiki la estrategia usada y su justificación.
+- Tener un pipeline de integración continua que automatice el proceso de calidad. Conectar dicho pipeline con el repositorio de código, y bloquear la fusión de un pull request hasta que el pipeline este “green” y tenga un approval (aprobado) de revisión de pares.
+- Herramientas de análisis de seguridad y vulnerabilidades.
+
+---
+##Desarrollo de código
+
+| Desarrollo sprint 1 |
+|---|---|
+|Cumplimiento Funcional |¿Las historias de usuario planeadas para el Sprint 1 fueron implementadas correctamente en el MVP? |
+|Gestión Técnica del Desarrollo |¿Se usaron adecuadamente las herramientas de desarrollo como Git? <br> •¿El repositorio contiene todo el código correspondiente al MVP? |
 
 
 
