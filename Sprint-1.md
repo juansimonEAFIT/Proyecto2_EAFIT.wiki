@@ -25,6 +25,7 @@ Para el trabajo del Caso de Negocio, deben subir en la Wiki un documento con la 
 |---|---|
 |Propuesta de Valor|•Claridad en la propuesta de valor.<br>•¿Se destacan los beneficios clave para el cliente?|
 
+---
 ## Diseño de casos de Pruebas Funcionales
 
 |  |Casos de Pruebas (CP)|
@@ -33,7 +34,7 @@ Para el trabajo del Caso de Negocio, deben subir en la Wiki un documento con la 
 |Ejecución de Pruebas y Reporte de Errores |•¿Hay alguna evidencia de que los casos de prueba diseñados se hayan ejecutado? <br>•¿Hay reporte de errores? Los errores deben verse reflejados como bugs en la herramienta de gestión de proyectos en caso de encontrar alguno al ejecutar los casos de prueba, cuya ejecución debe estar igualmente documentada. |
 |Conexión HU-CP-Errores |•¿Se evidencia conexión lógica entre historia de usuario, caso de prueba y reporte de error? <br>•Los casos de prueba deben de estar asociados a los requisitos, y no probar cualquier cosa solo por probar. |
 
-
+---
 ##Calidad del Software
 ###Estándares de nombramiento
 El proyecto debe de seguir un estándar de nombramiento claro y conciso.
