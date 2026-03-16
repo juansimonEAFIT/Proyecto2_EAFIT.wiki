@@ -15,7 +15,6 @@ Para el trabajo del Caso de Negocio, deben subir en la Wiki un documento con la 
 ### Sección 2. Análisis de mercado 
 | | |
 |---|---|
-|Investigación de mercado| Profundidad y amplitud de la investigación.
-● ¿Se muestran fuentes fiables y actualizadas?|
+|Investigación de mercado| • Profundidad y amplitud de la investigación. <br> • ¿Se muestran fuentes fiables y actualizadas?|
 |||
 |||
