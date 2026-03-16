@@ -7,9 +7,10 @@ Para el trabajo del Caso de Negocio, deben subir en la Wiki un documento con la 
 3. Producto o Servicio.
 
 ### Sección 1. Descripción del Negocio
-| | |
-|---|---|
+
+
 | **Descripción del Negocio** | • Breve descripción del negocio para el que están trabajando. |
+|---|---|
 | **Misión y Visión** | • Dirección para el negocio a largo plazo.<br>• Coherencia con la solución propuesta.<br>• Claridad con la propuesta de valor. |
 
 ### Sección 2. Análisis de mercado 
