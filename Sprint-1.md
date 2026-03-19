@@ -61,6 +61,14 @@ El proyecto debe de usar al menos una herramienta de análisis estático de cód
 |Gestión Técnica del Desarrollo |¿Se usaron adecuadamente las herramientas de desarrollo como Git? <br> •¿El repositorio contiene todo el código correspondiente al MVP? |
 
 
+---
+## Conclusion 
+El Sistema de Gestión de Almuerzos para UDP surge como una respuesta a las limitaciones del proceso manual actual, caracterizado por ineficiencia, errores y baja visibilidad de la información. La propuesta consiste en una aplicación web que automatiza la gestión de tiquetes de almuerzo, permitiendo a los empleados interactuar de manera sencilla con el sistema y al área de Gestión Humana tener control total del proceso.
+
+La solución aporta valor al negocio al mejorar la eficiencia, reducir costos operativos asociados a reprocesos y garantizar la disponibilidad de información en tiempo real. Asimismo, su diseño escalable permite incorporar funcionalidades futuras como analítica y predicción, fortaleciendo la toma de decisiones.
+
+De esta manera, el proyecto no solo resuelve una necesidad operativa actual, sino que contribuye a la transformación digital de la empresa, mejorando la experiencia de los usuarios y optimizando la gestión interna.
+
 
 
 
