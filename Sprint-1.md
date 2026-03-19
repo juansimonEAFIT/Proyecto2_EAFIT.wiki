@@ -12,7 +12,7 @@ Para el trabajo del Caso de Negocio, deben subir en la Wiki un documento con la 
 | | |
 |---|---|
 | **Descripción del Negocio** | UDP ofrece a sus empleados el beneficio de almuerzos corporativos, actualmente gestionado de forma manual con Excel y procesos presenciales. <br>Este enfoque genera errores, pérdida de tiempo y falta de control.El proyecto busca digitalizar este servicio mediante una aplicación web que automatiza la gestión de tiquetes, consumos y pagos, mejorando la eficiencia y la experiencia de los usuarios. |
-| **Misión y Visión** | • Dirección para el negocio a largo plazo.<br>• Coherencia con la solución propuesta.<br>• Claridad con la propuesta de valor. |
+| **Misión y Visión** | • El objetivo es consolidar el sistema como una plataforma digital integral para la gestión de beneficios corporativos en UDP, incorporando analítica de datos y predicción de consumo para mejorar la toma de decisiones. A largo plazo, se busca que sea una solución escalable y adaptable a otros procesos de la empresa, impulsando su transformación digital y optimizando la eficiencia operativa y la experiencia de los empleados.<br>• Coherencia con la solución propuesta.<br>• Claridad con la propuesta de valor. |
 
 ### Sección 2. Análisis de mercado 
 
