@@ -33,9 +33,7 @@ Para el trabajo del Caso de Negocio, deben subir en la Wiki un documento con la 
 
 |  |Casos de Pruebas (CP)|
 |---|---|
-|**Casos de Pruebas** |• Las historias de usuario (HU) del Sprint 1 tienen criterios de aceptación y CP funcional asociados en la herramienta de gestión de proyectos. <br>•Los CP se insertan asociados a las historias de usuario y a sus criterios de aceptación. <br>•Los criterios de aceptación se redactan de forma similar al siguiente ejemplo: “Dada la situación xxxxx, cuándo se produce el xxxxx acontecimiento debe pasar xxxxx”. |
-|**Ejecución de Pruebas y Reporte de Errores** |•¿Hay alguna evidencia de que los casos de prueba diseñados se hayan ejecutado? <br>•¿Hay reporte de errores? Los errores deben verse reflejados como bugs en la herramienta de gestión de proyectos en caso de encontrar alguno al ejecutar los casos de prueba, cuya ejecución debe estar igualmente documentada. |
-|**Conexión HU-CP-Errores** |•¿Se evidencia conexión lógica entre historia de usuario, caso de prueba y reporte de error? <br>•Los casos de prueba deben de estar asociados a los requisitos, y no probar cualquier cosa solo por probar. |
+|**Casos de Pruebas** |Las historias de usuario (HU) del Sprint 1 tienen criterios de aceptación y CP funcional asociados al igual que pruebas en forma de captuas de pantalla de cada tarea asociada a la aceptación del HU, se recomienda ver el backlog para la revisión de este punto|
 
 ---
 ## Calidad del Software
