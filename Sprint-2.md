@@ -14,7 +14,7 @@ Sprint 2
 | **TOTAL**                                |        |                |                        | **$9.550.000** |
 
 
-## Costos Fijos (Mensuales)
+### Costos Fijos (Mensuales)
 
 | Rubro                     | Valor mensual |
 |--------------------------|--------------|
@@ -24,10 +24,9 @@ Sprint 2
 | Soporte administrativo   | $300.000     |
 | **TOTAL**                | **$855.000** |
 
----
 
 
-## Costos Variables
+### Costos Variables
 
 | Rubro                                           | Valor por unidad |
 |------------------------------------------------|------------------|
