@@ -63,6 +63,8 @@ Sprint 2
 
 ### Matriz RACI
 
+...
+
 ### Estrategias de Mitigación
 
 - R1 - Mover la Secret Key a una variable de entorno (ej: .env), reemplazar la clave si ya fue expuesta.
