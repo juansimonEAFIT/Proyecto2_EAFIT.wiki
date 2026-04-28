@@ -1,5 +1,3 @@
-Sprint 2
-
 ## Finanzas
 ### Presupuesto Pre-Operación
 
