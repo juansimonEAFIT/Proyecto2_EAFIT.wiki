@@ -61,7 +61,47 @@
 
 ### Matriz RACI
 
-...
+La siguiente matriz define el nivel de involucramiento del equipo en las actividades de gestión de riesgos del Sprint 2. Se incluyen los roles internos del proyecto y el Product Owner/cliente para mantener trazabilidad entre la identificación de riesgos, su análisis y las acciones de mitigación.
+
+**Convenciones:** R = Responsible, A = Accountable, C = Consulted, I = Informed.
+
+| Actividad de gestión de riesgos | Product Owner / Cliente UDP | Valentina Aguilar (Líder de producto) | Juan José Gómez (Analista funcional) | Sebastián Durán (Gestión RACI) | David Ballesteros (Arquitectura) | Juan Simón Ospina (Scrum Master / Desarrollo) |
+|---------------------------------|-----------------------------|----------------------------------------|--------------------------------------|---------------------------------|----------------------------------|-----------------------------------------------|
+| Identificar riesgos del producto y operación | C | A | R | C | C | C |
+| Consolidar inventario de riesgos | I | C | R | A | C | C |
+| Clasificar probabilidad e impacto | C | A | R | R | C | C |
+| Definir responsables por riesgo | I | C | C | A/R | C | C |
+| Validar coherencia entre riesgos y mitigaciones | C | A | C | R | R | C |
+| Definir mitigaciones funcionales y operativas | C | A | R | C | C | C |
+| Definir mitigaciones técnicas y de seguridad | I | C | C | C | A/R | R |
+| Priorizar acciones para el Sprint 2 | C | A | C | R | C | R |
+| Dar seguimiento a mitigaciones pendientes | I | C | C | R | C | A |
+| Comunicar riesgos críticos al equipo y cliente | I | A | C | R | C | R |
+
+### Responsables por riesgo
+
+| Código | Riesgo | Responsable principal | Apoyo / consultado | Criterio de asignación |
+|--------|--------|-----------------------|--------------------|------------------------|
+| R1 | Exposición Secret Key | David Ballesteros | Juan Simón Ospina, Sebastián Durán | Riesgo técnico de seguridad que requiere manejo de variables de entorno y rotación de secretos. |
+| R2 | Exposición Credenciales de BD | David Ballesteros | Juan Simón Ospina | Riesgo técnico asociado a configuración de base de datos, permisos y secretos. |
+| R3 | Carencia de Notificaciones | Valentina Aguilar | Juan José Gómez, Sebastián Durán | Riesgo funcional y de experiencia de usuario; requiere priorización del flujo de avisos. |
+| R4 | Dependencia de Administrador | Valentina Aguilar | Product Owner / Cliente UDP, Juan José Gómez | Riesgo operativo relacionado con disponibilidad del área administrativa y reglas de respaldo. |
+| R5 | Sin Monitoreo de Alertas | David Ballesteros | Juan Simón Ospina | Riesgo técnico de operación; requiere logging, alertas y criterios de error crítico. |
+| R6 | Migración de Datos Históricos | David Ballesteros | Juan Simón Ospina, Product Owner / Cliente UDP | Riesgo técnico y de negocio; necesita plan de migración y validación de datos reales. |
+| R7 | Sin Respaldo de BD | David Ballesteros | Juan Simón Ospina | Riesgo técnico de continuidad; requiere política de backups y pruebas de recuperación. |
+| R8 | No Rate Limiting | David Ballesteros | Juan Simón Ospina | Riesgo de seguridad y abuso del sistema; se mitiga desde backend y configuración. |
+| R9 | Vulnerabilidad HTTP | David Ballesteros | Juan Simón Ospina | Riesgo de despliegue y configuración; requiere `ALLOWED_HOSTS`, `DEBUG=False` y revisión del entorno. |
+| R10 | Claridad Mensajes de Error | Sebastián Durán | Juan José Gómez, Valentina Aguilar | Riesgo de usabilidad; requiere mensajes claros, consistentes y sin exposición de información sensible. |
+| R11 | Falta de Confirmación para Acciones | Sebastián Durán | Juan José Gómez, Valentina Aguilar | Riesgo de interacción; se mitiga con confirmaciones en acciones críticas y revisión de flujos. |
+| R12 | Sesión sin Tiempo de Expiración | David Ballesteros | Juan Simón Ospina, Sebastián Durán | Riesgo de seguridad y sesión; requiere configuración backend y validación de experiencia de usuario. |
+
+### Coherencia entre riesgos, responsables y mitigaciones
+
+Los riesgos técnicos y de seguridad (R1, R2, R5, R7, R8, R9 y R12) quedan bajo responsabilidad principal de arquitectura y desarrollo, porque sus mitigaciones dependen de configuración del entorno, backend, base de datos, sesiones, monitoreo y controles de seguridad.
+
+Los riesgos funcionales u operativos (R3, R4 y R6) se asignan a producto, análisis funcional y cliente cuando requieren reglas de negocio, validación con usuarios o disponibilidad de información real para tomar decisiones.
+
+Los riesgos de experiencia de usuario (R10 y R11) se asignan a Sebastián Durán como responsable principal, ya que dependen de la claridad de los mensajes, la prevención de errores del usuario y la consistencia de las confirmaciones dentro de la interfaz.
 
 ### Estrategias de Mitigación
 
