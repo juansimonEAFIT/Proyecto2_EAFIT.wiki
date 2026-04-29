@@ -3,13 +3,13 @@
 
 | RUBROS                                   | UNIDAD  | COSTO UNITARIO | CANTIDAD               | SUBTOTAL     |
 |------------------------------------------|--------|----------------|------------------------|--------------|
-| PERSONAL (Desarrolladores)               | Mes    | $1.500.000     | 3 personas x 2 meses   | $9.000.000   |
+| PERSONAL (Desarrolladores)               | Mes    | $1.000.000     | 4 personas x 2 meses   | $8.000.000   |
 | EQUIPOS (uso de laptops)                 | Unidad | $0             | 3                      | $0           |
-| LICENCIAS / ACTIVOS DIGITALES            | Mes    | $50.000        | 2 meses                | $100.000     |
+| LICENCIAS / ACTIVOS DIGITALES            | Mes    | $0      | 2 meses                | $0     |
 | TRANSPORTE                               | Mes    | $100.000       | 2 meses                | $200.000     |
 | REGISTRO DE PROPIEDAD INTELECTUAL        | Único  | $150.000       | 1                      | $150.000     |
 | PUBLICIDAD                               | Único  | $100.000       | 1                      | $100.000     |
-| **TOTAL**                                |        |                |                        | **$9.550.000** |
+| **TOTAL**                                |        |                |                        | **$8.350.000** |
 
 
 ### Costos Fijos (Mensuales)
