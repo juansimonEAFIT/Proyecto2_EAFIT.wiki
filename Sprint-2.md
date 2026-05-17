@@ -329,151 +329,172 @@ El moderador deberá:
 
 ## 14. Escenarios y tareas de prueba
 
-Las tareas se diseñan para cubrir las funcionalidades completas de cada rol en la aplicación.
+Las tareas definidas para la prueba de usabilidad buscan evaluar los flujos principales de la aplicación `LunchFlow` según cada perfil de usuario: administrador, empleado y restaurante.
 
-### 14.1 Protocolo de tareas para el Administrador
+Durante la prueba, cada participante deberá ejecutar una serie de tareas representativas de su rol dentro del sistema. El evaluador observará la forma en que el usuario navega por la interfaz, identifica las opciones disponibles, interpreta la información presentada y completa las acciones solicitadas.
 
-**Perfil evaluado:** Responsable de Gestión Humana o administración del beneficio de almuerzo en `UDP Soporte`.
+El objetivo no es evaluar el desempeño del participante, sino identificar si la aplicación permite realizar las tareas de manera clara, eficiente y satisfactoria.
 
-| ID | Tarea | Objetivo de evaluación | Criterio de éxito |
-|---|---|---|---|
-| A1 | Iniciar sesión y ubicar el panel administrativo | Evaluar orientación inicial y reconocimiento de navegación | El participante ingresa y reconoce las secciones principales sin ayuda |
-| A2 | Revisar las solicitudes de tiquetes pendientes | Evaluar visibilidad del flujo operativo principal | El participante ubica la sección de solicitudes y entiende su estado |
-| A3 | Aprobar o rechazar una solicitud | Evaluar claridad de la toma de decisiones y retroalimentación del sistema | El participante ejecuta la acción correcta y confirma el resultado |
-| A4 | Consultar el inventario del mes actual | Evaluar comprensión del estado operativo del beneficio | El participante identifica cantidad disponible, inicial y reglas asociadas |
-| A5 | Ajustar parámetros de inventario o aumentar existencias | Evaluar facilidad de configuración administrativa | El participante modifica el inventario correctamente sin confundir campos |
-| A6 | Registrar un pago manual a un empleado | Evaluar control financiero y prevención de errores | El participante completa el registro y reconoce el cambio aplicado |
-| A7 | Consultar el historial de consumos de un empleado | Evaluar descubribilidad de información histórica | El participante encuentra el historial desde la gestión administrativa |
-| A8 | Editar un registro de consumo existente | Evaluar claridad de un flujo sensible y trazabilidad | El participante realiza la edición y comprende su impacto |
-| A9 | Ingresar al módulo de reportes y aplicar filtros | Evaluar eficiencia de análisis operativo | El participante filtra información por criterios relevantes |
-| A10 | Exportar reporte de consumos | Evaluar claridad del flujo de salida de datos | El participante genera la exportación adecuada |
-| A11 | Exportar reporte de pagos | Evaluar consistencia entre filtros y resultados | El participante identifica el reporte correcto y lo exporta |
-| A12 | Revisar el módulo de analíticas | Evaluar comprensión de visualizaciones e indicadores | El participante interpreta la información sin confundir métricas |
-| A13 | Crear o editar un usuario del sistema | Evaluar gestión de personal y asignación de roles | El participante completa el formulario sin errores críticos |
-| A14 | Cambiar el estado de un usuario | Evaluar facilidad de control de acceso operativo | El participante ubica la acción y comprende su efecto |
-| A15 | Consultar y editar su perfil | Evaluar autoservicio y consistencia transversal | El participante encuentra su perfil y actualiza la información básica |
-| A16 | Cerrar sesión | Evaluar finalización segura del flujo | El participante cierra sesión sin dificultad |
+---
 
-### 14.2 Protocolo de tareas para el Empleado
+## 14.1 Protocolo de tareas para el Administrador
 
-**Perfil evaluado:** Empleado beneficiario del almuerzo corporativo en `UDP Soporte`.
+**Perfil evaluado:** Usuario encargado de la administración general del beneficio de almuerzos dentro de la organización.
 
-| ID | Tarea | Objetivo de evaluación | Criterio de éxito |
-|---|---|---|---|
-| E1 | Iniciar sesión y reconocer el panel principal | Evaluar comprensión inicial de la interfaz | El participante identifica sus opciones principales sin apoyo |
-| E2 | Consultar su código QR personal | Evaluar encontrabilidad del recurso central de consumo | El participante llega al QR y entiende para qué sirve |
-| E3 | Solicitar un tiquete de almuerzo | Evaluar claridad del flujo de solicitud | El participante completa la solicitud correctamente |
-| E4 | Revisar si la solicitud quedó registrada | Evaluar feedback y percepción de control | El participante confirma que la acción fue exitosa |
-| E5 | Consultar su estado de cuenta | Evaluar legibilidad de saldos, deudas y contexto financiero | El participante comprende cuánto debe o cuál es su situación |
-| E6 | Registrar un pago | Evaluar facilidad del flujo de reporte de pago | El participante registra el pago sin confusión |
-| E7 | Confirmar un pago pendiente, si aplica | Evaluar claridad del proceso de validación por parte del empleado | El participante identifica cuándo y cómo confirmar |
-| E8 | Consultar información relevante en el dashboard | Evaluar utilidad de indicadores rápidos | El participante comprende el resumen de su actividad |
-| E9 | Consultar y editar su perfil | Evaluar control sobre su información personal | El participante encuentra y actualiza sus datos básicos |
-| E10 | Cerrar sesión | Evaluar cierre correcto del flujo | El participante cierra sesión sin problema |
+**Objetivo del rol:** Verificar si el administrador puede gestionar usuarios, solicitudes, pagos, inventario, reportes y analíticas de forma comprensible y eficiente.
 
-### 14.3 Protocolo de tareas para el Restaurante
+| ID | Tarea | Descripción de la tarea solicitada | Objetivo de evaluación | Criterio de éxito |
+|---|---|---|---|---|
+| A1 | Desactivar un usuario | Se le solicitará al participante ingresar al módulo de usuarios, buscar un usuario registrado y cambiar su estado para dejarlo inactivo. | Evaluar si el administrador comprende el flujo de gestión de usuarios y diferencia correctamente entre editar, eliminar o desactivar. | El participante logra ubicar al usuario, cambiar su estado y verificar que quedó desactivado. |
+| A2 | Crear un usuario | Se le solicitará al participante crear un nuevo usuario en el sistema, diligenciando los campos requeridos y asignando el rol correspondiente. | Evaluar la claridad del formulario de creación de usuarios, la comprensión de los campos y la asignación de roles. | El participante crea el usuario correctamente y entiende la confirmación del sistema. |
+| A3 | Ir al módulo de analítica y revisarlo | Se le pedirá al participante ingresar al módulo de analítica y revisar la información presentada en el panel. | Evaluar si el administrador puede encontrar el módulo de analíticas e interpretar los indicadores principales. | El participante accede al módulo y explica de manera general qué información observa. |
+| A4 | Ir al módulo de reportes y revisar la información | Se le solicitará al participante ingresar al módulo de reportes, revisar la información disponible y reconocer los tipos de reportes presentados. | Evaluar la facilidad de acceso al módulo de reportes y la comprensión de la información mostrada. | El participante encuentra el módulo, identifica los reportes disponibles y entiende su propósito. |
+| A5 | Descargar un PDF de los reportes de consumo | Se le pedirá al participante generar o descargar un reporte de consumos en formato PDF. | Evaluar la claridad del flujo de exportación de información y la visibilidad de la acción de descarga. | El participante descarga correctamente el PDF del reporte de consumos. |
+| A6 | Ver la cantidad de consumos que tiene un empleado | Se le solicitará al participante consultar cuántos consumos tiene registrado un empleado específico. | Evaluar si el administrador puede consultar información individual de consumo de un empleado. | El participante ubica al empleado y encuentra la cantidad de consumos registrada. |
+| A7 | Ir a “Registrar Pago” y ver cuánto debe un empleado | Se le pedirá al participante ingresar a la opción de registrar pago y consultar el valor pendiente de un empleado. | Evaluar si el administrador puede encontrar la deuda de un empleado dentro del flujo de pagos. | El participante identifica correctamente cuánto debe el empleado. |
+| A8 | Buscar las solicitudes pendientes de tiquetes | Se le solicitará al participante encontrar las solicitudes de tiquetes que están pendientes de revisión. | Evaluar la visibilidad del flujo de solicitudes y la comprensión de los estados de cada solicitud. | El participante encuentra las solicitudes pendientes y comprende su estado. |
+| A9 | Ver cómo configurar los tiquetes en la sección de inventario | Se le pedirá al participante ingresar al módulo de inventario y revisar cómo se configuran los tiquetes disponibles. | Evaluar si el administrador entiende la sección de inventario y los parámetros relacionados con la disponibilidad de tiquetes. | El participante identifica la configuración de tiquetes y comprende qué valores puede modificar. |
+| A10 | Agregar una cantidad adicional de tiquetes y verificar la actualización en el panel general | Se le solicitará al participante aumentar la cantidad de tiquetes disponibles y luego verificar que el cambio se refleje en el panel general. | Evaluar la consistencia entre la configuración de inventario y la información mostrada en el panel principal. | El participante agrega tiquetes correctamente y confirma que la cantidad se actualiza en el panel general. |
 
-**Perfil evaluado:** Usuario encargado de validar el almuerzo en el punto de consumo.
+---
 
-| ID | Tarea | Objetivo de evaluación | Criterio de éxito |
-|---|---|---|---|
-| R1 | Iniciar sesión y reconocer la pantalla de validación | Evaluar orientación inmediata en un flujo operativo rápido | El participante identifica sin dudas la función principal |
-| R2 | Escanear un código QR válido | Evaluar velocidad, claridad y confianza en la validación | El participante valida el consumo correctamente |
-| R3 | Intentar procesar un caso inválido o confuso | Evaluar manejo de errores y mensajes del sistema | El participante comprende el mensaje y la acción a seguir |
-| R4 | Revisar el historial de consumos del día | Evaluar trazabilidad del trabajo realizado | El participante ubica el historial y comprende la información |
-| R5 | Consultar su perfil | Evaluar consistencia del sistema entre módulos | El participante accede al perfil sin dificultad |
-| R6 | Cerrar sesión | Evaluar finalización segura del flujo | El participante cierra sesión correctamente |
+## 14.2 Protocolo de tareas para el Empleado
+
+**Perfil evaluado:** Usuario beneficiario del servicio de almuerzos corporativos.
+
+**Objetivo del rol:** Verificar si el empleado puede iniciar sesión, comprender su página principal, solicitar tiquetes, consultar su código QR, revisar su estado de cuenta, aprobar pagos y gestionar su perfil.
+
+| ID | Tarea | Descripción de la tarea solicitada | Objetivo de evaluación | Criterio de éxito |
+|---|---|---|---|---|
+| E1 | Iniciar sesión como empleado | Se le solicitará al participante ingresar a la aplicación utilizando las credenciales de un usuario empleado. | Evaluar si el acceso al sistema es claro y si el usuario reconoce que ingresó con el rol correcto. | El participante inicia sesión correctamente y llega a la página principal de empleado. |
+| E2 | Explicar qué puede ver y hacer en la página de inicio | Se le pedirá al participante observar la página principal y describir qué opciones, datos o acciones identifica. | Evaluar la comprensión inicial del dashboard del empleado y la claridad de las opciones disponibles. | El participante identifica las funciones principales de la página de inicio. |
+| E3 | Solicitar tiquetes | Se le solicitará al participante realizar una solicitud de tiquetes de almuerzo. | Evaluar la claridad del flujo de solicitud y la facilidad para completar la acción. | El participante solicita tiquetes correctamente y entiende la confirmación del sistema. |
+| E4 | Ingresar a su código QR | Se le pedirá al participante buscar y abrir su código QR personal. | Evaluar la encontrabilidad del QR como recurso central para validar el consumo. | El participante encuentra el código QR y comprende para qué sirve. |
+| E5 | Ver el valor debido en estado de cuenta | Se le solicitará al participante consultar su estado de cuenta e identificar el valor que debe. | Evaluar si la información financiera es visible, clara y comprensible para el empleado. | El participante encuentra el estado de cuenta e identifica el valor pendiente. |
+| E6 | Aprobar un pago realizado | Se le pedirá al participante revisar un pago pendiente y aprobarlo o confirmarlo según el flujo disponible. | Evaluar la claridad del proceso de aprobación o confirmación de pagos desde el perfil empleado. | El participante aprueba o confirma el pago correctamente. |
+| E7 | Identificar los aspectos más importantes de la página principal | Se le pedirá al participante mencionar cuáles elementos de la página principal considera más importantes para su uso diario. | Evaluar la percepción de utilidad de los elementos del dashboard y la relevancia de la información mostrada. | El participante identifica elementos relevantes y justifica su importancia. |
+| E8 | Consultar y editar su perfil | Se le solicitará al participante ingresar a su perfil, revisar su información y modificar un dato permitido. | Evaluar la facilidad para acceder al perfil y actualizar información personal. | El participante consulta y edita su perfil correctamente. |
+| E9 | Cerrar sesión | Se le pedirá al participante finalizar su sesión en la aplicación. | Evaluar si el cierre de sesión es visible y comprensible. | El participante cierra sesión sin dificultad. |
+
+---
+
+## 14.3 Protocolo de tareas para el Restaurante
+
+**Perfil evaluado:** Usuario encargado de validar los consumos de almuerzo en el restaurante.
+
+**Objetivo del rol:** Verificar si el usuario restaurante puede iniciar sesión, escanear códigos QR, interpretar validaciones válidas e inválidas, consultar consumos del día, revisar su perfil y cerrar sesión.
+
+| ID | Tarea | Descripción de la tarea solicitada | Objetivo de evaluación | Criterio de éxito |
+|---|---|---|---|---|
+| R1 | Iniciar sesión como restaurante | Se le solicitará al participante ingresar a la aplicación utilizando las credenciales del perfil restaurante. | Evaluar si el acceso al sistema es claro y si el usuario reconoce la pantalla principal de validación. | El participante inicia sesión correctamente y llega al panel del restaurante. |
+| R2 | Escanear el código QR de un empleado | Se le pedirá al participante escanear un código QR válido perteneciente a un empleado. | Evaluar la facilidad del flujo de validación de consumo mediante QR. | El participante escanea el código y valida correctamente el consumo. |
+| R3 | Escanear nuevamente el mismo QR para generar un caso inválido | Se le solicitará al participante escanear nuevamente el código QR ya utilizado. | Evaluar cómo comunica el sistema los errores o casos inválidos, y si el usuario entiende que el consumo no puede repetirse. | El participante comprende el mensaje de error o invalidez mostrado por el sistema. |
+| R4 | Revisar los consumos del día actual | Se le pedirá al participante consultar el historial o listado de consumos registrados durante el día. | Evaluar si el restaurante puede verificar la trazabilidad de los consumos realizados. | El participante encuentra los consumos del día y comprende la información presentada. |
+| R5 | Consultar su información en el perfil | Se le solicitará al participante ingresar a la sección de perfil y revisar la información del usuario restaurante. | Evaluar la consistencia del acceso al perfil y la claridad de la información mostrada. | El participante accede al perfil y reconoce su información. |
+| R6 | Cerrar sesión | Se le pedirá al participante finalizar su sesión en la aplicación. | Evaluar si el cierre de sesión es visible y fácil de ejecutar. | El participante cierra sesión correctamente. |
+
+---
 
 ## 15. Criterios de observación por tarea
 
 En cada tarea se deberán registrar los siguientes elementos:
 
-- Tiempo de inicio y finalización.
+- Tiempo de inicio.
+- Tiempo de finalización.
+- Tiempo total aproximado.
 - Resultado de la tarea.
 - Errores cometidos.
 - Solicitudes de ayuda.
 - Comentarios verbales del participante.
 - Señales de duda, frustración o confianza.
+- Evidencia visual, como captura de pantalla, fotografía o registro de pantalla.
+- Severidad del hallazgo, si se identifica algún problema.
 
-Se recomienda clasificar el resultado de cada tarea así:
+La clasificación del resultado será:
 
-- `Éxito sin ayuda`
-- `Éxito con ayuda`
-- `Fracaso`
+- `Éxito sin ayuda`: el participante completa la tarea correctamente sin intervención del evaluador.
+- `Éxito con ayuda`: el participante completa la tarea, pero requiere orientación o aclaración.
+- `Fracaso`: el participante no logra completar la tarea o abandona el flujo.
 
-## 16. Escala de severidad para hallazgos
+---
 
-Los problemas detectados podrán clasificarse con la siguiente escala:
+## 16. Formato sugerido de registro por tarea
 
-| Nivel | Descripción |
+Este formato se diligenciará para cada tarea ejecutada durante la prueba.
+
+| Campo | Registro |
 |---|---|
-| 1. Bajo | Molestia menor que no impide completar la tarea |
-| 2. Medio | Genera demora, dudas o pasos innecesarios |
-| 3. Alto | Compromete seriamente la comprensión o produce errores relevantes |
-| 4. Crítico | Impide completar una tarea clave o genera riesgo operativo |
+| Rol evaluado |  |
+| ID de la tarea |  |
+| Nombre de la tarea |  |
+| Participante |  |
+| Hora de inicio |  |
+| Hora de finalización |  |
+| Tiempo total |  |
+| Resultado | Éxito sin ayuda / Éxito con ayuda / Fracaso |
+| ¿Solicitó ayuda? | Sí / No |
+| Errores observados |  |
+| Comentarios textuales del participante |  |
+| Dudas o señales de confusión |  |
+| Evidencia tomada | Foto / Captura / Video / Ninguna |
+| Severidad del hallazgo | Bajo / Medio / Alto / Crítico |
+| Observaciones del evaluador |  |
 
-## 17. Instrumentos de recolección
+---
 
-### 17.1 Formato de observación
+## 17. Evidencias esperadas por rol
 
-Para cada participante se debe diligenciar una matriz con:
+### Administrador
 
-- Rol del participante.
-- Tarea ejecutada.
-- Tiempo.
-- Resultado.
-- Error observado.
-- Comentario textual.
-- Severidad del hallazgo.
+Se recomienda tomar evidencia visual de:
 
-### 17.2 Cuestionario posterior sugerido
+- Usuario desactivado.
+- Formulario de creación de usuario.
+- Módulo de analítica.
+- Módulo de reportes.
+- PDF de reporte de consumos descargado.
+- Consulta de consumos por empleado.
+- Valor adeudado por empleado en registrar pago.
+- Solicitudes pendientes de tiquetes.
+- Configuración de inventario.
+- Panel general antes y después de agregar tiquetes.
 
-Se puede aplicar al finalizar una entrevista breve con preguntas como:
+### Empleado
+
+Se recomienda tomar evidencia visual de:
+
+- Inicio de sesión como empleado.
+- Página principal del empleado.
+- Solicitud de tiquetes realizada.
+- Código QR del empleado.
+- Estado de cuenta con valor debido.
+- Aprobación o confirmación de pago.
+- Comentarios sobre los elementos importantes del dashboard.
+- Perfil del empleado editado.
+- Cierre de sesión.
+
+### Restaurante
+
+Se recomienda tomar evidencia visual de:
+
+- Inicio de sesión como restaurante.
+- Escaneo exitoso de QR.
+- Mensaje de QR inválido o consumo repetido.
+- Consumos registrados en el día.
+- Perfil del restaurante.
+- Cierre de sesión.
+
+---
+
+## 18. Cuestionario posterior sugerido
+
+Al finalizar la ejecución de tareas, se podrá realizar una entrevista breve con las siguientes preguntas:
 
 1. ¿Qué tan fácil o difícil le pareció usar el sistema?
 2. ¿Qué parte le generó más duda?
 3. ¿Qué acción le pareció más clara?
 4. ¿En qué momento sintió que necesitaba ayuda?
-5. ¿Considera que este sistema mejora el proceso actual con tiquetes físicos?
-6. ¿Usaría esta herramienta en su trabajo diario?
+5. ¿La información mostrada por el sistema fue clara?
+6. ¿Considera que esta herramienta facilita el proceso de gestión o uso de almuerzos?
 7. ¿Qué cambiaría primero de la aplicación?
-
-## 18. Criterios de éxito global de la prueba
-
-Se considerará que la prueba ofrece resultados favorables si:
-
-- La mayoría de tareas críticas por rol se completan sin ayuda.
-- Los errores críticos son escasos o inexistentes.
-- Los participantes comprenden la lógica general del sistema.
-- La percepción global del cambio de tiquete físico a digital es positiva.
-- Los hallazgos encontrados son abordables mediante ajustes de interfaz o flujo.
-
-## 19. Riesgos metodológicos
-
-- El tamaño de muestra es reducido, por lo cual los hallazgos no deben interpretarse como resultados estadísticos generalizables.
-- El participante del restaurante no pertenece al contexto real de `UDP Soporte`, por lo que sus hallazgos deben leerse con énfasis en interacción y no tanto en adecuación organizacional.
-- Si los participantes ya conocen parcialmente el sistema, puede existir sesgo por familiaridad.
-
-## 20. Consideraciones éticas
-
-- Informar a cada participante el propósito de la prueba.
-- Aclarar que se evalúa el sistema y no el desempeño de la persona.
-- Solicitar autorización si se va a grabar audio, video o pantalla.
-- Proteger datos personales y resultados individuales.
-
-## 21. Estructura sugerida para el informe de resultados
-
-Después de aplicar el protocolo, el informe final puede organizarse así:
-
-1. Introducción.
-2. Objetivo de la prueba.
-3. Perfil de participantes.
-4. Metodología.
-5. Resultados por rol.
-6. Hallazgos priorizados.
-7. Recomendaciones de mejora.
-8. Conclusiones.
-
-## 22. Conclusión del protocolo
-
-El presente protocolo permite evaluar de manera estructurada la usabilidad de `LunchFlow` en el contexto de `UDP Soporte`, con énfasis en la transición desde un modelo físico de tiquetes hacia un flujo digital integral. Su diseño prioriza la cobertura funcional por rol, la observación de tareas críticas del negocio y la generación de evidencia útil para iteraciones posteriores del sistema.
+8. ¿Usaría esta herramienta en un contexto real de trabajo?
