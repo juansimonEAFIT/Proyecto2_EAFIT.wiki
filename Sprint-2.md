@@ -181,7 +181,6 @@ En esta parte se quiere revisar si el administrador puede manejar correctamente 
 | A10 | Revisar configuración de inventario | Entrar a inventario y ver cómo se configuran los tiquetes. | Si entiende la sección de inventario y los valores que se pueden modificar. | El usuario reconoce cómo se configuran los tiquetes. |
 | A11 | Agregar más tiquetes | Agregar una cantidad adicional de tiquetes y revisar si se actualiza en el panel general. | Si el cambio hecho en inventario se refleja correctamente en el sistema. | El usuario agrega tiquetes y verifica la actualización en el panel general. |
 
----
 
 ### 5.2 Prueba del rol Empleado
 
@@ -199,7 +198,6 @@ En esta parte se quiere revisar si el empleado puede usar las funciones principa
 | E8 | Consultar y editar perfil | Entrar al perfil, revisar su información y editar un dato. | Si el perfil es fácil de encontrar y modificar. | El usuario consulta y edita su perfil correctamente. |
 | E9 | Cerrar sesión | Salir de la aplicación. | Si la opción de cerrar sesión es clara. | El usuario cierra sesión sin problema. |
 
----
 
 ### 5.3 Prueba del rol Restaurante
 
@@ -213,8 +211,6 @@ En esta parte se quiere revisar si el usuario restaurante puede validar consumos
 | R4 | Revisar consumos del día | Consultar los consumos registrados durante el día. | Si puede encontrar el historial o listado de consumos. | El usuario encuentra los consumos del día y entiende la información. |
 | R5 | Consultar perfil | Entrar a la sección de perfil y revisar su información. | Si el perfil es fácil de encontrar. | El usuario accede a su información correctamente. |
 | R6 | Cerrar sesión | Salir de la aplicación. | Si la opción de cerrar sesión es visible. | El usuario cierra sesión correctamente. |
-
----
 
 ## 6. Datos que se deben tomar en cada tarea
 
@@ -234,7 +230,6 @@ Para cada tarea se debe registrar la siguiente información:
 | Evidencia tomada | Foto / Captura / Video |
 | Observaciones del evaluador |  |
 
----
 
 ## 7. Evidencias que se deben tomar
 
@@ -277,8 +272,6 @@ Se deben tomar capturas o fotos de:
 - Consumos del día.
 - Perfil del restaurante.
 - Cierre de sesión.
-
----
 
 ## 8. Preguntas finales al usuario
 
