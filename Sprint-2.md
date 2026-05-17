@@ -120,7 +120,7 @@ Los riesgos de experiencia de usuario (R10 y R11) se asignan a Sebastián Durán
 
 ----
 
-# Planeación de pruebas de usabilidad de LunchFlow
+# Protocolo de pruebas de usabilidad de LunchFlow
 
 ## 1. Información general
 
