@@ -120,41 +120,41 @@ Los riesgos de experiencia de usuario (R10 y R11) se asignan a Sebastián Durán
 
 ----
 
-# Protocolo de pruebas de usabilidad de LunchFlow
+# Planeación de pruebas de usabilidad de LunchFlow
 
 ## 1. Información general
 
 - **Proyecto:** Proyecto2_EAFIT
-- **Aplicación evaluada:** LunchFlow
-- **Fecha de las pruebas:** 14 de mayo de 2026
+- **Aplicación a evaluar:** LunchFlow
+- **Fecha planeada para las pruebas:** 14 de mayo de 2026
 - **Tipo de prueba:** Prueba de usabilidad
-- **Roles evaluados:** Administrador, empleado y restaurante
+- **Roles a evaluar:** Administrador, empleado y restaurante
 
 ## 2. Objetivo de la prueba
 
-El objetivo de esta prueba fue revisar si los usuarios podían usar las funciones principales de LunchFlow de forma clara y sin muchas dificultades.
+El objetivo de esta prueba es revisar si los usuarios pueden usar las funciones principales de LunchFlow de forma clara y sin muchas dificultades.
 
-También se buscó observar si las opciones de la aplicación eran fáciles de encontrar, si los usuarios entendían la información que aparecía en pantalla y si podían completar las tareas principales de cada rol.
+También se busca observar si las opciones de la aplicación son fáciles de encontrar, si los usuarios entienden la información que aparece en pantalla y si pueden completar las tareas principales según su rol.
 
-## 3. Cómo se realizó la prueba
+## 3. Cómo se va a realizar la prueba
 
-Para realizar la prueba, se le pidió a cada usuario que ingresara a la aplicación con un rol específico y realizara varias tareas.
+Para realizar la prueba, se le pedirá a cada usuario que ingrese a la aplicación con un rol específico y realice varias tareas.
 
-Mientras el usuario hacía cada tarea, se observó:
+Mientras el usuario hace cada tarea, se va a observar:
 
-- Si encontraba fácilmente la opción.
-- Si entendía lo que debía hacer.
-- Si necesitaba ayuda.
-- Si cometía errores.
-- Si el sistema mostraba mensajes claros.
-- Si lograba terminar la tarea correctamente.
-- Qué comentarios hacía durante el proceso.
+- Si encuentra fácilmente la opción.
+- Si entiende lo que debe hacer.
+- Si necesita ayuda.
+- Si comete errores.
+- Si el sistema muestra mensajes claros.
+- Si logra terminar la tarea correctamente.
+- Qué comentarios hace durante el proceso.
 
-No se estaba evaluando al usuario, sino la facilidad de uso de la aplicación.
+La prueba no busca evaluar al usuario, sino revisar qué tan fácil es usar la aplicación.
 
-## 4. Roles evaluados
+## 4. Roles que se van a evaluar
 
-Se evaluaron tres roles principales:
+Se van a evaluar tres roles principales:
 
 - **Administrador:** encargado de gestionar usuarios, tiquetes, solicitudes, pagos, reportes, inventario y analíticas.
 - **Empleado:** usuario que solicita tiquetes, consulta su QR, revisa su estado de cuenta y administra su perfil.
@@ -166,9 +166,9 @@ Se evaluaron tres roles principales:
 
 ### 5.1 Prueba del rol Administrador
 
-En esta parte se buscó revisar si el administrador podía manejar correctamente las funciones principales del sistema.
+En esta parte se quiere revisar si el administrador puede manejar correctamente las funciones principales del sistema.
 
-| ID | Tarea | Qué se le pidió hacer al usuario | Qué se quería observar | Cuándo se considera exitosa |
+| ID | Tarea | Qué se le va a pedir al usuario | Qué se quiere observar | Cuándo se considera exitosa |
 |---|---|---|---|---|
 | A1 | Desactivar un usuario | Entrar a la sección de usuarios, buscar un usuario y desactivarlo. | Si encuentra la opción de usuarios y entiende cómo cambiar el estado. | El usuario logra desactivar el usuario y ver que el cambio se aplicó. |
 | A2 | Crear un usuario | Crear un nuevo usuario llenando la información necesaria. | Si entiende el formulario y los campos que debe completar. | El usuario crea el usuario correctamente. |
@@ -185,9 +185,9 @@ En esta parte se buscó revisar si el administrador podía manejar correctamente
 
 ### 5.2 Prueba del rol Empleado
 
-En esta parte se buscó revisar si el empleado podía usar las funciones principales que necesita para solicitar y consultar sus tiquetes.
+En esta parte se quiere revisar si el empleado puede usar las funciones principales que necesita para solicitar y consultar sus tiquetes.
 
-| ID | Tarea | Qué se le pidió hacer al usuario | Qué se quería observar | Cuándo se considera exitosa |
+| ID | Tarea | Qué se le va a pedir al usuario | Qué se quiere observar | Cuándo se considera exitosa |
 |---|---|---|---|---|
 | E1 | Iniciar sesión como empleado | Ingresar a la aplicación con el usuario de empleado. | Si el inicio de sesión es claro y llega a la página correcta. | El usuario entra correctamente a la página principal del empleado. |
 | E2 | Explicar la página de inicio | Decir qué puede ver y qué puede hacer desde la página principal. | Si entiende las opciones principales del dashboard. | El usuario identifica las funciones principales de la página. |
@@ -203,9 +203,9 @@ En esta parte se buscó revisar si el empleado podía usar las funciones princip
 
 ### 5.3 Prueba del rol Restaurante
 
-En esta parte se buscó revisar si el usuario restaurante podía validar consumos con el código QR y consultar la información básica del día.
+En esta parte se quiere revisar si el usuario restaurante puede validar consumos con el código QR y consultar la información básica del día.
 
-| ID | Tarea | Qué se le pidió hacer al usuario | Qué se quería observar | Cuándo se considera exitosa |
+| ID | Tarea | Qué se le va a pedir al usuario | Qué se quiere observar | Cuándo se considera exitosa |
 |---|---|---|---|---|
 | R1 | Iniciar sesión como restaurante | Ingresar a la aplicación con el usuario restaurante. | Si el inicio de sesión es claro y llega al panel correcto. | El usuario entra correctamente al panel del restaurante. |
 | R2 | Escanear QR válido | Escanear el código QR de un empleado. | Si el proceso de escaneo es claro y rápido. | El sistema valida correctamente el consumo. |
