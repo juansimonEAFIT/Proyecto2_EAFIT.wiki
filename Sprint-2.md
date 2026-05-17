@@ -162,9 +162,9 @@ Se evaluaron tres roles principales:
 
 ---
 
-# 5. Tareas definidas para la prueba
+## 5. Tareas definidas para la prueba
 
-## 5.1 Prueba del rol Administrador
+### 5.1 Prueba del rol Administrador
 
 En esta parte se buscó revisar si el administrador podía manejar correctamente las funciones principales del sistema.
 
@@ -183,7 +183,7 @@ En esta parte se buscó revisar si el administrador podía manejar correctamente
 
 ---
 
-## 5.2 Prueba del rol Empleado
+### 5.2 Prueba del rol Empleado
 
 En esta parte se buscó revisar si el empleado podía usar las funciones principales que necesita para solicitar y consultar sus tiquetes.
 
@@ -201,7 +201,7 @@ En esta parte se buscó revisar si el empleado podía usar las funciones princip
 
 ---
 
-## 5.3 Prueba del rol Restaurante
+### 5.3 Prueba del rol Restaurante
 
 En esta parte se buscó revisar si el usuario restaurante podía validar consumos con el código QR y consultar la información básica del día.
 
@@ -216,7 +216,7 @@ En esta parte se buscó revisar si el usuario restaurante podía validar consumo
 
 ---
 
-# 6. Datos que se deben tomar en cada tarea
+## 6. Datos que se deben tomar en cada tarea
 
 Para cada tarea se debe registrar la siguiente información:
 
@@ -236,9 +236,9 @@ Para cada tarea se debe registrar la siguiente información:
 
 ---
 
-# 7. Evidencias que se deben tomar
+## 7. Evidencias que se deben tomar
 
-## Administrador
+### Administrador
 
 Se deben tomar capturas o fotos de:
 
@@ -253,7 +253,7 @@ Se deben tomar capturas o fotos de:
 - Configuración de tiquetes en inventario.
 - Panel general antes o después de agregar más tiquetes.
 
-## Empleado
+### Empleado
 
 Se deben tomar capturas o fotos de:
 
@@ -267,7 +267,7 @@ Se deben tomar capturas o fotos de:
 - Perfil consultado o editado.
 - Cierre de sesión.
 
-## Restaurante
+### Restaurante
 
 Se deben tomar capturas o fotos de:
 
@@ -280,7 +280,7 @@ Se deben tomar capturas o fotos de:
 
 ---
 
-# 8. Preguntas finales al usuario
+## 8. Preguntas finales al usuario
 
 Al terminar las tareas, se le pueden hacer estas preguntas al usuario:
 
