@@ -138,7 +138,6 @@ También se quiere observar si las opciones de la aplicación son fáciles de en
 
 La idea no es evaluar al usuario, sino revisar qué tan fácil es usar la aplicación y qué partes se pueden mejorar.
 
-
 ## 3. Logística de la prueba
 
 ### 3.1 Lugar
@@ -191,7 +190,6 @@ También se le aclarará que no se está evaluando su desempeño personal, sino 
 
 El participante deberá realizar las tareas como lo haría normalmente. Si tiene dudas, se le pedirá que intente resolverlas primero por su cuenta. También se le puede pedir que diga en voz alta lo que piensa, lo que entiende o lo que le parece confuso.
 
-
 ## 4. Roles que se van a evaluar
 
 Se van a evaluar tres roles principales:
@@ -200,31 +198,29 @@ Se van a evaluar tres roles principales:
 - **Empleado:** usuario que solicita tiquetes, consulta su QR, revisa su estado de cuenta y administra su perfil.
 - **Restaurante:** usuario que valida los consumos mediante el código QR y revisa los consumos del día.
 
-
 ## 5. Hipótesis de usabilidad
 
 Para esta prueba se plantean las siguientes hipótesis:
 
 | ID | Hipótesis | Tareas relacionadas | Criterio de validación |
 |---|---|---|---|
-| H1 | El usuario administrador puede gestionar usuarios sin confundirse entre crear, editar o desactivar. | A1, A2 | La hipótesis se cumple si el usuario completa ambas tareas en el tiempo esperado y con máximo un error menor. |
-| H2 | El usuario administrador puede consultar información importante del sistema en analítica, reportes, consumos y pagos. | A3, A4, A5, A6, A7 | La hipótesis se cumple si el usuario encuentra la información solicitada sin ayuda crítica y logra explicar de forma general qué está viendo. |
-| H3 | El usuario administrador puede configurar los tiquetes desde inventario y verificar que el cambio se refleje en el panel general. | A8, A9, A10 | La hipótesis se cumple si el usuario encuentra la sección de inventario, agrega tiquetes y confirma que la cantidad cambia en el panel general. |
+| H1 | El usuario administrador puede gestionar usuarios sin confundirse entre crear, editar o desactivar. | A2, A3 | La hipótesis se cumple si el usuario completa ambas tareas en el tiempo esperado y con máximo un error menor. |
+| H2 | El usuario administrador puede consultar información importante del sistema en analítica, reportes, consumos y pagos. | A4, A5, A6, A7, A8 | La hipótesis se cumple si el usuario encuentra la información solicitada sin ayuda crítica y logra explicar de forma general qué está viendo. |
+| H3 | El usuario administrador puede revisar solicitudes, configurar tiquetes desde inventario y verificar que el cambio se refleje en el panel general. | A9, A10, A11 | La hipótesis se cumple si el usuario encuentra las solicitudes pendientes, revisa inventario, agrega tiquetes y confirma que la cantidad cambia en el panel general. |
 | H4 | El usuario empleado puede entender su página principal y realizar las acciones principales relacionadas con tiquetes. | E1, E2, E3, E4 | La hipótesis se cumple si el usuario inicia sesión, entiende la página principal, solicita tiquetes y encuentra su QR sin ayuda crítica. |
 | H5 | El usuario empleado puede consultar su información financiera y gestionar acciones básicas de su cuenta. | E5, E6, E7, E8, E9 | La hipótesis se cumple si el usuario encuentra el valor debido, aprueba un pago, identifica elementos importantes del inicio, edita su perfil y cierra sesión correctamente. |
 | H6 | El usuario restaurante puede validar consumos mediante QR y entender cuando un código no es válido. | R1, R2, R3 | La hipótesis se cumple si el usuario valida un QR correctamente y comprende el mensaje cuando intenta escanear nuevamente el mismo QR. |
 | H7 | El usuario restaurante puede revisar los consumos del día y acceder a su información básica. | R4, R5, R6 | La hipótesis se cumple si el usuario encuentra los consumos del día, revisa su perfil y cierra sesión sin dificultad. |
 
-
 ## 6. Tareas definidas para la prueba
 
-## 6.1 Prueba del rol Administrador
+### 6.1 Prueba del rol Administrador
 
 En esta parte se quiere revisar si el administrador puede manejar correctamente las funciones principales del sistema.
 
 | ID | Tarea | Qué se le va a pedir al usuario | Qué se quiere observar | Tiempo esperado | Errores aceptables | Cuándo se considera exitosa |
 |---|---|---|---|---:|---|---|
-| A1 | Iniciar sesión como administrador | Ingresar a la aplicación con el usuario de admin. | Si el inicio de sesión es claro y llega a la página correcta. | 2 minutos | Ningún error crítico. | El usuario entra correctamente a la página principal del administrador. |
+| A1 | Iniciar sesión como administrador | Ingresar a la aplicación con el usuario de administrador. | Si el inicio de sesión es claro y llega a la página correcta. | 2 minutos | Ningún error crítico. | El usuario entra correctamente a la página principal del administrador. |
 | A2 | Desactivar un usuario | Entrar a la sección de usuarios, buscar un usuario y desactivarlo. | Si encuentra la opción de usuarios y entiende cómo cambiar el estado. | 3 minutos | Máximo 1 duda menor. | El usuario logra desactivar el usuario y ver que el cambio se aplicó. |
 | A3 | Crear un usuario | Crear un nuevo usuario llenando la información necesaria. | Si entiende el formulario y los campos que debe completar. | 4 minutos | Máximo 1 error de formulario corregido. | El usuario crea el usuario correctamente. |
 | A4 | Revisar analítica | Entrar al módulo de analítica y revisar la información que aparece. | Si encuentra el módulo y entiende los datos o gráficas mostradas. | 2 minutos | Máximo 1 duda sobre una gráfica o dato. | El usuario logra entrar y explicar de forma general qué información está viendo. |
@@ -237,8 +233,7 @@ En esta parte se quiere revisar si el administrador puede manejar correctamente 
 | A11 | Agregar más tiquetes | Agregar una cantidad adicional de tiquetes y revisar si se actualiza en el panel general. | Si el cambio hecho en inventario se refleja correctamente en el sistema. | 4 minutos | Ningún error crítico al actualizar tiquetes. | El usuario agrega tiquetes y verifica la actualización en el panel general. |
 | A12 | Cerrar sesión | Salir de la aplicación. | Si la opción de cerrar sesión es clara. | 1 minuto | Ningún error crítico. | El usuario cierra sesión sin problema. |
 
-
-## 6.2 Prueba del rol Empleado
+### 6.2 Prueba del rol Empleado
 
 En esta parte se quiere revisar si el empleado puede usar las funciones principales que necesita para solicitar y consultar sus tiquetes.
 
@@ -254,8 +249,7 @@ En esta parte se quiere revisar si el empleado puede usar las funciones principa
 | E8 | Consultar y editar perfil | Entrar al perfil, revisar su información y editar un dato. | Si el perfil es fácil de encontrar y modificar. | 3 minutos | Máximo 1 error de edición corregido. | El usuario consulta y edita su perfil correctamente. |
 | E9 | Cerrar sesión | Salir de la aplicación. | Si la opción de cerrar sesión es clara. | 1 minuto | Ningún error crítico. | El usuario cierra sesión sin problema. |
 
-
-## 6.3 Prueba del rol Restaurante
+### 6.3 Prueba del rol Restaurante
 
 En esta parte se quiere revisar si el usuario restaurante puede validar consumos con el código QR y consultar la información básica del día.
 
@@ -286,13 +280,13 @@ Para cada tarea se debe registrar la siguiente información:
 | Evidencia tomada | Foto / Captura / Video |
 | Observaciones del evaluador |  |
 
-
 ## 8. Evidencias que se deben tomar
 
 ### 8.1 Administrador
 
 Se deben tomar capturas o fotos de:
 
+- Inicio de sesión como administrador.
 - Usuario desactivado.
 - Usuario creado.
 - Módulo de analítica.
@@ -303,6 +297,7 @@ Se deben tomar capturas o fotos de:
 - Solicitudes pendientes de tiquetes.
 - Configuración de tiquetes en inventario.
 - Panel general antes o después de agregar más tiquetes.
+- Cierre de sesión del administrador.
 
 ### 8.2 Empleado
 
@@ -329,7 +324,6 @@ Se deben tomar capturas o fotos de:
 - Perfil del restaurante.
 - Cierre de sesión.
 
-
 ## 9. Preguntas antes de iniciar la prueba
 
 Antes de comenzar las tareas, se le pueden hacer estas preguntas al usuario:
@@ -340,7 +334,6 @@ Antes de comenzar las tareas, se le pueden hacer estas preguntas al usuario:
 4. ¿Qué información considerarías importante ver en tu rol?
 5. ¿Hay alguna parte de este tipo de sistemas que normalmente te genere dudas?
 
-
 ## 10. Preguntas asociadas a las tareas
 
 Además de observar la ejecución de cada tarea, se harán algunas preguntas cortas para entender mejor la percepción del usuario.
@@ -349,16 +342,18 @@ Además de observar la ejecución de cada tarea, se harán algunas preguntas cor
 
 | Tarea | Pregunta |
 |---|---|
-| A1 | ¿Fue claro para ti cómo desactivar un usuario? |
-| A2 | ¿Los campos para crear el usuario fueron fáciles de entender? |
-| A3 | ¿Qué información de analítica te parece más útil? |
-| A4 | ¿Los reportes estaban en un lugar fácil de encontrar? |
-| A5 | ¿La opción para descargar el PDF fue clara? |
-| A6 | ¿Fue fácil encontrar los consumos de un empleado? |
-| A7 | ¿El valor que debe el empleado se entiende claramente? |
-| A8 | ¿Fue fácil encontrar las solicitudes pendientes? |
-| A9 | ¿La sección de inventario te permite entender cómo se configuran los tiquetes? |
-| A10 | ¿Fue claro que la cantidad de tiquetes se actualizó en el panel general? |
+| A1 | ¿El inicio de sesión como administrador fue fácil de realizar? |
+| A2 | ¿Fue claro para ti cómo desactivar un usuario? |
+| A3 | ¿Los campos para crear el usuario fueron fáciles de entender? |
+| A4 | ¿Qué información de analítica te parece más útil? |
+| A5 | ¿Los reportes estaban en un lugar fácil de encontrar? |
+| A6 | ¿La opción para descargar el PDF fue clara? |
+| A7 | ¿Fue fácil encontrar los consumos de un empleado? |
+| A8 | ¿El valor que debe el empleado se entiende claramente? |
+| A9 | ¿Fue fácil encontrar las solicitudes pendientes? |
+| A10 | ¿La sección de inventario te permite entender cómo se configuran los tiquetes? |
+| A11 | ¿Fue claro que la cantidad de tiquetes se actualizó en el panel general? |
+| A12 | ¿La opción de cerrar sesión fue fácil de ubicar? |
 
 ### 10.2 Preguntas para el empleado
 
@@ -385,7 +380,6 @@ Además de observar la ejecución de cada tarea, se harán algunas preguntas cor
 | R5 | ¿La información del perfil fue clara? |
 | R6 | ¿La opción de cerrar sesión fue fácil de encontrar? |
 
-
 ## 11. Preguntas finales al usuario
 
 Al terminar todas las tareas, se le pueden hacer estas preguntas al usuario:
@@ -400,7 +394,6 @@ Al terminar todas las tareas, se le pueden hacer estas preguntas al usuario:
 8. ¿Sientes que la aplicación ayuda a organizar mejor el proceso de almuerzos?
 9. ¿Hubo alguna opción que esperabas encontrar en otro lugar?
 10. ¿Qué fue lo que más te gustó de la aplicación?
-
 
 ## 12. Criterios para analizar los resultados
 
