@@ -118,6 +118,8 @@ Los riesgos de experiencia de usuario (R10 y R11) se asignan a Sebastián Durán
 - R11 - Agregar cuadros de confirmación en acciones criticas o necesidad de doble click.
 - R12 - Configurar cierre de session automatic tras un tiempo determinado, forzar a autenticar de nuevo en cada acción sensible.
 
+----
+
 # Protocolo de Pruebas de Usabilidad de LunchFlow
 
 ## 1. Identificación del documento
