@@ -169,16 +169,17 @@ En esta parte se quiere revisar si el administrador puede manejar correctamente 
 
 | ID | Tarea | Qué se le va a pedir al usuario | Qué se quiere observar | Cuándo se considera exitosa |
 |---|---|---|---|---|
-| A1 | Desactivar un usuario | Entrar a la sección de usuarios, buscar un usuario y desactivarlo. | Si encuentra la opción de usuarios y entiende cómo cambiar el estado. | El usuario logra desactivar el usuario y ver que el cambio se aplicó. |
-| A2 | Crear un usuario | Crear un nuevo usuario llenando la información necesaria. | Si entiende el formulario y los campos que debe completar. | El usuario crea el usuario correctamente. |
-| A3 | Revisar analítica | Entrar al módulo de analítica y revisar la información que aparece. | Si encuentra el módulo y entiende los datos o gráficas mostradas. | El usuario logra entrar y explicar de forma general qué información está viendo. |
-| A4 | Revisar reportes | Entrar al módulo de reportes y revisar la información disponible. | Si entiende dónde están los reportes y para qué sirven. | El usuario encuentra el módulo y reconoce la información mostrada. |
-| A5 | Descargar PDF de consumos | Descargar un PDF desde los reportes de consumo. | Si encuentra la opción de descarga y entiende el proceso. | El usuario logra descargar el PDF correctamente. |
-| A6 | Ver consumos de un empleado | Consultar cuántos consumos tiene un empleado. | Si puede encontrar la información de consumo de un empleado específico. | El usuario encuentra la cantidad de consumos del empleado. |
-| A7 | Revisar deuda de un empleado | Entrar a “Registrar Pago” y ver cuánto debe un empleado. | Si entiende dónde se consulta el valor pendiente de pago. | El usuario identifica correctamente cuánto debe el empleado. |
-| A8 | Buscar solicitudes pendientes | Buscar las solicitudes de tiquetes que están pendientes. | Si encuentra la sección de solicitudes y entiende los estados. | El usuario encuentra las solicitudes pendientes. |
-| A9 | Revisar configuración de inventario | Entrar a inventario y ver cómo se configuran los tiquetes. | Si entiende la sección de inventario y los valores que se pueden modificar. | El usuario reconoce cómo se configuran los tiquetes. |
-| A10 | Agregar más tiquetes | Agregar una cantidad adicional de tiquetes y revisar si se actualiza en el panel general. | Si el cambio hecho en inventario se refleja correctamente en el sistema. | El usuario agrega tiquetes y verifica la actualización en el panel general. |
+| A1 | Iniciar sesión como administrador| Ingresar a la aplicación con el usuario de admin. | Si el inicio de sesión es claro y llega a la página correcta. | El usuario entra correctamente a la página principal del administrador. |
+| A2 | Desactivar un usuario | Entrar a la sección de usuarios, buscar un usuario y desactivarlo. | Si encuentra la opción de usuarios y entiende cómo cambiar el estado. | El usuario logra desactivar el usuario y ver que el cambio se aplicó. |
+| A3 | Crear un usuario | Crear un nuevo usuario llenando la información necesaria. | Si entiende el formulario y los campos que debe completar. | El usuario crea el usuario correctamente. |
+| A4 | Revisar analítica | Entrar al módulo de analítica y revisar la información que aparece. | Si encuentra el módulo y entiende los datos o gráficas mostradas. | El usuario logra entrar y explicar de forma general qué información está viendo. |
+| A5 | Revisar reportes | Entrar al módulo de reportes y revisar la información disponible. | Si entiende dónde están los reportes y para qué sirven. | El usuario encuentra el módulo y reconoce la información mostrada. |
+| A6 | Descargar PDF de consumos | Descargar un PDF desde los reportes de consumo. | Si encuentra la opción de descarga y entiende el proceso. | El usuario logra descargar el PDF correctamente. |
+| A7 | Ver consumos de un empleado | Consultar cuántos consumos tiene un empleado. | Si puede encontrar la información de consumo de un empleado específico. | El usuario encuentra la cantidad de consumos del empleado. |
+| A8 | Revisar deuda de un empleado | Entrar a “Registrar Pago” y ver cuánto debe un empleado. | Si entiende dónde se consulta el valor pendiente de pago. | El usuario identifica correctamente cuánto debe el empleado. |
+| A9 | Buscar solicitudes pendientes | Buscar las solicitudes de tiquetes que están pendientes. | Si encuentra la sección de solicitudes y entiende los estados. | El usuario encuentra las solicitudes pendientes. |
+| A10 | Revisar configuración de inventario | Entrar a inventario y ver cómo se configuran los tiquetes. | Si entiende la sección de inventario y los valores que se pueden modificar. | El usuario reconoce cómo se configuran los tiquetes. |
+| A11 | Agregar más tiquetes | Agregar una cantidad adicional de tiquetes y revisar si se actualiza en el panel general. | Si el cambio hecho en inventario se refleja correctamente en el sistema. | El usuario agrega tiquetes y verifica la actualización en el panel general. |
 
 ---
 
