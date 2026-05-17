@@ -160,7 +160,6 @@ Se van a evaluar tres roles principales:
 - **Empleado:** usuario que solicita tiquetes, consulta su QR, revisa su estado de cuenta y administra su perfil.
 - **Restaurante:** usuario que valida los consumos mediante el código QR y revisa los consumos del día.
 
----
 
 ## 5. Tareas definidas para la prueba
 
