@@ -69,6 +69,8 @@ $$= \frac{\$855.000}{\$12.000 - \$300} = \frac{\$855.000}{\$11.700} \approx 74\ 
 
 Con los 308 consumos mensuales proyectados, el sistema opera muy por encima del punto de equilibrio desde el primer mes de operación, lo que confirma la viabilidad financiera del proyecto.
 
+<img width="701" height="456" alt="image" src="https://github.com/user-attachments/assets/cf41c2c7-231d-430c-9274-d94561f06e2e" />
+
 ## Riesgos
 ### Inventario de Riesgos
 
