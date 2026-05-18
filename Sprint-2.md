@@ -11,7 +11,6 @@
 | PUBLICIDAD | Único | $100.000 | 1 | $100.000 | Externa |
 | **TOTAL** | | | | **$5.950.000** | |
 
-
 ### Costos Fijos (Mensuales)
 
 | Rubro                     | Valor mensual |
@@ -22,14 +21,55 @@
 | Soporte administrativo   | $300.000     |
 | **TOTAL**                | **$855.000** |
 
-
-
 ### Costos Variables
 
 | Rubro                                           | Valor por unidad |
 |------------------------------------------------|------------------|
 | Costo por almuerzo registrado (uso sistema)    | $200             |
 | Generación y uso de QR por empleado            | $100             |
+
+### Supuestos base
+
+| Variable | Valor | Descripcion |
+|---|---|----|
+| Empleados activos usando el sistema | 14 | Esto es en base a que estimamos a 14 empleados activos que usan el servicio. |
+| Precio por almuerzo (tiquete) | $12.000 | El precio es variable y puede ser ajustado en la plataforma, pero este valor es en base al valor tipico del almuerzo corporativo en Medellin. |
+| Consumos mensuales estimados | 308 | 14 empleados x 22 dias habiles al mes |
+| Ingreso mensual por consumos | $3.696.000 | 308 consumos x $12.000 del precio por almuerzo asumido. |
+| Costos fijos mensuales | $855.000 |   |
+| Costo variable unitario ($200 + $100) | $300 por consumo |   |
+| Costo variable total mensual | $92.400 | $300 por consumo x 308 consumos |
+| **Costo total mensual operativo** | **$945.000** |   |
+
+### Tabla mensual de ingresos y egresos – Año 1
+
+| Mes | Ingresos | Costos Fijos | Costos Variables | Egreso Total | Balance mensual | Balance acumulado |
+|-----|----------|-------------|-----------------|-------------|----------------|------------------|
+| 1 | $3.600.000 | $855.000 | $90.000 | $945.000 | $2.655.000 | $2.655.000 |
+| 2 | $3.600.000 | $855.000 | $90.000 | $945.000 | $2.655.000 | $5.310.000 |
+| 3 | $3.600.000 | $855.000 | $90.000 | $945.000 | $2.655.000 | $7.965.000 |
+| 4 | $3.600.000 | $855.000 | $90.000 | $945.000 | $2.655.000 | $10.620.000 |
+| 5 | $3.600.000 | $855.000 | $90.000 | $945.000 | $2.655.000 | $13.275.000 |
+| 6 | $3.600.000 | $855.000 | $90.000 | $945.000 | $2.655.000 | $15.930.000 |
+| 7 | $3.600.000 | $855.000 | $90.000 | $945.000 | $2.655.000 | $18.585.000 |
+| 8 | $3.600.000 | $855.000 | $90.000 | $945.000 | $2.655.000 | $21.240.000 |
+| 9 | $3.600.000 | $855.000 | $90.000 | $945.000 | $2.655.000 | $23.895.000 |
+| 10 | $3.600.000 | $855.000 | $90.000 | $945.000 | $2.655.000 | $26.550.000 |
+| 11 | $3.600.000 | $855.000 | $90.000 | $945.000 | $2.655.000 | $29.205.000 |
+| 12 | $3.600.000 | $855.000 | $90.000 | $945.000 | $2.655.000 | $31.860.000 |
+| **Total año** | **$43.200.000** | **$10.260.000** | **$1.080.000** | **$11.340.000** | **$31.860.000** | |
+
+### Punto de equilibrio
+
+El punto de equilibrio indica la cantidad mínima de almuerzos mensuales que el sistema debe registrar para que los ingresos cubran exactamente los costos operativos, sin generar pérdida ni ganancia.
+
+**Fórmula:**
+
+$$Punto\ de\ equilibrio = \frac{Costos\ Fijos}{Precio\ unitario - Costo\ variable\ unitario}$$
+
+$$= \frac{\$855.000}{\$12.000 - \$300} = \frac{\$855.000}{\$11.700} \approx 74\ almuerzos/mes$$
+
+Con los 300 consumos mensuales proyectados, el sistema opera muy por encima del punto de equilibrio desde el primer mes de operación, lo que confirma la viabilidad financiera del proyecto para UDP.
 
 ## Riegos
 ### Inventario de Riesgos
