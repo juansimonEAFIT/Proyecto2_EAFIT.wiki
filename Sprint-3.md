@@ -3,44 +3,28 @@
 
 ### Análisis
 
-El análisis realizado permite concluir que el proyecto **LunchFlow es viable técnica, operativa y financieramente**, de acuerdo con la información presentada en el caso de negocio.
+A partir de la información presentada en el caso de negocio, se puede establecer que el proyecto **LunchFlow es viable desde el punto de vista técnico, operativo y funcional**, ya que responde a una necesidad concreta de la organización: mejorar la gestión del servicio de almuerzos corporativos, actualmente apoyada en procesos manuales, registros en Excel y validaciones presenciales.
 
-Desde el punto de vista técnico, el proyecto es viable porque las funcionalidades propuestas corresponden a una aplicación web alcanzable dentro del alcance del MVP. El sistema contempla inicio de sesión por roles, gestión de empleados y restaurantes, generación y lectura de códigos QR, registro de consumos, control de pagos, consulta de saldos, reportes, inventario y dashboards básicos.
+Desde la perspectiva técnica, el proyecto es viable porque las funcionalidades propuestas corresponden al alcance de una aplicación web tipo MVP. El sistema puede ser desarrollado con tecnologías accesibles, herramientas de bajo costo y una infraestructura básica en la nube. Además, el equipo cuenta con una distribución de roles que permite cubrir aspectos funcionales, técnicos, de diseño, gestión del producto y organización del trabajo.
 
-Desde el punto de vista operativo, el proyecto también es viable porque responde directamente al problema identificado: la gestión manual del servicio de almuerzos mediante Excel, tiquetes físicos y procesos presenciales. LunchFlow centraliza la información y permite que empleados, restaurante y administración trabajen sobre el mismo sistema, reduciendo errores, mejorando la trazabilidad y facilitando la consulta de datos en tiempo real.
+El sistema contempla funcionalidades esenciales como autenticación por roles, gestión de empleados y restaurantes, generación de códigos QR, registro automático de consumos, consulta de saldos, control de pagos, reportes, inventario y visualización de métricas básicas. Estas funcionalidades son alcanzables dentro del contexto académico del proyecto y permiten construir una solución funcional para validar el proceso propuesto.
 
-Desde el punto de vista financiero, el proyecto muestra una relación costo-beneficio positiva bajo los supuestos definidos. El ingreso mensual estimado es de **$3.696.000**, mientras que el costo operativo mensual es de **$947.400**.
+Desde la perspectiva operativa, LunchFlow es viable porque permite centralizar la información del servicio de almuerzos en una sola plataforma. Esto reduce la dependencia de registros manuales, disminuye la posibilidad de errores, facilita el seguimiento de consumos y pagos, y mejora la trazabilidad de la información. Además, cada tipo de usuario interactúa con el sistema según sus responsabilidades: el empleado consulta su información, el restaurante registra consumos y el administrador gestiona usuarios, pagos, inventario y reportes.
 
-El balance mensual se calcula así:
+La viabilidad del proyecto también depende de la calidad de la experiencia de usuario. Por esta razón, el sistema debe priorizar flujos claros, navegación sencilla, mensajes comprensibles y diseño responsive para que pueda ser utilizado correctamente desde computadores, celulares o tablets. Las pruebas de usabilidad son fundamentales para validar que los usuarios puedan completar tareas críticas como iniciar sesión, consultar el código QR, registrar un consumo, revisar saldos y generar reportes sin confusión.
 
-**$3.696.000 - $947.400 = $2.748.600**
+En cuanto al presupuesto, se mantiene el valor de pre-operación estimado en **$5.950.000**. Este valor es adecuado para el contexto del proyecto, considerando que el desarrollo es realizado por estudiantes, se utilizan equipos propios y se priorizan herramientas gratuitas o de bajo costo. Sin embargo, la viabilidad del proyecto no se fundamenta únicamente en el presupuesto, sino principalmente en que la solución sea funcional, usable y coherente con la necesidad identificada.
 
-Con este resultado, el balance operativo anual estimado es:
-
-**$2.748.600 x 12 = $32.983.200**
-
-Si se descuenta la inversión inicial corregida de pre-operación:
-
-**$32.983.200 - $6.050.000 = $26.933.200**
-
-Esto indica que el proyecto tendría un resultado neto positivo durante el primer año de operación.
-
-Además, el tiempo aproximado de recuperación de la inversión sería:
-
-**$6.050.000 / $2.748.600 = 2,20 meses**
-
-Esto significa que, según los datos proyectados, la inversión inicial podría recuperarse aproximadamente entre el segundo y tercer mes de operación.
-
-Para hacerlo real, se requiere finalizar las funcionalidades principales del MVP, desplegar la aplicación en una nube pública, asegurar una base de datos estable, proteger el acceso según roles, validar correctamente el uso de códigos QR, probar los flujos de consumo y pago, documentar el despliegue y realizar pruebas de usabilidad con usuarios representativos.
+Para que el proyecto pueda llevarse a un escenario real, se requiere finalizar las funcionalidades principales del MVP, realizar ajustes derivados de las pruebas de usabilidad, desplegar la aplicación en una nube pública, documentar el proceso de uso y despliegue, y garantizar que la información registrada en el sistema sea confiable y consistente.
 
 ### Conclusión
 
-Con base en el análisis técnico, operativo y financiero, se concluye que **LunchFlow es un proyecto viable**.
+Con base en el análisis realizado, se concluye que **LunchFlow es un proyecto viable**, especialmente por su pertinencia frente al problema identificado y por la posibilidad de implementar sus funcionalidades principales dentro del alcance definido.
 
-La solución es técnicamente posible porque sus funcionalidades principales pueden implementarse mediante una aplicación web con módulos de autenticación, gestión administrativa, registro de consumos, pagos, reportes y analítica básica. Además, el uso de códigos QR permite reemplazar los tiquetes físicos y agilizar el proceso de consumo.
+El proyecto es técnicamente viable porque puede desarrollarse como una aplicación web con módulos claros de autenticación, gestión administrativa, registro de consumos, control de pagos, consulta de saldos, reportes e inventario. Además, el uso de códigos QR permite reemplazar los tiquetes físicos y agilizar el proceso de identificación de los empleados al momento de consumir el almuerzo.
 
-Operativamente, el proyecto es conveniente porque resuelve problemas actuales del proceso manual, como errores en registros, falta de control, poca trazabilidad y dificultad para consultar información actualizada. La plataforma permite que empleados, restaurante y administración tengan acceso a información clara y centralizada.
+Desde el punto de vista operativo, la solución aporta valor porque mejora el control del proceso, centraliza la información y reduce errores asociados a la gestión manual. Esto permite que los empleados tengan mayor autonomía para consultar su información, que el restaurante registre consumos de manera más rápida y que la administración cuente con datos más organizados para la toma de decisiones.
 
-Financieramente, el proyecto presenta un balance positivo. Con una inversión inicial estimada de **$6.050.000** y un balance mensual proyectado de **$2.748.600**, la recuperación de la inversión se daría en aproximadamente **2,20 meses**. Además, el resultado neto estimado del primer año sería de **$26.933.200**, después de descontar la inversión inicial.
+La usabilidad es un factor clave para la viabilidad del proyecto. Si los usuarios pueden realizar las tareas principales de forma clara, rápida y sin pasos innecesarios, la plataforma tendrá mayores posibilidades de adopción. Por esta razón, los resultados de las pruebas de usabilidad deben orientar los ajustes finales de la interfaz, especialmente en navegación, formularios, visualización de información y adaptación a dispositivos móviles.
 
-Por lo tanto, el proyecto debe continuar hacia su implementación final, siempre que se completen las funcionalidades del MVP, se realicen pruebas de usabilidad, se documente correctamente el sistema y se garantice que los registros de consumos, pagos, saldos e inventario sean confiables.
+En conclusión, LunchFlow debe continuar hacia su implementación final, siempre que se completen las funcionalidades definidas para el MVP, se documenten adecuadamente los procesos, se realicen los ajustes necesarios de usabilidad y se garantice la confiabilidad de los registros de consumos, pagos, saldos e inventario.
