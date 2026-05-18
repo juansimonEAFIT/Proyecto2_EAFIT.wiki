@@ -59,17 +59,15 @@
 | 12 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $32.983.200 |
 | **Total año** | **$44.352.000** | **$10.260.000** | **$1.108.800** | **$11.368.800** | **$32.983.200** | |
 
+**Nota:** Los costos variables se mantienen iguales en cada mes. Eestos podrían variar por festivos, vacaciones o cambios en el número de empleados activos, pero se mantienen fijos al representar el escenario más estable y representativo para la proyección.
+
 ### Punto de equilibrio
-
-El punto de equilibrio indica la cantidad mínima de almuerzos mensuales que el sistema debe registrar para que los ingresos cubran exactamente los costos operativos, sin generar pérdida ni ganancia.
-
-**Fórmula:**
 
 $$Punto\ de\ equilibrio = \frac{Costos\ Fijos}{Precio\ unitario - Costo\ variable\ unitario}$$
 
 $$= \frac{\$855.000}{\$12.000 - \$300} = \frac{\$855.000}{\$11.700} \approx 74\ almuerzos/mes$$
 
-Con los 300 consumos mensuales proyectados, el sistema opera muy por encima del punto de equilibrio desde el primer mes de operación, lo que confirma la viabilidad financiera del proyecto para UDP.
+Con los 308 consumos mensuales proyectados, el sistema opera muy por encima del punto de equilibrio desde el primer mes de operación, lo que confirma la viabilidad financiera del proyecto.
 
 ## Riegos
 ### Inventario de Riesgos
