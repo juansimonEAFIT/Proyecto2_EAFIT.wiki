@@ -1,15 +1,15 @@
 ## Finanzas
 ### Presupuesto Pre-Operación
 
-| RUBROS                                   | UNIDAD  | COSTO UNITARIO | CANTIDAD               | SUBTOTAL     |
-|------------------------------------------|--------|----------------|------------------------|--------------|
-| PERSONAL (Desarrolladores)               | Mes    | $700.000     | 4 personas x 2 meses   | $5.600.000   |
-| EQUIPOS (uso de laptops)                 | Unidad | $0             | 3                      | $0           |
-| LICENCIAS / ACTIVOS DIGITALES            | Mes    | $0      | 2 meses                | $0     |
-| TRANSPORTE                               | Mes    | $100.000       | 2 meses                | $200.000     |
-| REGISTRO DE PROPIEDAD INTELECTUAL        | Único  | $150.000       | 1                      | $150.000     |
-| PUBLICIDAD                               | Único  | $100.000       | 1                      | $100.000     |
-| **TOTAL**                                |        |                |                        | **$5.950.000** |
+| RUBROS | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL | FUENTE |
+|--------|--------|----------------|----------|----------|--------|
+| PERSONAL (Desarrolladores) | Mes | $700.000 | 4 personas x 2 meses | $5.600.000 | Externa |
+| EQUIPOS (uso de laptops) | Unidad | $0 | 3 | $0 | Propia |
+| LICENCIAS / ACTIVOS DIGITALES | Mes | $0 | 2 meses | $0 | Propia |
+| TRANSPORTE | Mes | $100.000 | 2 meses | $200.000 | Propia |
+| REGISTRO DE PROPIEDAD INTELECTUAL | Único | $150.000 | 1 | $150.000 | Externa |
+| PUBLICIDAD | Único | $100.000 | 1 | $100.000 | Externa |
+| **TOTAL** | | | | **$5.950.000** | |
 
 
 ### Costos Fijos (Mensuales)
