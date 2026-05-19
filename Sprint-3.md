@@ -44,11 +44,11 @@ La duracion de las pruebas vario entre las 3 personas con las cuales estas fuero
 
 La participacion de estas personas se dio de manera presencial dentro de la empresa, estas tres personas se dedican a [Informacion pendiente] y cada uno asumio uno de los tres roles dentro de la aplicacion: Administrador, Empleado o Restaurante.
 
-Nombre | Rol Asumido | Imagen
-| -- | -- | -- |
-Sebastián Atehortua | Administrador | <img width="100" height="101" alt="image" src="https://github.com/user-attachments/assets/87c6e2db-1b56-40d6-af1a-8fbe44f0088d" /> |
-Carolina Mejía | Empleado | <img width="105" height="114" alt="image" src="https://github.com/user-attachments/assets/9cd77cc6-fe43-4aba-90b1-726eace5874c" /> |
-Santiago Ospina | Restaurante | <img width="103" height="99" alt="image" src="https://github.com/user-attachments/assets/461aed37-824c-4f5f-b7ab-ab5417b60a73" /> |
+Nombre | Rol Asumido | Imagen | Aptitud para la Prueba
+| -- | -- | -- | -- |
+Sebastián Atehortua | Administrador | <img width="100" height="101" alt="image" src="https://github.com/user-attachments/assets/87c6e2db-1b56-40d6-af1a-8fbe44f0088d" /> | Dentro de la empresa una de sus principales responsabilidades es gestionar a otros empleados.
+Carolina Mejía | Empleado | <img width="105" height="114" alt="image" src="https://github.com/user-attachments/assets/9cd77cc6-fe43-4aba-90b1-726eace5874c" /> | No solo el ser empleado en la empresa, si no que ademas ella usa el modelo de almuerzos actual de la empresa.
+Santiago Ospina | Restaurante | <img width="103" height="99" alt="image" src="https://github.com/user-attachments/assets/461aed37-824c-4f5f-b7ab-ab5417b60a73" /> | Tiene responsabilidades relacionadas a la gestion de la relacion con el restaurante externo con el cual estan actualmente aliados en su sistema de almuerzos actual.
 
 ### Equipo Utilizado
 
