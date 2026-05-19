@@ -304,6 +304,8 @@ En esta parte se quiere revisar si el usuario restaurante puede validar consumos
 | R5 | Consultar perfil | Entrar a la sección de perfil y revisar su información. | Si el perfil es fácil de encontrar. | 2 minutos | Máximo 1 duda menor. | El usuario accede a su información correctamente. |
 | R6 | Cerrar sesión | Salir de la aplicación. | Si la opción de cerrar sesión es visible. | 1 minuto | Ningún error crítico. | El usuario cierra sesión correctamente. |
 
+### (Nota: para mas informacion sobre las pruebas realizadas se recomienda revisar el backlog con cada una de las pruebas realizadas con los screenshots de como se ve el caso a probar)
+
 ## 7. Datos que se deben tomar en cada tarea
 
 Para cada tarea se debe registrar la siguiente información:
