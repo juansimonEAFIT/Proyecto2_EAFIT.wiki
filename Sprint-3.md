@@ -70,7 +70,21 @@ Como se especifico en el protocolo, utilizamos el siguiente equipo:
 
 Todas las tareas de este segmento hacen parte de la prueba del rol de administrador.
 
-#### A1: Desactivar un usuario
+#### A1: Iniciar Sesion como Administrador
+
+| **ID de la tarea** | A1 |
+|---|---|
+| **Nombre de la tarea** | Iniciar Sesion como Administrador |
+| **¿Terminó la tarea?** | Sí |
+| **¿Necesitó ayuda?** | No |
+| **Tiempo aproximado** | 12 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ninguno |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="300" height="329" alt="image" src="https://github.com/user-attachments/assets/09d7d500-b1ff-441d-a050-65ef2d25bed4" /> |
+| **Observaciones del evaluador** | Ninguna |
+
+#### A2: Desactivar un usuario
 
 | **ID de la tarea** | A2 |
 |---|---|
@@ -84,7 +98,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de administra
 | **Evidencia tomada** | <img width="204" height="196" alt="image" src="https://github.com/user-attachments/assets/e7623be1-4b2c-419a-8476-a8aa070cef09" /> Ejemplo de como se veria de cerca: <img width="328" height="189" alt="image" src="https://github.com/user-attachments/assets/37200577-9a03-4bd9-b373-7c59d2b25019" /> |
 | **Observaciones del evaluador** | Le decimos al usuario que es algo que va a ser incluso mas facil de entender la primera vez gracias al manual de usuario. |
 
-#### A2: Crear un usuario
+#### A3: Crear un usuario
 
 | **ID de la tarea** | A3 |
 |---|---|
@@ -98,7 +112,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de administra
 | **Evidencia tomada** | <img width="207" height="208" alt="image" src="https://github.com/user-attachments/assets/389bc1a9-7f85-4756-aa5a-9a277114a593" /> <img width="196" height="205" alt="image" src="https://github.com/user-attachments/assets/06a34bde-12e9-48a4-9d70-d970e5ce2ab5" /> Pestaña en la que esta de cerca: <img width="222" height="102" alt="image" src="https://github.com/user-attachments/assets/875bb88b-7dbc-44a8-a85d-fa8e8a2ec473" /> |
 | **Observaciones del evaluador** | Ninguno |
 
-#### A3: Revisar analítica
+#### A4: Revisar analítica
 
 | **ID de la tarea** | A4 |
 |---|---|
@@ -107,12 +121,12 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de administra
 | **¿Necesitó ayuda?** | No |
 | **Tiempo aproximado** | 45 segundos |
 | **Errores observados** | Ninguno |
-| **Comentarios del usuario** | Ninguno |
+| **Comentarios del usuario** | Lee en voz alta algunas de las cosas que se encuentran en esta seccion. |
 | **Dudas o confusiones** | Simplemente se le tuvo que explicar un poco sobre como funciona el sistema de filtros en la pestaña "Analiticas" |
 | **Evidencia tomada** | <img width="209" height="236" alt="image" src="https://github.com/user-attachments/assets/c05e1a43-7945-49a1-8eb9-2a787879b2e1" /> <img width="202" height="234" alt="image" src="https://github.com/user-attachments/assets/3e10236b-7c77-41d2-90f0-b0d5d4a517cb" /> Observado en el sitio: <img width="215" height="84" alt="image" src="https://github.com/user-attachments/assets/427017b5-82ee-454b-a89c-44624e150f0f" /> |
 | **Observaciones del evaluador** | Ninguna |
 
-#### A4: Revisar reportes
+#### A5: Revisar reportes
 
 | **ID de la tarea** | A5 |
 |---|---|
@@ -126,7 +140,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de administra
 | **Evidencia tomada** | <img width="310" height="300" alt="image" src="https://github.com/user-attachments/assets/037faf47-a5c6-467f-b35a-3f156ff9a0ba" /> <img width="300" height="308" alt="image" src="https://github.com/user-attachments/assets/2a03531b-1ea9-4145-adb4-b5a3e64fae29" /> |
 | **Observaciones del evaluador** | Ninguna |
 
-#### A5: Descargar PDF de consumos
+#### A6: Descargar PDF de consumos
 
 | **ID de la tarea** | A6 |
 |---|---|
@@ -135,12 +149,12 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de administra
 | **¿Necesitó ayuda?** | No |
 | **Tiempo aproximado** | 3 segundos |
 | **Errores observados** | Ninguno |
-| **Comentarios del usuario** | Ninguno |
+| **Comentarios del usuario** | Simplemente lee los diferentes campos que hay en el PDF generado. |
 | **Dudas o confusiones** | Ninguna |
 | **Evidencia tomada** | <img width="304" height="300" alt="image" src="https://github.com/user-attachments/assets/b369adb3-3ac0-4f3e-8a35-22c2086c9db6" /> <img width="321" height="300" alt="image" src="https://github.com/user-attachments/assets/d5631ef6-db9d-4527-8cc6-c134e678d7c1" /> |
 | **Observaciones del evaluador** | Ninguna |
 
-#### A6: Ver consumos de un empleado
+#### A7: Ver consumos de un empleado
 
 | **ID de la tarea** | A7 |
 |---|---|
@@ -154,7 +168,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de administra
 | **Evidencia tomada** | <img width="319" height="300" alt="image" src="https://github.com/user-attachments/assets/ca5cdda8-ab26-44fa-88fa-3db4a7abcaf9" /> |
 | **Observaciones del evaluador** | Ninguna |
 
-#### A7: Revisar deuda de un empleado
+#### A8: Revisar deuda de un empleado
 
 | **ID de la tarea** | A8 |
 |---|---|
@@ -168,7 +182,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de administra
 | **Evidencia tomada** | <img width="300" height="327" alt="image" src="https://github.com/user-attachments/assets/9c80245e-390b-470e-85b0-337cb046dc55" /> Ejemplo de como se veria de cerca: <img width="220" height="87" alt="image" src="https://github.com/user-attachments/assets/3e930a3b-793a-4e75-a0de-74154cbb5bc7" /> |
 | **Observaciones del evaluador** | El usuario vio esta informacion a traves de "Registrar Pago", pero tambien puede ser vista en "Gestion Personal". |
 
-#### A8: Buscar solicitudes pendientes
+#### A9: Buscar solicitudes pendientes
 
 | **ID de la tarea** | A9 |
 |---|---|
@@ -182,7 +196,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de administra
 | **Evidencia tomada** | <img width="300" height="356" alt="image" src="https://github.com/user-attachments/assets/8560caad-f260-4318-a556-785efc016e6b" /> |
 | **Observaciones del evaluador** | Ninguna |
 
-#### A9: Revisar configuración de inventario
+#### A10: Revisar configuración de inventario
 
 | **ID de la tarea** | A10 |
 |---|---|
@@ -196,7 +210,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de administra
 | **Evidencia tomada** | <img width="317" height="300" alt="image" src="https://github.com/user-attachments/assets/7c77f605-f512-427d-bdb0-03853c767059" /> |
 | **Observaciones del evaluador** | Ninguna |
 
-#### A10: Agregar más tiquetes
+#### A11: Agregar más tiquetes
 
 | **ID de la tarea** | A11 |
 |---|---|
@@ -210,7 +224,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de administra
 | **Evidencia tomada** | <img width="344" height="300" alt="image" src="https://github.com/user-attachments/assets/78ab2a81-3cd9-49fa-8618-9df46e9caf21" /> <img width="300" height="318" alt="image" src="https://github.com/user-attachments/assets/18e572b8-585f-4ae4-9dc1-b84db1acf3bf" /> Antes (primera imagen): 45 tiquetes. Despues (segunda imagen): 65 tiquetes.|
 | **Observaciones del evaluador** | Ninguna |
 
-#### A11: Cerrar sesión
+#### A12: Cerrar sesión
 
 | **ID de la tarea** | A12 |
 |---|---|
@@ -235,12 +249,12 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de empleado.
 | **Nombre de la tarea** | Iniciar sesión como empleado |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 15 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ninguno |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="300" height="315" alt="image" src="https://github.com/user-attachments/assets/386b1df2-581c-4f53-bf7e-2c239ca071c5" /> |
+| **Observaciones del evaluador** | Ninguna |
 
 #### E2: Explicar la página de inicio
 
@@ -249,12 +263,12 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de empleado.
 | **Nombre de la tarea** | Explicar la página de inicio |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 34 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Dice lo que puede ver en la pagina de inicio, dice que le parece curioso el poder ver el estado de su cuenta ya que aun no sabe que es. |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="300" height="306" alt="image" src="https://github.com/user-attachments/assets/6d3eacf4-bc6a-4a16-a481-4ab647ab1374" /> <img width="304" height="300" alt="image" src="https://github.com/user-attachments/assets/5da24cb1-67ab-46c5-a8ce-14493e700956" /> |
+| **Observaciones del evaluador** | Ninguna |
 
 #### E3: Solicitar tiquetes
 
@@ -263,10 +277,10 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de empleado.
 | **Nombre de la tarea** | Solicitar tiquetes |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
+| **Tiempo aproximado** | 14 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | El usuario comenta que al registrar los tiquetes |
+| **Dudas o confusiones** | La usuaria queria pedir mas de un tiquete pero igualmente se entero en el momento que por diseño de la pagina se puede pedir de a uno. |
 | **Evidencia tomada** | Foto / Captura / Video |
 | **Observaciones del evaluador** |  |
 
