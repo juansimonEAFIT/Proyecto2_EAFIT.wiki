@@ -205,8 +205,8 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de administra
 | **¿Necesitó ayuda?** | No |
 | **Tiempo aproximado** | 31 segundos |
 | **Errores observados** | Ninguno |
-| **Comentarios del usuario** | Ninguno |
-| **Dudas o confusiones** | Comenta que el inventario es claro y sencillo. |
+| **Comentarios del usuario** | Comenta que el inventario es claro y sencillo. |
+| **Dudas o confusiones** | Ninguna |
 | **Evidencia tomada** | <img width="317" height="300" alt="image" src="https://github.com/user-attachments/assets/7c77f605-f512-427d-bdb0-03853c767059" /> |
 | **Observaciones del evaluador** | Ninguna |
 
