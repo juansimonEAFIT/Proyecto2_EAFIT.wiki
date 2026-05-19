@@ -455,3 +455,50 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de restaurant
 | **Dudas o confusiones** | Ninguna |
 | **Evidencia tomada** | <img width="301" height="300" alt="image" src="https://github.com/user-attachments/assets/c2ba189b-8637-41ee-8748-4a614621da3c" /> |
 | **Observaciones del evaluador** | Ninguna |
+
+## Analisis de Resultados Obtenidos
+
+Como se puede ver por la documentacion de las tareas realizadas para cada prueba, todas funcionaron sin ningun error observado y no hubo una que tardara un minuto o mas. El usuario tampoco llego a necesitar ayuda para ninguna de las pruebas.
+
+Cuando se trata de observaciones por parte del usuario, estos no vieron la necesidad de hacer comentarios en gran parte de las tareas o directamente vocalizaron el hecho de que la realizacion de las pruebas fue lo suficientemente simple e intuitiva. Recapitularemos sobre algunas preguntas realizadas a los usuarios de prueba, una vez concluidas sus tareas:
+
+- **¿Qué tan fácil te pareció usar la aplicación?:** Los tres usuarios respondieron positivamente a esta pregunta, resaltando el hecho de que cuando se les pedia realizar una accion en la aplicacion, ya se podian hacer una idea de donde la podrian hacer, idea que resultaba siendo correcta la gran mayoria de los casos.
+- **¿Qué parte te generó más duda?:** 
+  - **Administrador:** En un principio creia que el estado de usuario se cambiaba en "Editar Perfil", rapidamente se dio cuenta que tenia que darle click al estado. De todas formas, esto seria parte del manual de usuario, pero afortunadamente tambien se llega a entender incluso sin este.
+  - **Empleado:** Quien escaneaba su codigo QR, pero se dio cuenta que era el restaurante.
+  - **Restaurante:** Creia que el restaurante podia editar su perfil sin intervencion administrativa.
+- **¿La información que muestra la aplicación es clara?:** A los 3 usuarios les parecio clara la informacion presentada por la aplicacion.
+- **¿Qué cambiarías o mejorarías de la aplicación?:**
+  - **Administrador:** El usuario haria que fuese posible que "Reportes de Consumos" y "Reportes de Pagos" se pudieran ver desde la pagina sin la necesidad de descargar el archivo con estos.
+  - **Empleado:** A la usuaria le gustaria que tambien un usuario pudiera reducir sus tiquetes sin tener que consumir un almuerzo.
+  - **Restaurante:** El usuario no comento mejoras posibles.
+- **¿Usarías esta aplicación en un contexto real?:** Los 3 usuarios concordaron que seria una buena implementacion en el contexto real, ya que el unico obstaculo para la implementacion en terminos de usabilidad es el publico objetivo adaptandose a la tecnologia y a la costumbre de tener el codigo QR a la mano.
+- **¿Sientes que la aplicación ayuda a organizar mejor el proceso de almuerzos?:** Si, a todos los usuarios les parecio una buena integracion tecnologica que facilita los procesos no solo logisticos, si no tambien de inventario en relacion al consumo de almuerzos en la empresa.
+- **¿Hubo alguna opción que esperabas encontrar en otro lugar?:** El unico caso fue el administrador, quien creia que cambiar el estado de un empleado se hacia en la parte de "Editar Perfil" del respectivo empleado, pero esto era dandole click al estado del empleado respectivo en "Gestion de Personal".
+- **¿Qué fue lo que más te gustó de la aplicación?:**
+  - **Administrador:** Le parecio que estaba muy bien construida.
+  - **Empleado:** Le parecio muy intuitivo por su lado de empleado.
+  - **Restaurante:** Le gusto lo responsiva que es la pagina.
+
+## Mejoras planteadas
+
+En base a la informacion que recogimos a partir de estas pruebas, hemos planteado las siguientes mejoras que se le puede dar a la interfaz de nuestra aplicacion:
+
+- **Especificacion sobre edicion de perfil de restaurante:"** Se colocaria un pequeño texto en la parte inferior con la informacion del perfil del restaurante que aclare que la edicion de perfil para los restaurantes es un poder administrativo.
+
+<img width="472" height="183" alt="image" src="https://github.com/user-attachments/assets/a9245669-756f-44d3-a0ad-35ebebf21c0f" />
+
+Hay otras dos mejoras que se pueden proponer a partir de la informacion recogida de estas pruebas de usuario, pero proponen un desafio tecnico que no parece viable para el tiempo dado para el Sprint 3. La visualización de reportes necesita refactorizar cómo se generan los datos (actualmente se crean al descargar, no están guardados). El reembolso de tiquetes impacta directamente la lógica de saldos de los empleados, que es fundamental para el sistema de pagos. Hacer estos cambios sin romper lo existente requiere testing exhaustivo y análisis profundo. Lo que podemos hacer, es proponer estas 2 mejoras como historias de usuario para un **hipotetico** Sprint 4:
+
+**HU28:** Como administrador quiero ver los datos de los reportes directamente en la página sin necesidad de descargar archivos para consultar la información rápidamente.
+
+- [ ] Los reportes se visualizan en una tabla interactiva en la página
+- [ ] La tabla muestra los mismos datos que descargaría en CSV/Excel
+- [ ] Los filtros aplicados se reflejan automáticamente en la visualización
+
+**HU29:** Como empleado quiero devolver tiquetes que no consumí y que mi saldo se reponga para ajustar mi cantidad de almuerzos.
+
+- [ ] El empleado puede solicitar devolución desde "Mis Consumos"
+- [ ] Solo se pueden devolver tiquetes sin consumir
+- [ ] El administrador puede aprobar o rechazar la devolución
+- [ ] Si se aprueba, el saldo se repone
