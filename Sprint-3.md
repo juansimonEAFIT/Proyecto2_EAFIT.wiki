@@ -383,7 +383,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de restaurant
 | **Errores observados** | Ninguno |
 | **Comentarios del usuario** | Ninguno |
 | **Dudas o confusiones** | Ninguna |
-| **Evidencia tomada** |  |
+| **Evidencia tomada** | <img width="315" height="300" alt="image" src="https://github.com/user-attachments/assets/bc42bec1-0c4e-41d7-9386-46af9fd357c0" /> |
 | **Observaciones del evaluador** | Ninguna |
 
 #### R2: Escanear QR válido
@@ -397,7 +397,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de restaurant
 | **Errores observados** | Ninguno |
 | **Comentarios del usuario** | Dice que le parece una muy buena implementacion. Comenta que a pesar de que el publico no este tan familiarizado con esas tecnologias, es bastante sencillo de usar. |
 | **Dudas o confusiones** | Ninguna |
-| **Evidencia tomada** | Foto / Captura / Video |
+| **Evidencia tomada** | <img width="300" height="304" alt="image" src="https://github.com/user-attachments/assets/f80c2454-273c-4f2f-aba7-975eaccf7b48" /> <img width="300" height="327" alt="image" src="https://github.com/user-attachments/assets/d707a0e0-3225-4d91-9cf9-141c5e6ea7d7" /> |
 | **Observaciones del evaluador** | Le comentamos que la idea es que el empleado llegue con el QR en la mano (en el celular) y que no sea no mas que el restaurante lo escanee y apruebe su consumo de almuerzo. |
 
 #### R3: Escanear nuevamente el mismo QR
@@ -411,7 +411,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de restaurant
 | **Errores observados** | Ninguno |
 | **Comentarios del usuario** | El usuario comenta que entonces el QR del usuario ya estaria consumido y por ende invalido, lo cual es correcto. |
 | **Dudas o confusiones** | Ninguna |
-| **Evidencia tomada** | Foto / Captura / Video |
+| **Evidencia tomada** | <img width="300" height="330" alt="image" src="https://github.com/user-attachments/assets/8e4ea60e-876f-41b4-8d66-8894c567ccae" /> |
 | **Observaciones del evaluador** | Le comentamos que en efecto el proposito de esta tarea es que no se puede abusar del codigo QR para obtener mas de un consumo de almuerzo a partir de un solo tiquete. |
 
 #### R4: Revisar consumos del día
@@ -425,7 +425,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de restaurant
 | **Errores observados** | Ninguno |
 | **Comentarios del usuario** | El usuario comenta que es intuitivo, ya que ahi mismo se le pidio hacer esta tarea ya habia intuido donde se podria encontrar esta informacion. |
 | **Dudas o confusiones** | Ninguna |
-| **Evidencia tomada** | Foto / Captura / Video |
+| **Evidencia tomada** | <img width="300" height="319" alt="image" src="https://github.com/user-attachments/assets/f7fd2483-460f-4acd-917d-7067f7fa0055" /> |
 | **Observaciones del evaluador** | Ninguna |
 
 #### R5: Consultar perfil
@@ -439,7 +439,7 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de restaurant
 | **Errores observados** | Ninguno |
 | **Comentarios del usuario** | El usuario lee por encima aspectos de su perfil: nombre de la empresa, la sede y el telefono. |
 | **Dudas o confusiones** | Pensaba en un principio que los restuarantes podian editar, pero esto es algo que solo puede hacerse desde un perfil administrador. |
-| **Evidencia tomada** | Foto / Captura / Video |
+| **Evidencia tomada** | <img width="339" height="300" alt="image" src="https://github.com/user-attachments/assets/ba47b1e6-5a81-4e7a-b2b5-9074ba99131a" /> |
 | **Observaciones del evaluador** | Le comentamos que el estatus de la sede era "Sede principal", algo que es asignado en la creacion del restaurante en el sistema. |
 
 #### R6: Cerrar sesión
@@ -453,5 +453,5 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de restaurant
 | **Errores observados** | Ninguno |
 | **Comentarios del usuario** | Ninguno |
 | **Dudas o confusiones** | Ninguna |
-| **Evidencia tomada** | Foto / Captura / Video |
+| **Evidencia tomada** | <img width="301" height="300" alt="image" src="https://github.com/user-attachments/assets/c2ba189b-8637-41ee-8748-4a614621da3c" /> |
 | **Observaciones del evaluador** | Ninguna |
