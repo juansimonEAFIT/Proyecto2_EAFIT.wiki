@@ -84,159 +84,159 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de administra
 | Evidencia tomada | Foto / Captura / Video |
 | Observaciones del evaluador |  |
 
-#### A2: Desactivar un usuario
+#### A1: Desactivar un usuario
 
 | **ID de la tarea** | A2 |
 |---|---|
 | **Nombre de la tarea** | Desactivar un usuario |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 14 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Comenta que la manera de desactivar el usuario es algo que se podria no entender a primera vista, pero resalta que es facil de entender mas alla de la primera vez. |
+| **Dudas o confusiones** | En principio creia que el estado del usuario se cambiaba en su respectiva pestaña de editar perfil, pero rapidamente se entera que es precionando en donde dice "Activo" para el usuario. |
+| **Evidencia tomada** | <img width="204" height="196" alt="image" src="https://github.com/user-attachments/assets/e7623be1-4b2c-419a-8476-a8aa070cef09" /> Ejemplo de como se veria de cerca: <img width="328" height="189" alt="image" src="https://github.com/user-attachments/assets/37200577-9a03-4bd9-b373-7c59d2b25019" /> |
+| **Observaciones del evaluador** | Le decimos al usuario que es algo que va a ser incluso mas facil de entender la primera vez gracias al manual de usuario. |
 
-#### A3: Crear un usuario
+#### A2: Crear un usuario
 
 | **ID de la tarea** | A3 |
 |---|---|
 | **Nombre de la tarea** | Crear un usuario |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 46 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Le parecio bien, intuitivo. |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="207" height="208" alt="image" src="https://github.com/user-attachments/assets/389bc1a9-7f85-4756-aa5a-9a277114a593" /> <img width="196" height="205" alt="image" src="https://github.com/user-attachments/assets/06a34bde-12e9-48a4-9d70-d970e5ce2ab5" /> Pestaña en la que esta de cerca: <img width="222" height="102" alt="image" src="https://github.com/user-attachments/assets/875bb88b-7dbc-44a8-a85d-fa8e8a2ec473" /> |
+| **Observaciones del evaluador** | Ninguno |
 
-#### A4: Revisar analítica
+#### A3: Revisar analítica
 
 | **ID de la tarea** | A4 |
 |---|---|
 | **Nombre de la tarea** | Revisar analítica |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 45 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ninguno |
+| **Dudas o confusiones** | Simplemente se le tuvo que explicar un poco sobre como funciona el sistema de filtros en la pestaña "Analiticas" |
+| **Evidencia tomada** | <img width="209" height="236" alt="image" src="https://github.com/user-attachments/assets/c05e1a43-7945-49a1-8eb9-2a787879b2e1" /> <img width="202" height="234" alt="image" src="https://github.com/user-attachments/assets/3e10236b-7c77-41d2-90f0-b0d5d4a517cb" /> Observado en el sitio: <img width="215" height="84" alt="image" src="https://github.com/user-attachments/assets/427017b5-82ee-454b-a89c-44624e150f0f" /> |
+| **Observaciones del evaluador** | Ninguna |
 
-#### A5: Revisar reportes
+#### A4: Revisar reportes
 
 | **ID de la tarea** | A5 |
 |---|---|
 | **Nombre de la tarea** | Revisar reportes |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 27 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Comenta que le gustaria que "Reportes de Consumos" y "Reportes de Pagos" se pudieran ver desde la pagina, de manera que no tenga que exportar un archivo con estos. |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="310" height="300" alt="image" src="https://github.com/user-attachments/assets/037faf47-a5c6-467f-b35a-3f156ff9a0ba" /> <img width="300" height="308" alt="image" src="https://github.com/user-attachments/assets/2a03531b-1ea9-4145-adb4-b5a3e64fae29" /> |
+| **Observaciones del evaluador** | Ninguna |
 
-#### A6: Descargar PDF de consumos
+#### A5: Descargar PDF de consumos
 
 | **ID de la tarea** | A6 |
 |---|---|
 | **Nombre de la tarea** | Descargar PDF de consumos |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 3 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ninguno |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="304" height="300" alt="image" src="https://github.com/user-attachments/assets/b369adb3-3ac0-4f3e-8a35-22c2086c9db6" /> <img width="321" height="300" alt="image" src="https://github.com/user-attachments/assets/d5631ef6-db9d-4527-8cc6-c134e678d7c1" /> |
+| **Observaciones del evaluador** | Ninguna |
 
-#### A7: Ver consumos de un empleado
+#### A6: Ver consumos de un empleado
 
 | **ID de la tarea** | A7 |
 |---|---|
 | **Nombre de la tarea** | Ver consumos de un empleado |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 14 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ninguno |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="319" height="300" alt="image" src="https://github.com/user-attachments/assets/ca5cdda8-ab26-44fa-88fa-3db4a7abcaf9" /> |
+| **Observaciones del evaluador** | Ninguna |
 
-#### A8: Revisar deuda de un empleado
+#### A7: Revisar deuda de un empleado
 
 | **ID de la tarea** | A8 |
 |---|---|
 | **Nombre de la tarea** | Revisar deuda de un empleado |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 5 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ninguno |
+| **Dudas o confusiones** | En un principio creia que no se podia ver si el usuario debia algo o cuanto, pero despues se dio cuenta que estaba en un usuario que no debia nada, y en efecto si aparecia que debia $0. |
+| **Evidencia tomada** | <img width="300" height="327" alt="image" src="https://github.com/user-attachments/assets/9c80245e-390b-470e-85b0-337cb046dc55" /> Ejemplo de como se veria de cerca: <img width="220" height="87" alt="image" src="https://github.com/user-attachments/assets/3e930a3b-793a-4e75-a0de-74154cbb5bc7" /> |
+| **Observaciones del evaluador** | El usuario vio esta informacion a traves de "Registrar Pago", pero tambien puede ser vista en "Gestion Personal". |
 
-#### A9: Buscar solicitudes pendientes
+#### A8: Buscar solicitudes pendientes
 
 | **ID de la tarea** | A9 |
 |---|---|
 | **Nombre de la tarea** | Buscar solicitudes pendientes |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 3 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ninguno |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="300" height="356" alt="image" src="https://github.com/user-attachments/assets/8560caad-f260-4318-a556-785efc016e6b" /> |
+| **Observaciones del evaluador** | Ninguna |
 
-#### A10: Revisar configuración de inventario
+#### A9: Revisar configuración de inventario
 
 | **ID de la tarea** | A10 |
 |---|---|
 | **Nombre de la tarea** | Revisar configuración de inventario |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 31 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ninguno |
+| **Dudas o confusiones** | Comenta que el inventario es claro y sencillo. |
+| **Evidencia tomada** | <img width="317" height="300" alt="image" src="https://github.com/user-attachments/assets/7c77f605-f512-427d-bdb0-03853c767059" /> |
+| **Observaciones del evaluador** | Ninguna |
 
-#### A11: Agregar más tiquetes
+#### A10: Agregar más tiquetes
 
 | **ID de la tarea** | A11 |
 |---|---|
 | **Nombre de la tarea** | Agregar más tiquetes |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 12 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ninguno |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="344" height="300" alt="image" src="https://github.com/user-attachments/assets/78ab2a81-3cd9-49fa-8618-9df46e9caf21" /> <img width="300" height="318" alt="image" src="https://github.com/user-attachments/assets/18e572b8-585f-4ae4-9dc1-b84db1acf3bf" /> Antes (primera imagen): 45 tiquetes. Despues (segunda imagen): 65 tiquetes.|
+| **Observaciones del evaluador** | Ninguna |
 
-#### A12: Cerrar sesión
+#### A11: Cerrar sesión
 
 | **ID de la tarea** | A12 |
 |---|---|
 | **Nombre de la tarea** | Cerrar sesión |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 3 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ninguno |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="202" height="206" alt="image" src="https://github.com/user-attachments/assets/1e833e29-1af3-4233-93b8-57160d212a6e" /> |
+| **Observaciones del evaluador** | Ninguno |
 
 ### Tareas de la Prueba del Rol Empleado
 
