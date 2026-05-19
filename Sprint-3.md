@@ -279,10 +279,10 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de empleado.
 | **¿Necesitó ayuda?** | No |
 | **Tiempo aproximado** | 14 segundos |
 | **Errores observados** | Ninguno |
-| **Comentarios del usuario** | El usuario comenta que al registrar los tiquetes |
+| **Comentarios del usuario** | La usuaria comenta que al registrar los tiquetes el cambio ya se puede observar desde la pagina de inicio. Ella tambien comenta que le parece que un empleado podria tener la habilidad no solo de aumentar los tiquetes de los que dispone, si no tambien disminuirla. |
 | **Dudas o confusiones** | La usuaria queria pedir mas de un tiquete pero igualmente se entero en el momento que por diseño de la pagina se puede pedir de a uno. |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Evidencia tomada** | <img width="300" height="320" alt="image" src="https://github.com/user-attachments/assets/bfd2605d-605f-46c5-9620-80646a365d7f" /> |
+| **Observaciones del evaluador** | Ninguna |
 
 #### E4: Ingresar al código QR
 
@@ -291,12 +291,12 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de empleado.
 | **Nombre de la tarea** | Ingresar al código QR |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 2 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Le parece muy bien como apenas el restaurante escanea el codigo QR, el valor de la cantidad de tiquetes cambia casi que inmediatamente. |
+| **Dudas o confusiones** | Pensaba que ella tenia que escanearlo, pero rapidamente se dio cuenta que este codigo era para el restaurante |
+| **Evidencia tomada** | <img width="300" height="301" alt="image" src="https://github.com/user-attachments/assets/f57be468-19db-4014-868e-4dbce7c37983" /> |
+| **Observaciones del evaluador** | Ninguna |
 
 #### E5: Ver valor debido
 
@@ -305,12 +305,12 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de empleado.
 | **Nombre de la tarea** | Ver valor debido |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 3 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ve que debe $3500, lo cual corresponde al valor del tiquete que solicito en la tarea E3. |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="300" height="314" alt="image" src="https://github.com/user-attachments/assets/ed83bab1-74d4-4537-84be-5ef3f16e78bf" /> |
+| **Observaciones del evaluador** | Ninguna |
 
 #### E6: Aprobar un pago realizado
 
@@ -319,12 +319,12 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de empleado.
 | **Nombre de la tarea** | Aprobar un pago realizado |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 5 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ninguno |
+| **Dudas o confusiones** | Ninguno |
+| **Evidencia tomada** | <img width="300" height="317" alt="image" src="https://github.com/user-attachments/assets/10207f54-d4f6-40c7-9d55-111839114c91" /> |
+| **Observaciones del evaluador** | Basicamente le comentamos como es el admin quien primero debe ingresar el valor pagado presencialmente por el empleado para que este ultimo vea la posibilidad de parobar el pago desde la pagina. |
 
 #### E7: Mencionar aspectos importantes de la página principal
 
@@ -333,12 +333,12 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de empleado.
 | **Nombre de la tarea** | Mencionar aspectos importantes de la página principal |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 17 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Los detalles que mas importantes le parecen de la pagina principal son: El resumen, el cual contiene el costo del almuerzo y el estado del empleado, el saldo pendiente, los almuerzos consumidos este mes y la fecha del ultimo consumo. |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="300" height="381" alt="image" src="https://github.com/user-attachments/assets/e55b7f98-b41b-45fc-b818-9f710c45f123" /> |
+| **Observaciones del evaluador** | Ninguna |
 
 #### E8: Consultar y editar perfil
 
@@ -347,12 +347,12 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de empleado.
 | **Nombre de la tarea** | Consultar y editar perfil |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 23 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Comenta que los cambios sucedieron perfecto. |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="300" height="362" alt="image" src="https://github.com/user-attachments/assets/fc088f04-3f4f-406a-8891-76b71f384166" /> <img width="327" height="300" alt="image" src="https://github.com/user-attachments/assets/3262c286-7fca-4aae-a5ac-566526abd68d" /> |
+| **Observaciones del evaluador** | Ninguna |
 
 #### E9: Cerrar sesión
 
@@ -361,12 +361,12 @@ Todas las tareas de este segmento hacen parte de la prueba del rol de empleado.
 | **Nombre de la tarea** | Cerrar sesión |
 | **¿Terminó la tarea?** | Sí |
 | **¿Necesitó ayuda?** | No |
-| **Tiempo aproximado** |  |
-| **Errores observados** |  |
-| **Comentarios del usuario** |  |
-| **Dudas o confusiones** |  |
-| **Evidencia tomada** | Foto / Captura / Video |
-| **Observaciones del evaluador** |  |
+| **Tiempo aproximado** | 2 segundos |
+| **Errores observados** | Ninguno |
+| **Comentarios del usuario** | Ninguno |
+| **Dudas o confusiones** | Ninguna |
+| **Evidencia tomada** | <img width="300" height="311" alt="image" src="https://github.com/user-attachments/assets/354ff88a-20eb-4e67-910e-de74c13616f7" /> |
+| **Observaciones del evaluador** | Ninguna |
 
 ### Tareas de la Prueba del Rol Restaurante
 
