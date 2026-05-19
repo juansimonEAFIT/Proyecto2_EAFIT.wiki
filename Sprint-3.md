@@ -70,20 +70,6 @@ Como se especifico en el protocolo, utilizamos el siguiente equipo:
 
 Todas las tareas de este segmento hacen parte de la prueba del rol de administrador.
 
-#### A1: Iniciar sesión como administrador
-
-| ID de la tarea | A1 |
-|---|---|
-| Nombre de la tarea | Iniciar sesión como administrador |
-| ¿Terminó la tarea? | Sí |
-| ¿Necesitó ayuda? | No |
-| Tiempo aproximado |  |
-| Errores observados |  |
-| Comentarios del usuario |  |
-| Dudas o confusiones |  |
-| Evidencia tomada | Foto / Captura / Video |
-| Observaciones del evaluador |  |
-
 #### A1: Desactivar un usuario
 
 | **ID de la tarea** | A2 |
