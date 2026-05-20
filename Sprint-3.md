@@ -1,4 +1,4 @@
-# Proceso de Despliegue (Criterios 4.1 y 4.2)
+# Proceso de Despliegue
 
 ## 1. Estrategia de Despliegue y Migración
 Inicialmente, el sistema fue desplegado utilizando **Railway**. Sin embargo, debido a problemas de estabilidad y caídas de conexión con los servidores de dicha plataforma durante la fase de validación final, se tomó la decisión técnica de migrar el proyecto a **Render**. Esta migración garantizó la alta disponibilidad de la aplicación requerida para el cierre del proyecto y su puesta en producción.
