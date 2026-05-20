@@ -1,3 +1,41 @@
+# Proceso de Despliegue (Criterios 4.1 y 4.2)
+
+## 1. Estrategia de Despliegue y Migración
+Inicialmente, el sistema fue desplegado utilizando **Railway**. Sin embargo, debido a problemas de estabilidad y caídas de conexión con los servidores de dicha plataforma durante la fase de validación final, se tomó la decisión técnica de migrar el proyecto a **Render**. Esta migración garantizó la alta disponibilidad de la aplicación requerida para el cierre del proyecto y su puesta en producción.
+
+El proceso de despliegue se configuró mediante automatización e Infraestructura como Código (IaC) para asegurar que fuera replicable y automático con cada actualización del repositorio.
+
+## 2. Pasos del Proceso de Despliegue
+El despliegue en la plataforma Render consta de dos componentes principales aprovisionados de forma automática:
+
+### 2.1 Archivo de Configuración (Blueprint)
+Se creó un archivo ender.yaml\ en la raíz del proyecto para definir la infraestructura de manera declarativa. Este archivo le indica a Render que debe aprovisionar:
+1. Una base de datos PostgreSQL (Plan gratuito).
+2. Un Servicio Web (Web Service) en un entorno de Python 3.12.
+3. Las variables de entorno necesarias, conectando la base de datos al servicio web automáticamente mediante \DATABASE_URL\.
+
+### 2.2 Script de Construcción y Puesta en Marcha (\uild.sh\)
+Para automatizar las tareas del servidor al desplegar una nueva versión, se configuró un script (\uild.sh\) que ejecuta:
+1. Instalación de dependencias listadas en equirements.txt\.
+2. Ejecución de las migraciones a la base de datos (\python manage.py migrate --noinput\).
+3. Creación automática del superusuario administrador.
+4. Recolección de archivos estáticos para la interfaz (\python manage.py collectstatic --noinput\).
+
+El servidor arranca usando **Gunicorn** como servidor WSGI (\gunicorn Proyecto.wsgi:application\).
+
+### 2.3 Migración de Datos Históricos
+Antes de apagar los servidores inestables de Railway, se realizó una extracción completa de los registros actuales mediante el comando de exportación \dumpdata\ de Django. Posteriormente, toda la data (usuarios, perfiles, consumos y pagos) fue inyectada en la nueva base de datos de Render utilizando el comando \loaddata\, manteniendo intacto todo el historial del sistema.
+
+---
+
+## Enlace de la Aplicación en Producción
+El sistema LunchFlow se encuentra desplegado y funcional para el uso de los empleados en el siguiente enlace:
+🔗 **[https://lunchflow-web.onrender.com](https://lunchflow-web.onrender.com)**
+
+*(Credenciales administrativas de prueba: Usuario \dmin\ / Contraseña \dmin123\)*
+
+---
+
 # Caso de negocio 
 ## Viabilidad del Proyecto
 
