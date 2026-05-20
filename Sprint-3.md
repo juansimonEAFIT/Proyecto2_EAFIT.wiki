@@ -531,7 +531,7 @@ Hay otras dos mejoras que se pueden proponer a partir de la información recogid
 
 
 
-# Proceso de Despliegue (Criterios 4.1 y 4.2)
+# Proceso de Despliegue
 
 ## 1. Estrategia de Despliegue y Migración
 Inicialmente, el sistema fue desplegado utilizando **Railway**. Sin embargo, debido a problemas de estabilidad y caídas de conexión con los servidores de dicha plataforma durante la fase de validación final, se tomó la decisión técnica de migrar el proyecto a **Render**. Esta migración garantizó la alta disponibilidad de la aplicación requerida para el cierre del proyecto y su puesta en producción.
@@ -547,7 +547,7 @@ Se creó un archivo ender.yaml\ en la raíz del proyecto para definir la infraes
 2. Un Servicio Web (Web Service) en un entorno de Python 3.12.
 3. Las variables de entorno necesarias, conectando la base de datos al servicio web automáticamente mediante \DATABASE_URL\.
 
-### 2.2 Script de Construcción y Puesta en Marcha (\uild.sh\)
+### 2.2 Script de Construcción y Puesta en Marcha (\build.sh\)
 Para automatizar las tareas del servidor al desplegar una nueva versión, se configuró un script (\uild.sh\) que ejecuta:
 1. Instalación de dependencias listadas en equirements.txt\.
 2. Ejecución de las migraciones a la base de datos (\python manage.py migrate --noinput\).
@@ -565,9 +565,9 @@ Antes de apagar los servidores inestables de Railway, se realizó una extracció
 El sistema LunchFlow se encuentra desplegado y funcional para el uso de los empleados en el siguiente enlace:
 🔗 **[https://lunchflow-web.onrender.com](https://lunchflow-web.onrender.com)**
 
-*(Credenciales administrativas de prueba: Usuario \dmin\ / Contraseña \dmin123\)*
+*(Credenciales administrativas de prueba: Usuario \admin\ / Contraseña \admin123\)*
 
 ---
 
 
-Link a la aplicacion: [https://lunchflow-web.onrender.com/gestion-humana/](https://lunchflow-web.onrender.com/gestion-humana/)
+Link a la aplicación: [https://lunchflow-web.onrender.com/gestion-humana/](https://lunchflow-web.onrender.com/gestion-humana/)
