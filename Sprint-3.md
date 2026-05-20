@@ -39,7 +39,7 @@ La usabilidad también respalda la viabilidad del proyecto, ya que los casos de 
 
 En conjunto, LunchFlow es viable porque combina una solución técnica funcional, un proceso empresarial concreto, resultados positivos en pruebas y una mejora directa en la gestión del servicio de almuerzos corporativos.
 
-## Conclusión
+### Conclusión
 
 El proyecto **LunchFlow es viable para la empresa porque mejora la administración del servicio de almuerzos corporativos mediante una plataforma funcional, centralizada y desplegada**.
 
