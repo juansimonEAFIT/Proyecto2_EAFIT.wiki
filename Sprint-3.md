@@ -3,32 +3,53 @@
 
 ### Análisis
 
-A partir de la información presentada en el caso de negocio, se puede establecer que el proyecto **LunchFlow es viable desde el punto de vista técnico, operativo y funcional**, ya que responde a una necesidad concreta de la organización: mejorar la gestión del servicio de almuerzos corporativos, actualmente apoyada en procesos manuales, registros en Excel y validaciones presenciales.
+El proyecto **LunchFlow es viable porque entrega una solución funcional, probada y desplegada que mejora la gestión administrativa del servicio de almuerzos corporativos**, especialmente para el área de Gestión Humana, que requiere controlar de forma clara los empleados habilitados, los consumos realizados, los pagos registrados, los saldos pendientes, los reportes y el seguimiento general del beneficio.
 
-Desde la perspectiva técnica, el proyecto es viable porque las funcionalidades propuestas corresponden al alcance de una aplicación web tipo MVP. El sistema puede ser desarrollado con tecnologías accesibles, herramientas de bajo costo y una infraestructura básica en la nube. Además, el equipo cuenta con una distribución de roles que permite cubrir aspectos funcionales, técnicos, de diseño, gestión del producto y organización del trabajo.
+La viabilidad del proyecto se evidencia en que la plataforma ya fue finalizada y validada mediante casos de prueba sobre los flujos principales del sistema. Durante estas pruebas se revisaron funcionalidades como el inicio de sesión, la creación de empleados, la desactivación de usuarios, la consulta del panel administrativo, la revisión de analítica, la generación de reportes, la consulta de consumos por empleado y el registro de pagos. Esto demuestra que el sistema cumple con las funciones esperadas y que puede apoyar el proceso administrativo de la empresa.
 
-El sistema contempla funcionalidades esenciales como autenticación por roles, gestión de empleados y restaurantes, generación de códigos QR, registro automático de consumos, consulta de saldos, control de pagos, reportes, inventario y visualización de métricas básicas. Estas funcionalidades son alcanzables dentro del contexto académico del proyecto y permiten construir una solución funcional para validar el proceso propuesto.
+LunchFlow también es viable porque organiza la información en un solo sistema. En lugar de depender de controles separados o registros manuales, la plataforma permite que Gestión Humana consulte y administre la información desde un panel centralizado. Esto facilita la trazabilidad del proceso, reduce errores de registro y mejora la disponibilidad de los datos para la toma de decisiones.
 
-Desde la perspectiva operativa, LunchFlow es viable porque permite centralizar la información del servicio de almuerzos en una sola plataforma. Esto reduce la dependencia de registros manuales, disminuye la posibilidad de errores, facilita el seguimiento de consumos y pagos, y mejora la trazabilidad de la información. Además, cada tipo de usuario interactúa con el sistema según sus responsabilidades: el empleado consulta su información, el restaurante registra consumos y el administrador gestiona usuarios, pagos, inventario y reportes.
+Desde el punto de vista funcional, el sistema cubre los procesos principales del servicio: gestión de empleados, control de usuarios activos e inactivos, validación de consumos mediante código QR, registro de pagos, consulta de saldos, generación de reportes, visualización de métricas e inventario. Además, al estar dividido por roles, cada usuario accede únicamente a las funciones que necesita, lo que mejora el orden y la seguridad dentro de la plataforma.
 
-La viabilidad del proyecto también depende de la calidad de la experiencia de usuario. Por esta razón, el sistema debe priorizar flujos claros, navegación sencilla, mensajes comprensibles y diseño responsive para que pueda ser utilizado correctamente desde computadores, celulares o tablets. Las pruebas de usabilidad son fundamentales para validar que los usuarios puedan completar tareas críticas como iniciar sesión, consultar el código QR, registrar un consumo, revisar saldos y generar reportes sin confusión.
+En términos operativos, el sistema permite gestionar aproximadamente **200 tiquetes mensuales**. Con un valor unitario de **$3.500 por tiquete**, la plataforma apoya el control de un movimiento mensual de:
 
-En cuanto al presupuesto, se mantiene el valor de pre-operación estimado en **$5.950.000**. Este valor es adecuado para el contexto del proyecto, considerando que el desarrollo es realizado por estudiantes, se utilizan equipos propios y se priorizan herramientas gratuitas o de bajo costo. Sin embargo, la viabilidad del proyecto no se fundamenta únicamente en el presupuesto, sino principalmente en que la solución sea funcional, usable y coherente con la necesidad identificada.
+**200 tiquetes x $3.500 = $700.000 mensuales**
 
-Para que el proyecto pueda llevarse a un escenario real, se requiere finalizar las funcionalidades principales del MVP, realizar ajustes derivados de las pruebas de usabilidad, desplegar la aplicación en una nube pública, documentar el proceso de uso y despliegue, y garantizar que la información registrada en el sistema sea confiable y consistente.
+Proyectado a un año, esto representa:
 
-### Conclusión
+**$700.000 x 12 meses = $8.400.000 anuales**
 
-Con base en el análisis realizado, se concluye que **LunchFlow es un proyecto viable**, especialmente por su pertinencia frente al problema identificado y por la posibilidad de implementar sus funcionalidades principales dentro del alcance definido.
+Estas cifras permiten dimensionar la importancia de contar con una herramienta que controle correctamente los consumos, pagos y saldos asociados al beneficio. Aunque el valor mensual no sea elevado a escala empresarial, el impacto del sistema está en la organización del proceso, la reducción de errores, la facilidad de consulta y el ahorro de tiempo administrativo.
 
-El proyecto es técnicamente viable porque puede desarrollarse como una aplicación web con módulos claros de autenticación, gestión administrativa, registro de consumos, control de pagos, consulta de saldos, reportes e inventario. Además, el uso de códigos QR permite reemplazar los tiquetes físicos y agilizar el proceso de identificación de los empleados al momento de consumir el almuerzo.
+El presupuesto de pre-operación estimado para el proyecto es de **$5.950.000**, valor acorde con una primera versión funcional desarrollada en un contexto académico. Esta inversión se justifica por el resultado obtenido: una aplicación terminada, desplegada, validada mediante pruebas y orientada a resolver una necesidad real de Gestión Humana.
 
-Desde el punto de vista operativo, la solución aporta valor porque mejora el control del proceso, centraliza la información y reduce errores asociados a la gestión manual. Esto permite que los empleados tengan mayor autonomía para consultar su información, que el restaurante registre consumos de manera más rápida y que la administración cuente con datos más organizados para la toma de decisiones.
+Además, la viabilidad del proyecto se fortalece por los beneficios que entrega a la empresa:
 
-La usabilidad es un factor clave para la viabilidad del proyecto. Si los usuarios pueden realizar las tareas principales de forma clara, rápida y sin pasos innecesarios, la plataforma tendrá mayores posibilidades de adopción. Por esta razón, los resultados de las pruebas de usabilidad deben orientar los ajustes finales de la interfaz, especialmente en navegación, formularios, visualización de información y adaptación a dispositivos móviles.
+- Centralización de la información de empleados, consumos, pagos y saldos.
+- Mayor control sobre los tiquetes mensuales.
+- Reducción de errores en registros administrativos.
+- Consulta rápida de información por empleado.
+- Generación de reportes para seguimiento interno.
+- Validación de consumos mediante código QR.
+- Mejor trazabilidad del proceso.
+- Acceso diferenciado según el rol del usuario.
+- Plataforma desplegada y disponible para su uso.
 
-En conclusión, LunchFlow debe continuar hacia su implementación final, siempre que se completen las funcionalidades definidas para el MVP, se documenten adecuadamente los procesos, se realicen los ajustes necesarios de usabilidad y se garantice la confiabilidad de los registros de consumos, pagos, saldos e inventario.
+La usabilidad también respalda la viabilidad del proyecto, ya que los casos de prueba permitieron verificar que los usuarios pueden realizar las acciones principales dentro del sistema. Esto es fundamental para una herramienta administrativa, porque su valor depende de que Gestión Humana pueda usarla de forma clara, rápida y confiable.
 
+En conjunto, LunchFlow es viable porque combina una solución técnica funcional, un proceso empresarial concreto, resultados positivos en pruebas y una mejora directa en la gestión del servicio de almuerzos corporativos.
+
+## Conclusión
+
+El proyecto **LunchFlow es viable para la empresa porque mejora la administración del servicio de almuerzos corporativos mediante una plataforma funcional, centralizada y desplegada**.
+
+La solución permite que Gestión Humana tenga mayor control sobre empleados, consumos, pagos, saldos, reportes e inventario, facilitando el seguimiento del beneficio y reduciendo la carga operativa asociada a registros manuales o controles dispersos.
+
+Los casos de prueba realizados respaldan la viabilidad del sistema, ya que permitieron validar los flujos principales de la plataforma: gestión de usuarios, consulta del panel administrativo, revisión de analítica, generación de reportes, consulta de consumos y registro de pagos. Esto demuestra que el sistema cumple con las funciones necesarias para apoyar el proceso interno de la empresa.
+
+Desde el punto de vista financiero, el proyecto cuenta con un presupuesto de pre-operación de **$5.950.000** y permite controlar aproximadamente **200 tiquetes mensuales**, equivalentes a **$700.000 mensuales** y **$8.400.000 anuales**, considerando un valor unitario de **$3.500 por tiquete**.
+
+Por lo tanto, LunchFlow es viable porque aporta orden, trazabilidad, control y facilidad de consulta a un proceso administrativo existente. La plataforma mejora el trabajo de Gestión Humana y ofrece una base funcional para administrar el servicio de almuerzos de manera más clara, confiable y eficiente.
 
 # Resultados Pruebas de Usabilidad
 ## Logística Implementada
