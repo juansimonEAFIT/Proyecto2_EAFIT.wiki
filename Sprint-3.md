@@ -1,5 +1,5 @@
 # Caso de negocio 
-## Sección 6. Viabilidad del Proyecto
+## Viabilidad del Proyecto
 
 ### Análisis
 
