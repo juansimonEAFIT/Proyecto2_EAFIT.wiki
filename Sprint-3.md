@@ -522,15 +522,6 @@ Hay otras dos mejoras que se pueden proponer a partir de la información recogid
 - [ ] El administrador puede aprobar o rechazar la devolución
 - [ ] Si se aprueba, el saldo se repone
 
-# Actas de Ceremonias del Sprint 3
-
-- [Acta Reunion 1](https://docs.google.com/document/d/1d9kX7Td0p5LppGIJBhUqATJ61QGExBPyGtZlW-_L50w/edit?usp=sharing)
-- [Acta Reunion 2](https://docs.google.com/document/d/1riDXfP2kPQ7eNhSreimVx7Sc_VYpsPYRpZGSAAOuNWM/edit?usp=sharing)
-
-# Manual de Usuario
-
-
-
 # Proceso de Despliegue
 
 ## 1. Estrategia de Despliegue y Migración
@@ -575,3 +566,8 @@ Link a la aplicación: [https://lunchflow-web.onrender.com/gestion-humana/](http
 # Manual de uso
 
 Link al manual: https://docs.google.com/document/d/17hjEYvLmGGpyYY9iJcoHR73JqbvBZOQMWhL8OOQsB-E/edit?tab=t.0
+
+# Actas de Ceremonias del Sprint 3
+
+- [Acta Reunion 1](https://docs.google.com/document/d/1d9kX7Td0p5LppGIJBhUqATJ61QGExBPyGtZlW-_L50w/edit?usp=sharing)
+- [Acta Reunion 2](https://docs.google.com/document/d/1riDXfP2kPQ7eNhSreimVx7Sc_VYpsPYRpZGSAAOuNWM/edit?usp=sharing)
