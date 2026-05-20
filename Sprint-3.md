@@ -571,3 +571,7 @@ El sistema LunchFlow se encuentra desplegado y funcional para el uso de los empl
 
 
 Link a la aplicación: [https://lunchflow-web.onrender.com/gestion-humana/](https://lunchflow-web.onrender.com/gestion-humana/)
+
+# Manual de uso
+
+Link al manual: https://docs.google.com/document/d/17hjEYvLmGGpyYY9iJcoHR73JqbvBZOQMWhL8OOQsB-E/edit?tab=t.0
