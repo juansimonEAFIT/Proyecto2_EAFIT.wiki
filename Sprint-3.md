@@ -490,13 +490,13 @@ En base a la informacion que recogimos a partir de estas pruebas, hemos plantead
 
 Hay otras dos mejoras que se pueden proponer a partir de la informacion recogida de estas pruebas de usuario, pero proponen un desafio tecnico que no parece viable para el tiempo dado para el Sprint 3. La visualización de reportes necesita refactorizar cómo se generan los datos (actualmente se crean al descargar, no están guardados). El reembolso de tiquetes impacta directamente la lógica de saldos de los empleados, que es fundamental para el sistema de pagos. Hacer estos cambios sin romper lo existente requiere testing exhaustivo y análisis profundo. Lo que podemos hacer, es proponer estas 2 mejoras como historias de usuario para un **hipotetico** Sprint 4:
 
-**HU28:** Como administrador quiero ver los datos de los reportes directamente en la página sin necesidad de descargar archivos para consultar la información rápidamente.
+**HU:** Como administrador quiero ver los datos de los reportes directamente en la página sin necesidad de descargar archivos para consultar la información rápidamente.
 
 - [ ] Los reportes se visualizan en una tabla interactiva en la página
 - [ ] La tabla muestra los mismos datos que descargaría en CSV/Excel
 - [ ] Los filtros aplicados se reflejan automáticamente en la visualización
 
-**HU29:** Como empleado quiero devolver tiquetes que no consumí y que mi saldo se reponga para ajustar mi cantidad de almuerzos.
+**HU:** Como empleado quiero devolver tiquetes que no consumí y que mi saldo se reponga para ajustar mi cantidad de almuerzos.
 
 - [ ] El empleado puede solicitar devolución desde "Mis Consumos"
 - [ ] Solo se pueden devolver tiquetes sin consumir
