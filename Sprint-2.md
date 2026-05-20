@@ -31,47 +31,46 @@
 
 ### Supuestos base
 
-| Variable | Valor | Descripcion |
-|---|---|----|
-| Empleados activos usando el sistema | 14 | Esto es en base a que estimamos a 14 empleados activos que usan el servicio. |
-| Precio por almuerzo (tiquete) | $12.000 | El precio es variable y puede ser ajustado en la plataforma, pero este valor es en base al valor tipico del almuerzo corporativo en Medellin. |
-| Consumos mensuales estimados | 308 | 14 empleados x 22 dias habiles al mes |
-| Ingreso mensual por consumos | $3.696.000 | 308 consumos x $12.000 del precio por almuerzo asumido. |
-| Costos fijos mensuales | $855.000 |   |
-| Costo variable unitario ($200 + $100) | $300 por consumo |   |
-| Costo variable total mensual | $92.400 | $300 por consumo x 308 consumos |
-| **Costo total mensual operativo** | **$945.000** |   |
+| Variable | Valor | Descripción |
+|---|---|---|
+| Empleados activos usando el sistema | 14 | Estimado en base al 60–80% de los 20 empleados de UDP que usan el servicio. |
+| Precio por almuerzo (tiquete) | $3.500 | Valor real del tiquete en UDP, configurable desde la plataforma. |
+| Consumos mensuales estimados | 200 | Estimado en base a los tiquetes mensuales gestionados por la empresa. |
+| Valor mensual administrado por el sistema | $700.000 | 200 tiquetes x $3.500. |
+| Costos fijos mensuales | $855.000 | |
+| Costo variable unitario ($200 + $100) | $300 por consumo | |
+| Costo variable total mensual | $60.000 | $300 por consumo x 200 consumos. |
+| **Costo total mensual operativo** | **$915.000** | |
 
 ### Tabla mensual de ingresos y egresos – Año 1
 
-| Mes | Ingresos | Costos Fijos | Costos Variables | Egreso Total | Balance mensual | Balance acumulado |
+| Mes | Valor administrado | Costos Fijos | Costos Variables | Egreso Total | Balance mensual | Balance acumulado |
 |-----|----------|-------------|-----------------|-------------|----------------|------------------|
-| 1 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $2.748.600 |
-| 2 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $5.497.200 |
-| 3 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $8.245.800 |
-| 4 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $10.994.400 |
-| 5 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $13.743.000 |
-| 6 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $16.491.600 |
-| 7 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $19.240.200 |
-| 8 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $21.988.800 |
-| 9 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $24.737.400 |
-| 10 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $27.486.000 |
-| 11 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $30.234.600 |
-| 12 | $3.696.000 | $855.000 | $92.400 | $947.400 | $2.748.600 | $32.983.200 |
-| **Total año** | **$44.352.000** | **$10.260.000** | **$1.108.800** | **$11.368.800** | **$32.983.200** | |
+| 1 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$215.000 |
+| 2 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$430.000 |
+| 3 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$645.000 |
+| 4 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$860.000 |
+| 5 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$1.075.000 |
+| 6 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$1.290.000 |
+| 7 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$1.505.000 |
+| 8 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$1.720.000 |
+| 9 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$1.935.000 |
+| 10 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$2.150.000 |
+| 11 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$2.365.000 |
+| 12 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$2.580.000 |
+| **Total año** | **$8.400.000** | **$10.260.000** | **$720.000** | **$10.980.000** | **-$2.580.000** | |
 
-**Nota:** Los costos variables se mantienen iguales en cada mes. Eestos podrían variar por festivos, vacaciones o cambios en el número de empleados activos, pero se mantienen fijos al representar el escenario más estable y representativo para la proyección.
+**Nota:** LunchFlow es una herramienta de gestión interna y no genera ingresos directos. La columna "Valor administrado" representa el flujo mensual de tiquetes que el sistema controla, no ingresos propios de la plataforma. El balance negativo refleja que el costo de operar el sistema ($915.000/mes) supera el valor del beneficio que administra, lo cual es esperado para una herramienta interna. El valor real del sistema está en el ahorro de tiempo administrativo, la reducción de errores y la centralización de la información del proceso.
 
 ### Punto de equilibrio
 
 $$Punto\ de\ equilibrio = \frac{Costos\ Fijos}{Precio\ unitario - Costo\ variable\ unitario}$$
 
-$$= \frac{\$855.000}{\$12.000 - \$300} = \frac{\$855.000}{\$11.700} \approx 74\ almuerzos/mes$$
+$$= \frac{\$855.000}{\$3.500 - \$300} = \frac{\$855.000}{\$3.200} \approx 267\ tiquetes/mes$$
 
-Con los 308 consumos mensuales proyectados, el sistema opera muy por encima del punto de equilibrio desde el primer mes de operación, lo que confirma la viabilidad financiera del proyecto.
+El punto de equilibrio operativo se alcanzaría con 267 tiquetes mensuales. Con los 200 tiquetes actuales, el sistema no cubre sus costos operativos desde el valor del beneficio únicamente. Sin embargo, esto es consistente con la naturaleza del proyecto: LunchFlow no es un producto comercial sino una solución interna cuya viabilidad se justifica por eficiencia operativa y no por rentabilidad directa.
 
-<img width="703" height="457" alt="Captura de pantalla 2026-05-18 102636" src="https://github.com/user-attachments/assets/ce09ea47-83cd-4548-a3ab-a551a936372f" />
-
+<img width="697" height="455" alt="image" src="https://github.com/user-attachments/assets/d7f16249-0b82-488c-9a1b-9f582f188bca" />
 
 ## Riesgos
 ### Inventario de Riesgos
