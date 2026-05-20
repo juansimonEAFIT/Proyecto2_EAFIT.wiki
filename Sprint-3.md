@@ -521,3 +521,8 @@ Hay otras dos mejoras que se pueden proponer a partir de la información recogid
 - [ ] Solo se pueden devolver tiquetes sin consumir
 - [ ] El administrador puede aprobar o rechazar la devolución
 - [ ] Si se aprueba, el saldo se repone
+
+# Actas de Ceremonias del Sprint 3
+
+- [Acta Reunion 1](https://docs.google.com/document/d/1d9kX7Td0p5LppGIJBhUqATJ61QGExBPyGtZlW-_L50w/edit?usp=sharing)
+- [Acta Reunion 2](https://docs.google.com/document/d/1riDXfP2kPQ7eNhSreimVx7Sc_VYpsPYRpZGSAAOuNWM/edit?usp=sharing)
