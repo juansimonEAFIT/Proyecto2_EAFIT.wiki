@@ -28,6 +28,8 @@ Desde el punto de vista operativo, la solución aporta valor porque mejora el co
 La usabilidad es un factor clave para la viabilidad del proyecto. Si los usuarios pueden realizar las tareas principales de forma clara, rápida y sin pasos innecesarios, la plataforma tendrá mayores posibilidades de adopción. Por esta razón, los resultados de las pruebas de usabilidad deben orientar los ajustes finales de la interfaz, especialmente en navegación, formularios, visualización de información y adaptación a dispositivos móviles.
 
 En conclusión, LunchFlow debe continuar hacia su implementación final, siempre que se completen las funcionalidades definidas para el MVP, se documenten adecuadamente los procesos, se realicen los ajustes necesarios de usabilidad y se garantice la confiabilidad de los registros de consumos, pagos, saldos e inventario.
+
+
 # Resultados Pruebas de Usabilidad
 ## Logística Implementada
  
