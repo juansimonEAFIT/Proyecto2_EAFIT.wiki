@@ -14,20 +14,20 @@
 
 ### Costos Fijos (Mensuales)
 
-| Rubro                     | Valor mensual |
-|--------------------------|--------------|
-| Hosting / servidor       | $50.000      |
-| Dominio (prorrateado)    | $5.000       |
-| Mantenimiento técnico    | $500.000     |
-| Soporte administrativo   | $300.000     |
-| **TOTAL**                | **$855.000** |
+| Rubro | Valor mensual |
+|---|---|
+| Hosting / servidor | $50.000 |
+| Dominio (prorrateado) | $5.000 |
+| Mantenimiento técnico | $300.000 |
+| Soporte administrativo | $200.000 |
+| **TOTAL** | **$555.000** |
 
 ### Costos Variables
 
-| Rubro                                           | Valor por unidad |
-|------------------------------------------------|------------------|
-| Costo por almuerzo registrado (uso sistema)    | $200             |
-| Generación y uso de QR por empleado            | $100             |
+| Rubro | Valor por unidad |
+|---|---|
+| Costo por almuerzo registrado (uso sistema) | $200 |
+| Generación y uso de QR por empleado | $100 |
 
 ### Supuestos base
 
@@ -37,38 +37,38 @@
 | Precio por almuerzo (tiquete) | $3.500 | Valor real del tiquete en UDP, configurable desde la plataforma. |
 | Consumos mensuales estimados | 200 | Estimado en base a los tiquetes mensuales gestionados por la empresa. |
 | Valor mensual administrado por el sistema | $700.000 | 200 tiquetes x $3.500. |
-| Costos fijos mensuales | $855.000 | |
+| Costos fijos mensuales | $555.000 | |
 | Costo variable unitario ($200 + $100) | $300 por consumo | |
 | Costo variable total mensual | $60.000 | $300 por consumo x 200 consumos. |
-| **Costo total mensual operativo** | **$915.000** | |
+| **Costo total mensual operativo** | **$615.000** | |
 
 ### Tabla mensual de ingresos y egresos – Año 1
 
 | Mes | Valor administrado | Costos Fijos | Costos Variables | Egreso Total | Balance mensual | Balance acumulado |
 |-----|----------|-------------|-----------------|-------------|----------------|------------------|
-| 1 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$215.000 |
-| 2 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$430.000 |
-| 3 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$645.000 |
-| 4 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$860.000 |
-| 5 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$1.075.000 |
-| 6 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$1.290.000 |
-| 7 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$1.505.000 |
-| 8 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$1.720.000 |
-| 9 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$1.935.000 |
-| 10 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$2.150.000 |
-| 11 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$2.365.000 |
-| 12 | $700.000 | $855.000 | $60.000 | $915.000 | -$215.000 | -$2.580.000 |
-| **Total año** | **$8.400.000** | **$10.260.000** | **$720.000** | **$10.980.000** | **-$2.580.000** | |
+| 1 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $85.000 |
+| 2 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $170.000 |
+| 3 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $255.000 |
+| 4 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $340.000 |
+| 5 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $425.000 |
+| 6 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $510.000 |
+| 7 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $595.000 |
+| 8 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $680.000 |
+| 9 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $765.000 |
+| 10 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $850.000 |
+| 11 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $935.000 |
+| 12 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $1.020.000 |
+| **Total año** | **$8.400.000** | **$6.660.000** | **$720.000** | **$7.380.000** | **$1.020.000** | |
 
-**Nota:** LunchFlow es una herramienta de gestión interna y no genera ingresos directos. La columna "Valor administrado" representa el flujo mensual de tiquetes que el sistema controla, no ingresos propios de la plataforma. El balance negativo refleja que el costo de operar el sistema ($915.000/mes) supera el valor del beneficio que administra, lo cual es esperado para una herramienta interna. El valor real del sistema está en el ahorro de tiempo administrativo, la reducción de errores y la centralización de la información del proceso.
+**Nota:** Los costos variables se mantienen iguales en cada mes. Estos podrían variar por festivos, vacaciones o cambios en el número de empleados activos, pero se mantienen fijos al representar el escenario más estable y representativo para la proyección. El mantenimiento técnico y el soporte administrativo se estiman en valores reducidos dado que en la etapa inicial estas labores son absorbidas parcialmente por el equipo de desarrollo y el personal administrativo existente en UDP.
 
 ### Punto de equilibrio
 
 $$Punto\ de\ equilibrio = \frac{Costos\ Fijos}{Precio\ unitario - Costo\ variable\ unitario}$$
 
-$$= \frac{\$855.000}{\$3.500 - \$300} = \frac{\$855.000}{\$3.200} \approx 267\ tiquetes/mes$$
+$$= \frac{\$555.000}{\$3.500 - \$300} = \frac{\$555.000}{\$3.200} \approx 174\ tiquetes/mes$$
 
-El punto de equilibrio operativo se alcanzaría con 267 tiquetes mensuales. Con los 200 tiquetes actuales, el sistema no cubre sus costos operativos desde el valor del beneficio únicamente. Sin embargo, esto es consistente con la naturaleza del proyecto: LunchFlow no es un producto comercial sino una solución interna cuya viabilidad se justifica por eficiencia operativa y no por rentabilidad directa.
+Con los 200 consumos mensuales proyectados, el sistema opera por encima del punto de equilibrio desde el primer mes de operación, lo que confirma la viabilidad financiera del proyecto para UDP.
 
 <img width="697" height="455" alt="image" src="https://github.com/user-attachments/assets/d7f16249-0b82-488c-9a1b-9f582f188bca" />
 
