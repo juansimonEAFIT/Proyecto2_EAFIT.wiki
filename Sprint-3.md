@@ -522,6 +522,8 @@ Hay otras dos mejoras que se pueden proponer a partir de la información recogid
 - [ ] El administrador puede aprobar o rechazar la devolución
 - [ ] Si se aprueba, el saldo se repone
 
+Nota: Es importante tener en cuenta que estas HU se deberían consultar con el cliente, en un hipotético Sprint 4, para analizar si califican como adiciones o funcionalidades lógicas y/o necesarias.
+
 # Proceso de Despliegue
 
 ## 1. Estrategia de Despliegue y Migración
