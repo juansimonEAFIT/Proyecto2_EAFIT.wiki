@@ -42,9 +42,9 @@
 | Costo variable total mensual | $60.000 | $300 por consumo x 200 consumos. |
 | **Costo total mensual operativo** | **$615.000** | |
 
-### Tabla mensual de ingresos y egresos – Año 1
+### Tabla mensual del flujo operativo administrado – Año 1
 
-| Mes | Valor administrado | Costos Fijos | Costos Variables | Egreso Total | Balance mensual | Balance acumulado |
+| Mes | Valor administrado | Costos Fijos | Costos Variables | Egreso Total | Diferencia operativa | Balance acumulado |
 |-----|----------|-------------|-----------------|-------------|----------------|------------------|
 | 1 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $85.000 |
 | 2 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $170.000 |
@@ -59,6 +59,8 @@
 | 11 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $935.000 |
 | 12 | $700.000 | $555.000 | $60.000 | $615.000 | $85.000 | $1.020.000 |
 | **Total año** | **$8.400.000** | **$6.660.000** | **$720.000** | **$7.380.000** | **$1.020.000** | |
+
+**Aclaración:** El valor administrado por el sistema representa el flujo económico controlado mediante la plataforma y no ingresos directos generados por el software. Las cifras se utilizan para dimensionar el impacto operativo y administrativo del sistema dentro del proceso de gestión de almuerzos corporativos.
 
 **Nota:** Los costos variables se mantienen iguales en cada mes. Estos podrían variar por festivos, vacaciones o cambios en el número de empleados activos, pero se mantienen fijos al representar el escenario más estable y representativo para la proyección. El mantenimiento técnico y el soporte administrativo se estiman en valores reducidos dado que en la etapa inicial estas labores son absorbidas parcialmente por el equipo de desarrollo y el personal administrativo existente en UDP.
 
