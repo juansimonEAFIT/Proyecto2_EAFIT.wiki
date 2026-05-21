@@ -70,7 +70,7 @@ $$= \frac{\$555.000}{\$3.500 - \$300} = \frac{\$555.000}{\$3.200} \approx 174\ t
 
 Con los 200 consumos mensuales proyectados, el sistema opera por encima del punto de equilibrio desde el primer mes de operación, lo que confirma la viabilidad financiera del proyecto para UDP.
 
-<img width="697" height="455" alt="image" src="https://github.com/user-attachments/assets/d7f16249-0b82-488c-9a1b-9f582f188bca" />
+<img width="701" height="454" alt="image" src="https://github.com/user-attachments/assets/fc0c1226-d6b8-4251-bb7b-37d271be3584" />
 
 ## Riesgos
 ### Inventario de Riesgos
